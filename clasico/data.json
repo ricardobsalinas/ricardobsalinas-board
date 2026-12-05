@@ -34,9 +34,9 @@
   "virals_window": "últimas 24 h",
   "virals_target": 20,
   "timezone": "America/Mexico_City",
-  "title": "Digest de la tarde en X — 2026-12-04",
-  "date": "2026-12-04",
-  "updated": "2026-12-04T16:57:24-06:00",
+  "title": "Digest de la mañana en X — 2026-12-05",
+  "date": "2026-12-05",
+  "updated": "2026-12-05T06:02:16-06:00",
   "hits": [
     {
       "id": "2128952772485943504",
@@ -46,13 +46,13 @@
       "followers": 2238473,
       "text": "Pues no sé de cuál Ricardo Salinas hablan en esa NOTA FALSA. Anoche, después de cenar con mis colaboradores, volé a mi casita con mi amorcito @MLMSalinas. 😌🤷🏻‍♂️ https://t.co/HLVlPRXmq2 https://t.co/z0PkwGFzYU",
       "original_en": "Pues no sé de cuál Ricardo Salinas hablan en esa NOTA FALSA. Anoche, después de cenar con mis colaboradores, volé a mi casita con mi amorcito @MLMSalinas. 😌🤷🏻‍♂️ https://t.co/HLVlPRXmq2 https://t.co/z0PkwGFzYU",
-      "views": 69677,
-      "views_label": "69,677",
-      "likes": 1362,
-      "reposts": 151,
-      "replies": 67,
-      "quotes": 2,
-      "bookmarks": 33,
+      "views": 281800,
+      "views_label": "281,800",
+      "likes": 4911,
+      "reposts": 567,
+      "replies": 188,
+      "quotes": 7,
+      "bookmarks": 137,
       "url": "https://x.com/RicardoBSalinas/status/2128952772485943504",
       "status_url": "https://x.com/RicardoBSalinas/status/2128952772485943504",
       "created_local": "2026-12-04 14:41",
@@ -64,17 +64,47 @@
       ],
       "star": true,
       "highlight": true,
-      "quote": false,
-      "draft_en": "No todo lo que circula en redes es cierto. Antes de compartir, revisa la fuente y piénsalo dos veces.\nLa libertad de expresión vale más cuando va de la mano de la verdad. Ciudadanos informados, país libre. 📲🇲🇽",
-      "video_tip": "Video vertical de 15 s: un celular con un titular borroso; aparecen rótulos \"¿Quién lo dice?\" y \"¿Dónde está la fuente?\". Cierra él a cámara, sereno y sonriente: \"Piensa antes de compartir\". Sin logotipos de medios reales, nombres ni cifras.",
+      "quote": true,
+      "draft_en": "Las mentiras corren rápido, pero la verdad llega más lejos. Ante el ruido: calma, buen humor y a seguir trabajando. El mejor desmentido siempre será un día productivo. 😌💼🇲🇽",
+      "video_tip": "Video vertical de 15 s: un celular lleno de notificaciones y titulares borrosos; corte a una oficina que se ilumina al amanecer, café, agenda abierta y equipo que llega a trabajar. Rótulos \"Calma\" · \"Verdad\" · \"Trabajo\". Cierre sereno con sonrisa a cámara; sin nombres, medios ni cifras.",
       "draft_keywords": [
-        "nota falsa",
         "verdad",
-        "fuente",
-        "libertad",
-        "redes"
+        "calma",
+        "buen humor",
+        "trabajo",
+        "México"
       ],
       "top10_rank": 1,
+      "category": "Otros"
+    },
+    {
+      "id": "2128924723006308415",
+      "handle": "@m_ebrard",
+      "display_name": "Marcelo Ebrard C.",
+      "name": "Marcelo Ebrard C.",
+      "followers": 2709527,
+      "text": "Lamento mucho el fallecimiento de Adalberto Aranda , maestro y amigo que dejó profunda huella en nuestra generación por su patriotismo y dedicación al bien común . Descanse en paz . https://t.co/R7IqvjJsZn",
+      "original_en": "Lamento mucho el fallecimiento de Adalberto Aranda , maestro y amigo que dejó profunda huella en nuestra generación por su patriotismo y dedicación al bien común . Descanse en paz . https://t.co/R7IqvjJsZn",
+      "views": 144273,
+      "views_label": "144,273",
+      "likes": 127,
+      "reposts": 38,
+      "replies": 15,
+      "quotes": 0,
+      "bookmarks": 1,
+      "url": "https://x.com/m_ebrard/status/2128924723006308415",
+      "status_url": "https://x.com/m_ebrard/status/2128924723006308415",
+      "created_local": "2026-12-04 12:49",
+      "created_at": "2026-12-04T18:49:42.000Z",
+      "posted_at": "2026-12-04T18:49:42.000Z",
+      "lang": "es",
+      "media": [
+        "photo"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "top10_rank": 2,
       "category": "Otros"
     },
     {
@@ -85,123 +115,63 @@
       "followers": 5265950,
       "text": "México es maravilloso. Somos potencia cultural gracias a las grandes civilizaciones que florecieron en nuestro territorio y a la resistencia de los pueblos originarios que nos brindan valores, cultura y orgullo. https://t.co/ZOGUCpwXSL",
       "original_en": "México es maravilloso. Somos potencia cultural gracias a las grandes civilizaciones que florecieron en nuestro territorio y a la resistencia de los pueblos originarios que nos brindan valores, cultura y orgullo. https://t.co/ZOGUCpwXSL",
-      "views": 54115,
-      "views_label": "54,115",
-      "likes": 1788,
-      "reposts": 675,
-      "replies": 519,
-      "quotes": 104,
-      "bookmarks": 26,
+      "views": 73124,
+      "views_label": "73,124",
+      "likes": 2660,
+      "reposts": 922,
+      "replies": 622,
+      "quotes": 108,
+      "bookmarks": 39,
       "url": "https://x.com/Claudiashein/status/2128848091444883914",
       "status_url": "https://x.com/Claudiashein/status/2128848091444883914",
       "created_local": "2026-12-04 07:45",
       "created_at": "2026-12-04T13:45:11.000Z",
       "posted_at": "2026-12-04T13:45:11.000Z",
-      "lang": "es",
+      "lang": null,
       "media": [],
       "star": true,
       "highlight": true,
       "quote": false,
-      "top10_rank": 2,
+      "draft_en": "Nuestras raíces son nuestra mayor riqueza: manos que convierten flores, color y tradición en arte que el mundo admira. Cuidar la cultura también es abrir oportunidades para quienes la crean todos los días. 🌺🇲🇽",
+      "video_tip": "Video vertical de 20 s: manos de artesanos que forman un tapete de flores y aserrín, toma cenital que revela el diseño completo, niños que miran asombrados. Rótulo final \"Raíces que dan futuro\". Música tradicional suave; sin nombres, partidos ni cifras.",
+      "draft_keywords": [
+        "cultura",
+        "raíces",
+        "artesanos",
+        "patrimonio",
+        "México"
+      ],
+      "top10_rank": 3,
       "category": "Otros"
     },
     {
-      "id": "2128678530414432458",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2238473,
-      "text": "Fíjense en esta joya absoluta de la historia humana que resguardamos en mis @ColeccionesRSP. Se trata del Liber Chronicarum, mejor conocido como la Crónica de Núremberg, impreso el 12 de julio de 1493 ¡apenas unas semanas después de que Cristóbal Colón regresara a Europa con la noticia del descubrimiento de América!\n\nImaginen el empuje y la visión de esa época: apenas décadas después de inventarse la imprenta, el médico humanista Hartmann Schedel y el impresor Antonius Koberger se aventaron la hazaña de reunir toda la historia del mundo conocido en 645 folios ilustrados con 1,804 grabados en madera. \n\nY el ejemplar que tenemos en nuestra colección es una verdadera obra de arte: conserve su encuadernación original en piel sobre tabla con herrajes metálicos y sus ilustraciones iluminadas a mano con oro y pigmento ultramarino.\n\nPreservar este tipo de tesoros nos recuerda lo lejos que llega la mente humana cuando hay ambición, rigor y amor por el conocimiento. Los invito a que vengan a verlo frente a frente en la muestra \"Gabinete de Curiosidades\" en la galería de la Universidad de la Libertad.\n\n¡Últimos días! Hagan su registro aquí y no se la pierdan: https://t.co/9aTbnzJsm7",
-      "original_en": "Fíjense en esta joya absoluta de la historia humana que resguardamos en mis @ColeccionesRSP. Se trata del Liber Chronicarum, mejor conocido como la Crónica de Núremberg, impreso el 12 de julio de 1493 ¡apenas unas semanas después de que Cristóbal Colón regresara a Europa con la noticia del descubrimiento de América!\n\nImaginen el empuje y la visión de esa época: apenas décadas después de inventarse la imprenta, el médico humanista Hartmann Schedel y el impresor Antonius Koberger se aventaron la hazaña de reunir toda la historia del mundo conocido en 645 folios ilustrados con 1,804 grabados en madera. \n\nY el ejemplar que tenemos en nuestra colección es una verdadera obra de arte: conserve su encuadernación original en piel sobre tabla con herrajes metálicos y sus ilustraciones iluminadas a mano con oro y pigmento ultramarino.\n\nPreservar este tipo de tesoros nos recuerda lo lejos que llega la mente humana cuando hay ambición, rigor y amor por el conocimiento. Los invito a que vengan a verlo frente a frente en la muestra \"Gabinete de Curiosidades\" en la galería de la Universidad de la Libertad.\n\n¡Últimos días! Hagan su registro aquí y no se la pierdan: https://t.co/9aTbnzJsm7",
-      "views": 48486,
-      "views_label": "48,486",
-      "likes": 1400,
-      "reposts": 254,
-      "replies": 52,
-      "quotes": 5,
-      "bookmarks": 55,
-      "url": "https://x.com/RicardoBSalinas/status/2128678530414432458",
-      "status_url": "https://x.com/RicardoBSalinas/status/2128678530414432458",
-      "created_local": "2026-12-03 20:31",
-      "created_at": "2026-12-04T02:31:25.000Z",
-      "posted_at": "2026-12-04T02:31:25.000Z",
-      "lang": "es",
+      "id": "2129034262154183046",
+      "handle": "@Claudiashein",
+      "display_name": "Claudia Sheinbaum Pardo",
+      "name": "Claudia Sheinbaum Pardo",
+      "followers": 5265950,
+      "text": "¡La salud es un derecho, no un privilegio!\n\nHoy, en Yaganiza, Oaxaca, damos un paso más para hacer realidad ese derecho con la inauguración del Centro de Salud de Servicios Ampliados, un espacio que permaneció abandonado desde 2008 y que hoy recuperamos para devolverle a esta https://t.co/AZung8LKkh",
+      "original_en": "¡La salud es un derecho, no un privilegio!\n\nHoy, en Yaganiza, Oaxaca, damos un paso más para hacer realidad ese derecho con la inauguración del Centro de Salud de Servicios Ampliados, un espacio que permaneció abandonado desde 2008 y que hoy recuperamos para devolverle a esta https://t.co/AZung8LKkh",
+      "views": 47366,
+      "views_label": "47,366",
+      "likes": 1936,
+      "reposts": 660,
+      "replies": 224,
+      "quotes": 21,
+      "bookmarks": 36,
+      "url": "https://x.com/Claudiashein/status/2129034262154183046",
+      "status_url": "https://x.com/Claudiashein/status/2129034262154183046",
+      "created_local": "2026-12-04 20:04",
+      "created_at": "2026-12-05T02:04:58.000Z",
+      "posted_at": "2026-12-05T02:04:58.000Z",
+      "lang": null,
       "media": [
-        "photo",
-        "photo",
-        "photo"
+        "video"
       ],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "draft_en": "La historia nos enseña que las grandes épocas nacen de la curiosidad, el trabajo y la visión de quienes se atreven a mirar lejos.\nMéxico tiene raíces profundas y talento de sobra: cuidar nuestra cultura es invertir en nuestro futuro. 📜🇲🇽",
-      "video_tip": "Video de 20 s: páginas antiguas que se hojean en primer plano, luz sobre un grabado, corte a jóvenes que recorren un museo o una biblioteca. Rótulo final \"Raíces profundas, futuro grande\". Música suave; sin nombres, partidos ni cifras.",
-      "draft_keywords": [
-        "historia",
-        "cultura",
-        "potencia cultural",
-        "visión",
-        "futuro"
-      ],
-      "top10_rank": 3,
-      "category": "Motivación y liderazgo"
-    },
-    {
-      "id": "2128722423377781232",
-      "handle": "@LillyTellez",
-      "display_name": "Lilly Téllez",
-      "name": "Lilly Téllez",
-      "followers": 1128795,
-      "text": "Agradezco a mi compañera Senadora @VeroRdzSLP \nsu extraordinario discurso https://t.co/VDU22i4z6D",
-      "original_en": "Agradezco a mi compañera Senadora @VeroRdzSLP \nsu extraordinario discurso https://t.co/VDU22i4z6D",
-      "views": 33641,
-      "views_label": "33,641",
-      "likes": 2292,
-      "reposts": 725,
-      "replies": 285,
-      "quotes": 12,
-      "bookmarks": 12,
-      "url": "https://x.com/LillyTellez/status/2128722423377781232",
-      "status_url": "https://x.com/LillyTellez/status/2128722423377781232",
-      "created_local": "2026-12-03 23:25",
-      "created_at": "2026-12-04T05:25:50.000Z",
-      "posted_at": "2026-12-04T05:25:50.000Z",
-      "lang": "es",
-      "media": [],
       "star": true,
       "highlight": true,
       "quote": false,
       "top10_rank": 4,
-      "category": "Gobierno y políticas públicas"
-    },
-    {
-      "id": "2128924723006308415",
-      "handle": "@m_ebrard",
-      "display_name": "Marcelo Ebrard C.",
-      "name": "Marcelo Ebrard C.",
-      "followers": 2709527,
-      "text": "Lamento mucho el fallecimiento de Adalberto Aranda , maestro y amigo que dejó profunda huella en nuestra generación por su patriotismo y dedicación al bien común . Descanse en paz . https://t.co/R7IqvjJsZn",
-      "original_en": "Lamento mucho el fallecimiento de Adalberto Aranda , maestro y amigo que dejó profunda huella en nuestra generación por su patriotismo y dedicación al bien común . Descanse en paz . https://t.co/R7IqvjJsZn",
-      "views": 32911,
-      "views_label": "32,911",
-      "likes": 51,
-      "reposts": 16,
-      "replies": 5,
-      "quotes": 0,
-      "bookmarks": 1,
-      "url": "https://x.com/m_ebrard/status/2128924723006308415",
-      "status_url": "https://x.com/m_ebrard/status/2128924723006308415",
-      "created_local": "2026-12-04 12:49",
-      "created_at": "2026-12-04T18:49:42.000Z",
-      "posted_at": "2026-12-04T18:49:42.000Z",
-      "lang": null,
-      "media": [
-        "photo"
-      ],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "top10_rank": 5,
       "category": "Otros"
     },
     {
@@ -212,36 +182,64 @@
       "followers": 2709527,
       "text": "Buenos datos del Buen Fin 2026 !! https://t.co/uKL89rq3cm",
       "original_en": "Buenos datos del Buen Fin 2026 !! https://t.co/uKL89rq3cm",
-      "views": 23889,
-      "views_label": "23,889",
-      "likes": 415,
-      "reposts": 111,
-      "replies": 28,
-      "quotes": 10,
-      "bookmarks": 11,
+      "views": 45780,
+      "views_label": "45,780",
+      "likes": 842,
+      "reposts": 204,
+      "replies": 41,
+      "quotes": 17,
+      "bookmarks": 23,
       "url": "https://x.com/m_ebrard/status/2128895403076538555",
       "status_url": "https://x.com/m_ebrard/status/2128895403076538555",
       "created_local": "2026-12-04 10:53",
       "created_at": "2026-12-04T16:53:11.000Z",
       "posted_at": "2026-12-04T16:53:11.000Z",
-      "lang": null,
+      "lang": "es",
       "media": [
         "photo"
       ],
       "star": true,
       "highlight": true,
       "quote": false,
-      "draft_en": "Cada compra en la tiendita de la esquina, en el mercado o en el negocio del barrio sostiene empleos y sueños.\nCuando el consumidor confía y el emprendedor se atreve, la economía se mueve para todos. ¡A echarle ganas! 🛍️💪🇲🇽",
-      "video_tip": "Video vertical de 15 s: negocios de barrio que suben la cortina, una cajera que sonríe, una familia que sale con bolsas. Rótulos \"Confianza\" · \"Trabajo\" · \"Libertad\". Ritmo alegre; sin marcas, nombres ni cifras.",
+      "draft_en": "Cuando la gente confía, compra; cuando compra, el pequeño negocio crece y contrata. El consumo no se decreta: se gana con estabilidad, crédito responsable y libertad para emprender. 🛍️📈🇲🇽",
+      "video_tip": "Video de 15 a 20 s: una tiendita que sube la cortina, una clienta que paga con el celular, el dueño que acomoda mercancía nueva y cuelga un letrero de \"Se solicita personal\". Rótulos \"Confianza\" · \"Crédito\" · \"Empleo\". Ritmo alegre; sin marcas, nombres ni cifras.",
       "draft_keywords": [
-        "Buen Fin",
-        "comercio",
-        "emprendedor",
+        "confianza",
+        "consumo",
+        "pequeño negocio",
         "empleo",
-        "confianza"
+        "libertad"
       ],
-      "top10_rank": 6,
+      "top10_rank": 5,
       "category": "Otros"
+    },
+    {
+      "id": "2128938098855940475",
+      "handle": "@LillyTellez",
+      "display_name": "Lilly Téllez",
+      "name": "Lilly Téllez",
+      "followers": 1128795,
+      "text": "Propuesta a la presidente @Claudiashein :\n\nRompa el narcopacto‼️",
+      "original_en": "Propuesta a la presidente @Claudiashein :\n\nRompa el narcopacto‼️",
+      "views": 40082,
+      "views_label": "40,082",
+      "likes": 2827,
+      "reposts": 531,
+      "replies": 487,
+      "quotes": 20,
+      "bookmarks": 16,
+      "url": "https://x.com/LillyTellez/status/2128938098855940475",
+      "status_url": "https://x.com/LillyTellez/status/2128938098855940475",
+      "created_local": "2026-12-04 13:42",
+      "created_at": "2026-12-04T19:42:51.000Z",
+      "posted_at": "2026-12-04T19:42:51.000Z",
+      "lang": "es",
+      "media": [],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "top10_rank": 6,
+      "category": "Seguridad"
     },
     {
       "id": "2128869679435518439",
@@ -251,13 +249,13 @@
       "followers": 1128795,
       "text": "Es la amiga de Taddei, la que la defendía, ahí sigue avalada por Sheinbaum https://t.co/Wr9yot1say",
       "original_en": "Es la amiga de Taddei, la que la defendía, ahí sigue avalada por Sheinbaum https://t.co/Wr9yot1say",
-      "views": 22255,
-      "views_label": "22,255",
-      "likes": 1996,
-      "reposts": 784,
-      "replies": 63,
-      "quotes": 6,
-      "bookmarks": 10,
+      "views": 30650,
+      "views_label": "30,650",
+      "likes": 2817,
+      "reposts": 1108,
+      "replies": 78,
+      "quotes": 8,
+      "bookmarks": 12,
       "url": "https://x.com/LillyTellez/status/2128869679435518439",
       "status_url": "https://x.com/LillyTellez/status/2128869679435518439",
       "created_local": "2026-12-04 09:10",
@@ -267,8 +265,94 @@
       "media": [],
       "star": true,
       "highlight": true,
-      "quote": false,
+      "quote": true,
       "top10_rank": 7,
+      "category": "Elecciones e INE"
+    },
+    {
+      "id": "2128910575233126469",
+      "handle": "@LillyTellez",
+      "display_name": "Lilly Téllez",
+      "name": "Lilly Téllez",
+      "followers": 1128795,
+      "text": "La presidente miente.\nMis señalamientos no obedecen a una estrategia electoral.\nDesde hace siete años he señalado persistentemente que Morena está en el poder por una asociación con cárteles. El gobierno de Sheinbaum es ilegítimo porque fue financiado con dinero del crimen organizado. Lo sabemos todos y hay pruebas. Los narcopolíticos tomaron la decisión de acceder al poder con un narcopacto y ahora deben asumir las consecuencias de ser señalados como lo que son: narcopolíticos.\nYo he presentado iniciativas con mis propuestas, el problema que tiene la presidente es que se le calienta la cabeza y muestra su hipocresía ante mi propuesta de exhibir, confrontar y denunciar a los narcopolíticos de su narcopartido.\nNo me callaré, los mexicanos merecen conocer la verdad. Seguiré luchando por liberar a México de la mafiocracia para lograr la paz.",
+      "original_en": "La presidente miente.\nMis señalamientos no obedecen a una estrategia electoral.\nDesde hace siete años he señalado persistentemente que Morena está en el poder por una asociación con cárteles. El gobierno de Sheinbaum es ilegítimo porque fue financiado con dinero del crimen organizado. Lo sabemos todos y hay pruebas. Los narcopolíticos tomaron la decisión de acceder al poder con un narcopacto y ahora deben asumir las consecuencias de ser señalados como lo que son: narcopolíticos.\nYo he presentado iniciativas con mis propuestas, el problema que tiene la presidente es que se le calienta la cabeza y muestra su hipocresía ante mi propuesta de exhibir, confrontar y denunciar a los narcopolíticos de su narcopartido.\nNo me callaré, los mexicanos merecen conocer la verdad. Seguiré luchando por liberar a México de la mafiocracia para lograr la paz.",
+      "views": 30060,
+      "views_label": "30,060",
+      "likes": 1962,
+      "reposts": 829,
+      "replies": 404,
+      "quotes": 24,
+      "bookmarks": 10,
+      "url": "https://x.com/LillyTellez/status/2128910575233126469",
+      "status_url": "https://x.com/LillyTellez/status/2128910575233126469",
+      "created_local": "2026-12-04 11:53",
+      "created_at": "2026-12-04T17:53:29.000Z",
+      "posted_at": "2026-12-04T17:53:29.000Z",
+      "lang": "es",
+      "media": [],
+      "star": true,
+      "highlight": true,
+      "quote": true,
+      "top10_rank": 8,
+      "category": "Elecciones e INE"
+    },
+    {
+      "id": "2128911304056606777",
+      "handle": "@LillyTellez",
+      "display_name": "Lilly Téllez",
+      "name": "Lilly Téllez",
+      "followers": 1128795,
+      "text": "Aquí una propuesta para Sheinbaum:\nSaque sus tacones del INE‼️ https://t.co/gIPtmC6W07",
+      "original_en": "Aquí una propuesta para Sheinbaum:\nSaque sus tacones del INE‼️ https://t.co/gIPtmC6W07",
+      "views": 27882,
+      "views_label": "27,882",
+      "likes": 2520,
+      "reposts": 1001,
+      "replies": 71,
+      "quotes": 7,
+      "bookmarks": 12,
+      "url": "https://x.com/LillyTellez/status/2128911304056606777",
+      "status_url": "https://x.com/LillyTellez/status/2128911304056606777",
+      "created_local": "2026-12-04 11:56",
+      "created_at": "2026-12-04T17:56:22.000Z",
+      "posted_at": "2026-12-04T17:56:22.000Z",
+      "lang": "es",
+      "media": [],
+      "star": true,
+      "highlight": true,
+      "quote": true,
+      "top10_rank": 9,
+      "category": "Elecciones e INE"
+    },
+    {
+      "id": "2128968443101663496",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 105564,
+      "text": "Esto hace el @inemexico cuando votas por la oposición. \n\n#NoALaSobrerrepresentación https://t.co/NKepPkqTSA",
+      "original_en": "Esto hace el @inemexico cuando votas por la oposición. \n\n#NoALaSobrerrepresentación https://t.co/NKepPkqTSA",
+      "views": 27648,
+      "views_label": "27,648",
+      "likes": 439,
+      "reposts": 178,
+      "replies": 420,
+      "quotes": 10,
+      "bookmarks": 7,
+      "url": "https://x.com/JorgeRoHe/status/2128968443101663496",
+      "status_url": "https://x.com/JorgeRoHe/status/2128968443101663496",
+      "created_local": "2026-12-04 15:43",
+      "created_at": "2026-12-04T21:43:25.000Z",
+      "posted_at": "2026-12-04T21:43:25.000Z",
+      "lang": null,
+      "media": [
+        "video"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "top10_rank": 10,
       "category": "Elecciones e INE"
     },
     {
@@ -279,13 +363,13 @@
       "followers": 105564,
       "text": "Comenzó una nueva era para la oposición en México. En @AccionNacional seguimos con el compromiso de defender la democracia y la libertad.\n\nSeguiremos exigiendo que el @INEMexico actúe con imparcialidad y sea un verdadero árbitro electoral, libre de cualquier presión del régimen. https://t.co/gwkN0dFrg3",
       "original_en": "Comenzó una nueva era para la oposición en México. En @AccionNacional seguimos con el compromiso de defender la democracia y la libertad.\n\nSeguiremos exigiendo que el @INEMexico actúe con imparcialidad y sea un verdadero árbitro electoral, libre de cualquier presión del régimen. https://t.co/gwkN0dFrg3",
-      "views": 21762,
-      "views_label": "21,762",
-      "likes": 403,
-      "reposts": 170,
-      "replies": 199,
-      "quotes": 8,
-      "bookmarks": 6,
+      "views": 23144,
+      "views_label": "23,144",
+      "likes": 453,
+      "reposts": 196,
+      "replies": 264,
+      "quotes": 10,
+      "bookmarks": 9,
       "url": "https://x.com/JorgeRoHe/status/2128888437293945079",
       "status_url": "https://x.com/JorgeRoHe/status/2128888437293945079",
       "created_local": "2026-12-04 10:25",
@@ -298,7 +382,6 @@
       "star": true,
       "highlight": true,
       "quote": false,
-      "top10_rank": 8,
       "category": "Elecciones e INE"
     },
     {
@@ -309,12 +392,12 @@
       "followers": 105564,
       "text": "En @AccionNacional propusimos bajar el impuesto por litro para que la gasolina sea más barata. \n\n¡Sí hay soluciones para México! \n\n#SolucionesParaMéxico https://t.co/NBTHkjUVlF",
       "original_en": "En @AccionNacional propusimos bajar el impuesto por litro para que la gasolina sea más barata. \n\n¡Sí hay soluciones para México! \n\n#SolucionesParaMéxico https://t.co/NBTHkjUVlF",
-      "views": 20961,
-      "views_label": "20,961",
+      "views": 22169,
+      "views_label": "22,169",
       "likes": 257,
-      "reposts": 101,
-      "replies": 64,
-      "quotes": 0,
+      "reposts": 107,
+      "replies": 101,
+      "quotes": 1,
       "bookmarks": 0,
       "url": "https://x.com/JorgeRoHe/status/2128879425890439565",
       "status_url": "https://x.com/JorgeRoHe/status/2128879425890439565",
@@ -328,36 +411,7 @@
       "star": true,
       "highlight": true,
       "quote": false,
-      "top10_rank": 9,
       "category": "Economía y empleo"
-    },
-    {
-      "id": "2128938098855940475",
-      "handle": "@LillyTellez",
-      "display_name": "Lilly Téllez",
-      "name": "Lilly Téllez",
-      "followers": 1128795,
-      "text": "Propuesta a la presidente @Claudiashein :\n\nRompa el narcopacto‼️",
-      "original_en": "Propuesta a la presidente @Claudiashein :\n\nRompa el narcopacto‼️",
-      "views": 19524,
-      "views_label": "19,524",
-      "likes": 1433,
-      "reposts": 275,
-      "replies": 224,
-      "quotes": 10,
-      "bookmarks": 7,
-      "url": "https://x.com/LillyTellez/status/2128938098855940475",
-      "status_url": "https://x.com/LillyTellez/status/2128938098855940475",
-      "created_local": "2026-12-04 13:42",
-      "created_at": "2026-12-04T19:42:51.000Z",
-      "posted_at": "2026-12-04T19:42:51.000Z",
-      "lang": "es",
-      "media": [],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "top10_rank": 10,
-      "category": "Seguridad"
     },
     {
       "id": "2128894295427977289",
@@ -367,12 +421,12 @@
       "followers": 105564,
       "text": "Bueno… ante tus 200 tweets diarios para llamarme la atención, te respondo:  Fui ALCALDE en BJ Orangután.  Métele… dale duro.  Acá te ayudo con tu rating.  Se entiende que ha de ser duro que en Morena ya ni quien te pele.  Ahí luego te digo que opinan tus “compañeros” de ti. https://t.co/f8SuPAGcnl",
       "original_en": "Bueno… ante tus 200 tweets diarios para llamarme la atención, te respondo:  Fui ALCALDE en BJ Orangután.  Métele… dale duro.  Acá te ayudo con tu rating.  Se entiende que ha de ser duro que en Morena ya ni quien te pele.  Ahí luego te digo que opinan tus “compañeros” de ti. https://t.co/f8SuPAGcnl",
-      "views": 19489,
-      "views_label": "19,489",
-      "likes": 230,
+      "views": 20566,
+      "views_label": "20,566",
+      "likes": 232,
       "reposts": 104,
-      "replies": 13,
-      "quotes": 0,
+      "replies": 28,
+      "quotes": 2,
       "bookmarks": 0,
       "url": "https://x.com/JorgeRoHe/status/2128894295427977289",
       "status_url": "https://x.com/JorgeRoHe/status/2128894295427977289",
@@ -387,56 +441,29 @@
       "category": "Gobierno y políticas públicas"
     },
     {
-      "id": "2128968443101663496",
+      "id": "2129014621616959882",
       "handle": "@JorgeRoHe",
       "display_name": "Jorge Romero Herrera",
       "name": "Jorge Romero Herrera",
       "followers": 105564,
-      "text": "Esto hace el @inemexico cuando votas por la oposición. \n\n#NoALaSobrerrepresentación https://t.co/NKepPkqTSA",
-      "original_en": "Esto hace el @inemexico cuando votas por la oposición. \n\n#NoALaSobrerrepresentación https://t.co/NKepPkqTSA",
-      "views": 17802,
-      "views_label": "17,802",
-      "likes": 297,
-      "reposts": 109,
-      "replies": 43,
+      "text": "Desde @AccionNacional exigimos un árbitro electoral imparcial que garantice elecciones limpias, equitativas y justas. \n\nLa voluntad popular debe reflejarse como se expresa en las urnas, no distorsionarse con sobrerrepresentación, chapulineo y engaños. ¡México es democrático y https://t.co/5IIgYZSwz8",
+      "original_en": "Desde @AccionNacional exigimos un árbitro electoral imparcial que garantice elecciones limpias, equitativas y justas. \n\nLa voluntad popular debe reflejarse como se expresa en las urnas, no distorsionarse con sobrerrepresentación, chapulineo y engaños. ¡México es democrático y https://t.co/5IIgYZSwz8",
+      "views": 17033,
+      "views_label": "17,033",
+      "likes": 345,
+      "reposts": 134,
+      "replies": 51,
       "quotes": 0,
-      "bookmarks": 2,
-      "url": "https://x.com/JorgeRoHe/status/2128968443101663496",
-      "status_url": "https://x.com/JorgeRoHe/status/2128968443101663496",
-      "created_local": "2026-12-04 15:43",
-      "created_at": "2026-12-04T21:43:25.000Z",
-      "posted_at": "2026-12-04T21:43:25.000Z",
+      "bookmarks": 1,
+      "url": "https://x.com/JorgeRoHe/status/2129014621616959882",
+      "status_url": "https://x.com/JorgeRoHe/status/2129014621616959882",
+      "created_local": "2026-12-04 18:46",
+      "created_at": "2026-12-05T00:46:55.000Z",
+      "posted_at": "2026-12-05T00:46:55.000Z",
       "lang": null,
       "media": [
-        "video"
+        "photo"
       ],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "category": "Elecciones e INE"
-    },
-    {
-      "id": "2128910575233126469",
-      "handle": "@LillyTellez",
-      "display_name": "Lilly Téllez",
-      "name": "Lilly Téllez",
-      "followers": 1128795,
-      "text": "La presidente miente.\nMis señalamientos no obedecen a una estrategia electoral.\nDesde hace siete años he señalado persistentemente que Morena está en el poder por una asociación con cárteles. El gobierno de Sheinbaum es ilegítimo porque fue financiado con dinero del crimen organizado. Lo sabemos todos y hay pruebas. Los narcopolíticos tomaron la decisión de acceder al poder con un narcopacto y ahora deben asumir las consecuencias de ser señalados como lo que son: narcopolíticos.\nYo he presentado iniciativas con mis propuestas, el problema que tiene la presidente es que se le calienta la cabeza y muestra su hipocresía ante mi propuesta de exhibir, confrontar y denunciar a los narcopolíticos de su narcopartido.\nNo me callaré, los mexicanos merecen conocer la verdad. Seguiré luchando por liberar a México de la mafiocracia para lograr la paz.",
-      "original_en": "La presidente miente.\nMis señalamientos no obedecen a una estrategia electoral.\nDesde hace siete años he señalado persistentemente que Morena está en el poder por una asociación con cárteles. El gobierno de Sheinbaum es ilegítimo porque fue financiado con dinero del crimen organizado. Lo sabemos todos y hay pruebas. Los narcopolíticos tomaron la decisión de acceder al poder con un narcopacto y ahora deben asumir las consecuencias de ser señalados como lo que son: narcopolíticos.\nYo he presentado iniciativas con mis propuestas, el problema que tiene la presidente es que se le calienta la cabeza y muestra su hipocresía ante mi propuesta de exhibir, confrontar y denunciar a los narcopolíticos de su narcopartido.\nNo me callaré, los mexicanos merecen conocer la verdad. Seguiré luchando por liberar a México de la mafiocracia para lograr la paz.",
-      "views": 15925,
-      "views_label": "15,925",
-      "likes": 1050,
-      "reposts": 414,
-      "replies": 231,
-      "quotes": 18,
-      "bookmarks": 5,
-      "url": "https://x.com/LillyTellez/status/2128910575233126469",
-      "status_url": "https://x.com/LillyTellez/status/2128910575233126469",
-      "created_local": "2026-12-04 11:53",
-      "created_at": "2026-12-04T17:53:29.000Z",
-      "posted_at": "2026-12-04T17:53:29.000Z",
-      "lang": "es",
-      "media": [],
       "star": true,
       "highlight": true,
       "quote": false,
@@ -450,11 +477,11 @@
       "followers": 105564,
       "text": "Resumen del conflicto… @CartonCalderon https://t.co/6l6SroJTsJ",
       "original_en": "Resumen del conflicto… @CartonCalderon https://t.co/6l6SroJTsJ",
-      "views": 15594,
-      "views_label": "15,594",
-      "likes": 330,
-      "reposts": 103,
-      "replies": 23,
+      "views": 16022,
+      "views_label": "16,022",
+      "likes": 324,
+      "reposts": 109,
+      "replies": 32,
       "quotes": 2,
       "bookmarks": 0,
       "url": "https://x.com/JorgeRoHe/status/2128850330632732788",
@@ -472,87 +499,62 @@
       "category": "Otros"
     },
     {
-      "id": "2128674267332034961",
-      "handle": "@samuel_garcias",
-      "display_name": "Samuel García",
-      "name": "Samuel García",
-      "followers": 444209,
-      "text": "1.5 BILLONES DE DÓLARES de inversión para la fábrica techada más grande de VOLVO en México, que obviamente está en NUEVO LEÓN. \n\nSomos el motor económico de México.  ¡A seguir jalando! 🦁👊🏻 https://t.co/GR1tS22MUF",
-      "original_en": "1.5 BILLONES DE DÓLARES de inversión para la fábrica techada más grande de VOLVO en México, que obviamente está en NUEVO LEÓN. \n\nSomos el motor económico de México.  ¡A seguir jalando! 🦁👊🏻 https://t.co/GR1tS22MUF",
-      "views": 13144,
-      "views_label": "13,144",
-      "likes": 143,
-      "reposts": 10,
-      "replies": 60,
-      "quotes": 1,
-      "bookmarks": 15,
-      "url": "https://x.com/samuel_garcias/status/2128674267332034961",
-      "status_url": "https://x.com/samuel_garcias/status/2128674267332034961",
-      "created_local": "2026-12-03 20:14",
-      "created_at": "2026-12-04T02:14:28.000Z",
-      "posted_at": "2026-12-04T02:14:28.000Z",
+      "id": "2128971327654768659",
+      "handle": "@alitomorenoc",
+      "display_name": "Alejandro Moreno",
+      "name": "Alejandro Moreno",
+      "followers": 242203,
+      "text": "Así vivimos nuestra protesta en el @INEMexico para exigir que se respete tu derecho a elegir y que nadie pueda alterar la voluntad de los mexicanos expresada en las urnas. ¡Que cada voto cuente y cada voz sea escuchada! 🇲🇽 https://t.co/810AghSqCM",
+      "original_en": "Así vivimos nuestra protesta en el @INEMexico para exigir que se respete tu derecho a elegir y que nadie pueda alterar la voluntad de los mexicanos expresada en las urnas. ¡Que cada voto cuente y cada voz sea escuchada! 🇲🇽 https://t.co/810AghSqCM",
+      "views": 7828,
+      "views_label": "7,828",
+      "likes": 966,
+      "reposts": 369,
+      "replies": 143,
+      "quotes": 6,
+      "bookmarks": 9,
+      "url": "https://x.com/alitomorenoc/status/2128971327654768659",
+      "status_url": "https://x.com/alitomorenoc/status/2128971327654768659",
+      "created_local": "2026-12-04 15:54",
+      "created_at": "2026-12-04T21:54:53.000Z",
+      "posted_at": "2026-12-04T21:54:53.000Z",
       "lang": "es",
       "media": [
         "video"
       ],
-      "star": true,
-      "highlight": true,
+      "star": false,
+      "highlight": false,
+      "quote": false,
+      "category": "Elecciones e INE"
+    },
+    {
+      "id": "2128877313567650108",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 444209,
+      "text": "Durante 5 años le hemos demostrado al mundo que el nuevo Nuevo León es el mejor lugar para invertir y hacer negocios y miles de empresas han confiado en nosotros. \n\nVolvo es una de ellas. Hoy está funcionando en Nuevo León su nueva fábrica techada más grande de México, con una https://t.co/7B5pRVWlBZ",
+      "original_en": "Durante 5 años le hemos demostrado al mundo que el nuevo Nuevo León es el mejor lugar para invertir y hacer negocios y miles de empresas han confiado en nosotros. \n\nVolvo es una de ellas. Hoy está funcionando en Nuevo León su nueva fábrica techada más grande de México, con una https://t.co/7B5pRVWlBZ",
+      "views": 5813,
+      "views_label": "5,813",
+      "likes": 71,
+      "reposts": 3,
+      "replies": 23,
+      "quotes": 3,
+      "bookmarks": 4,
+      "url": "https://x.com/samuel_garcias/status/2128877313567650108",
+      "status_url": "https://x.com/samuel_garcias/status/2128877313567650108",
+      "created_local": "2026-12-04 09:41",
+      "created_at": "2026-12-04T15:41:18.000Z",
+      "posted_at": "2026-12-04T15:41:18.000Z",
+      "lang": null,
+      "media": [
+        "photo"
+      ],
+      "star": false,
+      "highlight": false,
       "quote": false,
       "category": "Economía y empleo"
-    },
-    {
-      "id": "2128911304056606777",
-      "handle": "@LillyTellez",
-      "display_name": "Lilly Téllez",
-      "name": "Lilly Téllez",
-      "followers": 1128795,
-      "text": "Aquí una propuesta para Sheinbaum:\nSaque sus tacones del INE‼️ https://t.co/gIPtmC6W07",
-      "original_en": "Aquí una propuesta para Sheinbaum:\nSaque sus tacones del INE‼️ https://t.co/gIPtmC6W07",
-      "views": 12632,
-      "views_label": "12,632",
-      "likes": 1069,
-      "reposts": 423,
-      "replies": 43,
-      "quotes": 2,
-      "bookmarks": 6,
-      "url": "https://x.com/LillyTellez/status/2128911304056606777",
-      "status_url": "https://x.com/LillyTellez/status/2128911304056606777",
-      "created_local": "2026-12-04 11:56",
-      "created_at": "2026-12-04T17:56:22.000Z",
-      "posted_at": "2026-12-04T17:56:22.000Z",
-      "lang": "es",
-      "media": [],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "category": "Elecciones e INE"
-    },
-    {
-      "id": "2128721534781198706",
-      "handle": "@acostanaranjo",
-      "display_name": "Guadalupe Acosta Naranjo",
-      "name": "Guadalupe Acosta Naranjo",
-      "followers": 188857,
-      "text": "Nos vemos el domingo \n10 am marcha por la \ndemocracia e INE autónomo.\nCampo Marte @FCN_mx.",
-      "original_en": "Nos vemos el domingo \n10 am marcha por la \ndemocracia e INE autónomo.\nCampo Marte @FCN_mx.",
-      "views": 10427,
-      "views_label": "10,427",
-      "likes": 997,
-      "reposts": 359,
-      "replies": 195,
-      "quotes": 7,
-      "bookmarks": 6,
-      "url": "https://x.com/acostanaranjo/status/2128721534781198706",
-      "status_url": "https://x.com/acostanaranjo/status/2128721534781198706",
-      "created_local": "2026-12-03 23:22",
-      "created_at": "2026-12-04T05:22:18.000Z",
-      "posted_at": "2026-12-04T05:22:18.000Z",
-      "lang": null,
-      "media": [],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "category": "Elecciones e INE"
     }
   ],
   "hits_count": 17,
@@ -564,83 +566,83 @@
       "handle": "@RicardoBSalinas",
       "name": "Don Ricardo Salinas Pliego",
       "display_name": "Don Ricardo Salinas Pliego",
-      "hits": 2,
-      "total": 118163,
-      "views": 118163,
-      "best": 69677,
+      "hits": 1,
+      "total": 281800,
+      "views": 281800,
+      "best": 281800,
       "best_url": "https://x.com/RicardoBSalinas/status/2128952772485943504",
-      "posts": 2,
+      "posts": 1,
       "rank": 1
-    },
-    {
-      "handle": "@LillyTellez",
-      "name": "Lilly Téllez",
-      "display_name": "Lilly Téllez",
-      "hits": 5,
-      "total": 103977,
-      "views": 103977,
-      "best": 33641,
-      "best_url": "https://x.com/LillyTellez/status/2128722423377781232",
-      "posts": 5,
-      "rank": 2
-    },
-    {
-      "handle": "@JorgeRoHe",
-      "name": "Jorge Romero Herrera",
-      "display_name": "Jorge Romero Herrera",
-      "hits": 5,
-      "total": 95608,
-      "views": 95608,
-      "best": 21762,
-      "best_url": "https://x.com/JorgeRoHe/status/2128888437293945079",
-      "posts": 5,
-      "rank": 3
     },
     {
       "handle": "@m_ebrard",
       "name": "Marcelo Ebrard C.",
       "display_name": "Marcelo Ebrard C.",
       "hits": 2,
-      "total": 56800,
-      "views": 56800,
-      "best": 32911,
+      "total": 190053,
+      "views": 190053,
+      "best": 144273,
       "best_url": "https://x.com/m_ebrard/status/2128924723006308415",
       "posts": 2,
+      "rank": 2
+    },
+    {
+      "handle": "@LillyTellez",
+      "name": "Lilly Téllez",
+      "display_name": "Lilly Téllez",
+      "hits": 4,
+      "total": 128674,
+      "views": 128674,
+      "best": 40082,
+      "best_url": "https://x.com/LillyTellez/status/2128938098855940475",
+      "posts": 4,
+      "rank": 3
+    },
+    {
+      "handle": "@JorgeRoHe",
+      "name": "Jorge Romero Herrera",
+      "display_name": "Jorge Romero Herrera",
+      "hits": 6,
+      "total": 126582,
+      "views": 126582,
+      "best": 27648,
+      "best_url": "https://x.com/JorgeRoHe/status/2128968443101663496",
+      "posts": 6,
       "rank": 4
     },
     {
       "handle": "@Claudiashein",
       "name": "Claudia Sheinbaum Pardo",
       "display_name": "Claudia Sheinbaum Pardo",
-      "hits": 1,
-      "total": 54115,
-      "views": 54115,
-      "best": 54115,
+      "hits": 2,
+      "total": 120490,
+      "views": 120490,
+      "best": 73124,
       "best_url": "https://x.com/Claudiashein/status/2128848091444883914",
-      "posts": 1,
+      "posts": 2,
       "rank": 5
+    },
+    {
+      "handle": "@alitomorenoc",
+      "name": "Alejandro Moreno",
+      "display_name": "Alejandro Moreno",
+      "hits": 1,
+      "total": 7828,
+      "views": 7828,
+      "best": 7828,
+      "best_url": "https://x.com/alitomorenoc/status/2128971327654768659",
+      "posts": 1,
+      "rank": 6
     },
     {
       "handle": "@samuel_garcias",
       "name": "Samuel García",
       "display_name": "Samuel García",
       "hits": 1,
-      "total": 13144,
-      "views": 13144,
-      "best": 13144,
-      "best_url": "https://x.com/samuel_garcias/status/2128674267332034961",
-      "posts": 1,
-      "rank": 6
-    },
-    {
-      "handle": "@acostanaranjo",
-      "name": "Guadalupe Acosta Naranjo",
-      "display_name": "Guadalupe Acosta Naranjo",
-      "hits": 1,
-      "total": 10427,
-      "views": 10427,
-      "best": 10427,
-      "best_url": "https://x.com/acostanaranjo/status/2128721534781198706",
+      "total": 5813,
+      "views": 5813,
+      "best": 5813,
+      "best_url": "https://x.com/samuel_garcias/status/2128877313567650108",
       "posts": 1,
       "rank": 7
     }
@@ -649,12 +651,12 @@
     "rank": 1,
     "of": 7,
     "handle": "@RicardoBSalinas",
-    "hits": 2,
-    "total": 118163,
-    "best": 69677,
+    "hits": 1,
+    "total": 281800,
+    "best": 281800,
     "best_url": "https://x.com/RicardoBSalinas/status/2128952772485943504",
-    "best_views": 69677,
-    "total_views": 118163,
+    "best_views": 281800,
+    "total_views": 281800,
     "rank_among_watchlist": 1,
     "total_accounts": 7,
     "vs_5k": "done",
@@ -663,8 +665,8 @@
   "no_hits": [
     {
       "handle": "@MaruCampos_G",
-      "reason": "1 post(s) original(es) en 24 h; máximo 638 vistas.",
-      "max_views": 638
+      "reason": "2 post(s) original(es) en 24 h; máximo 1,194 vistas.",
+      "max_views": 1194
     },
     {
       "handle": "@OHarfuch",
@@ -672,15 +674,15 @@
       "max_views": 0
     },
     {
-      "handle": "@alitomorenoc",
-      "reason": "13 post(s) original(es) en 24 h; máximo 4,614 vistas.",
-      "max_views": 4614
+      "handle": "@acostanaranjo",
+      "reason": "Sin posts originales en las últimas 24 h.",
+      "max_views": 0
     }
   ],
   "previous_day": {
-    "date": "2026-12-04 (corte 06:00)",
-    "hits_count": 31,
-    "total_views": 1119337
+    "date": "2026-12-04 (corte 17:00)",
+    "hits_count": 17,
+    "total_views": 452234
   },
   "trend_input_only_posts": [],
   "trend_input_only": [],
@@ -689,91 +691,85 @@
       "rank": 1,
       "handle": "@RicardoBSalinas",
       "url": "https://x.com/RicardoBSalinas/status/2128952772485943504",
-      "draft_en": "No todo lo que circula en redes es cierto. Antes de compartir, revisa la fuente y piénsalo dos veces.\nLa libertad de expresión vale más cuando va de la mano de la verdad. Ciudadanos informados, país libre. 📲🇲🇽",
-      "video_tip": "Video vertical de 15 s: un celular con un titular borroso; aparecen rótulos \"¿Quién lo dice?\" y \"¿Dónde está la fuente?\". Cierra él a cámara, sereno y sonriente: \"Piensa antes de compartir\". Sin logotipos de medios reales, nombres ni cifras.",
+      "draft_en": "Las mentiras corren rápido, pero la verdad llega más lejos. Ante el ruido: calma, buen humor y a seguir trabajando. El mejor desmentido siempre será un día productivo. 😌💼🇲🇽",
+      "video_tip": "Video vertical de 15 s: un celular lleno de notificaciones y titulares borrosos; corte a una oficina que se ilumina al amanecer, café, agenda abierta y equipo que llega a trabajar. Rótulos \"Calma\" · \"Verdad\" · \"Trabajo\". Cierre sereno con sonrisa a cámara; sin nombres, medios ni cifras.",
       "keywords": [
-        "nota falsa",
         "verdad",
-        "fuente",
-        "libertad",
-        "redes"
+        "calma",
+        "buen humor",
+        "trabajo",
+        "México"
       ]
     },
     {
       "rank": 3,
-      "handle": "@RicardoBSalinas",
-      "url": "https://x.com/RicardoBSalinas/status/2128678530414432458",
-      "draft_en": "La historia nos enseña que las grandes épocas nacen de la curiosidad, el trabajo y la visión de quienes se atreven a mirar lejos.\nMéxico tiene raíces profundas y talento de sobra: cuidar nuestra cultura es invertir en nuestro futuro. 📜🇲🇽",
-      "video_tip": "Video de 20 s: páginas antiguas que se hojean en primer plano, luz sobre un grabado, corte a jóvenes que recorren un museo o una biblioteca. Rótulo final \"Raíces profundas, futuro grande\". Música suave; sin nombres, partidos ni cifras.",
+      "handle": "@Claudiashein",
+      "url": "https://x.com/Claudiashein/status/2128848091444883914",
+      "draft_en": "Nuestras raíces son nuestra mayor riqueza: manos que convierten flores, color y tradición en arte que el mundo admira. Cuidar la cultura también es abrir oportunidades para quienes la crean todos los días. 🌺🇲🇽",
+      "video_tip": "Video vertical de 20 s: manos de artesanos que forman un tapete de flores y aserrín, toma cenital que revela el diseño completo, niños que miran asombrados. Rótulo final \"Raíces que dan futuro\". Música tradicional suave; sin nombres, partidos ni cifras.",
       "keywords": [
-        "historia",
         "cultura",
-        "potencia cultural",
-        "visión",
-        "futuro"
+        "raíces",
+        "artesanos",
+        "patrimonio",
+        "México"
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "handle": "@m_ebrard",
       "url": "https://x.com/m_ebrard/status/2128895403076538555",
-      "draft_en": "Cada compra en la tiendita de la esquina, en el mercado o en el negocio del barrio sostiene empleos y sueños.\nCuando el consumidor confía y el emprendedor se atreve, la economía se mueve para todos. ¡A echarle ganas! 🛍️💪🇲🇽",
-      "video_tip": "Video vertical de 15 s: negocios de barrio que suben la cortina, una cajera que sonríe, una familia que sale con bolsas. Rótulos \"Confianza\" · \"Trabajo\" · \"Libertad\". Ritmo alegre; sin marcas, nombres ni cifras.",
+      "draft_en": "Cuando la gente confía, compra; cuando compra, el pequeño negocio crece y contrata. El consumo no se decreta: se gana con estabilidad, crédito responsable y libertad para emprender. 🛍️📈🇲🇽",
+      "video_tip": "Video de 15 a 20 s: una tiendita que sube la cortina, una clienta que paga con el celular, el dueño que acomoda mercancía nueva y cuelga un letrero de \"Se solicita personal\". Rótulos \"Confianza\" · \"Crédito\" · \"Empleo\". Ritmo alegre; sin marcas, nombres ni cifras.",
       "keywords": [
-        "Buen Fin",
-        "comercio",
-        "emprendedor",
+        "confianza",
+        "consumo",
+        "pequeño negocio",
         "empleo",
-        "confianza"
+        "libertad"
       ]
     }
   ],
   "last24h": {
-    "start": "2026-12-03T22:50:00Z",
-    "end": "2026-12-04T22:50:00Z"
+    "start": "2026-12-04T11:50:00Z",
+    "end": "2026-12-05T11:50:00Z"
   },
-  "virals_narrative": "Ventana: del 3 dic, 4:50 p.m. al 4 dic, 4:50 p.m. (hora del centro de México). 33 posts originales revisados (sin respuestas ni reposts) de 10 cuentas; 17 superaron 5,000 vistas y 17 pasaron de 10,000. Sin publicación arriba de 5,000: @MaruCampos_G (1 post(s) original(es) en 24 h; máximo 638 vistas.), @OHarfuch (Sin posts originales en las últimas 24 h.), @alitomorenoc (13 post(s) original(es) en 24 h; máximo 4,614 vistas.). Sin sección Rivales nueva (corrida de la tarde; se conserva la de la mañana).",
+  "virals_narrative": "Ventana: del 4 dic, 5:50 a.m. al 5 dic, 5:50 a.m. (hora del centro de México). 30 posts originales revisados (sin respuestas ni reposts) de las 10 cuentas; 17 superaron 5,000 vistas y 15 pasaron de 10,000; 13 ya estaban en el corte de ayer 5:00 p.m. (no se cuentan doble en semana/mes). Sin publicación arriba de 5,000: @MaruCampos_G (2 post(s) original(es) en 24 h; máximo 1,194 vistas.), @OHarfuch (Sin posts originales en las últimas 24 h.), @acostanaranjo (Sin posts originales en las últimas 24 h.).",
   "patterns": [
-    "Desmentir con humor y video: @RicardoBSalinas \"NOTA FALSA… volé a mi casita\" 69,677",
-    "Cultura e historia: @RicardoBSalinas Crónica de Núremberg 48,486; @Claudiashein \"México es maravilloso… potencia cultural\" 54,115",
-    "Exigencia directa a la Presidenta: @LillyTellez 5 posts de 12,632 a 33,641 (narcopacto, INE, Taddei)",
-    "Oposición e INE: @JorgeRoHe \"nueva era para la oposición\" 21,762, gasolina más barata 20,961, INE 17,802",
-    "Pleito personal en cita: @JorgeRoHe \"Orangután\" 19,489 (alcance, poco apoyo: 230 likes)",
-    "Datos económicos positivos: @m_ebrard Buen Fin 2026 23,889",
-    "Inversión con video: @samuel_garcias Volvo en Nuevo León 13,144",
-    "Convocatoria a marcha: @acostanaranjo marcha del domingo en Campo Marte 10,427",
-    "No jalan: actividades partidistas en serie (@alitomorenoc 13 posts, máximo 4,614) y obra pública local (@MaruCampos_G 638)"
+    "Desmentir con humor y video: @RicardoBSalinas nota falsa 281,800",
+    "Alcance sin conexión: @m_ebrard condolencias 144,273 con solo 127 likes",
+    "Orgullo cultural: @Claudiashein \"México es maravilloso\" 73,124",
+    "Servicio con imagen concreta: @Claudiashein centro de salud en Oaxaca 47,366",
+    "Buena noticia económica con dato: @m_ebrard Buen Fin 45,780",
+    "Exigencia directa a la Presidenta: @LillyTellez 4 posts, 128,674",
+    "Propuesta concreta de bolsillo: @JorgeRoHe gasolina más barata 22,169"
   ],
-  "narrative_synthesis": "Jueves en la noche y viernes con la oposición todavía en el INE y convocando a la marcha del domingo, Lilly Téllez confrontando a la Presidenta y una nota falsa sobre Ricardo Salinas que él desmintió en video. @RicardoBSalinas sumó 118,163 en 2; @LillyTellez 103,977 en 5; @JorgeRoHe 95,608 en 5; @m_ebrard 56,800 en 2; @Claudiashein 54,115 en 1; @samuel_garcias 13,144 en 1 de 3; @acostanaranjo 10,427 en 1 de 2. @alitomorenoc (13 posts, máximo 4,614) y @MaruCampos_G (1 post, 638) no pasaron de 5,000; @OHarfuch no publicó originales.",
+  "narrative_synthesis": "Viernes con la nota falsa del atentado contra Ricardo Salinas como tema propio: él la desmintió con humor y video y fue el post más visto de la lista. La Presidenta reportó 138 detenidos en la Operación Enjambre y le pidió al PAN \"hacer campaña\" en lugar de pedir la renuncia del consejero Espadas; Téllez respondió con cuatro posts. Ebrard presumió el récord del Buen Fin (241,500 mdp) y Romero confirmó alianzas PAN-PRI en tres estados.",
   "trend_keywords": [
     "nota falsa",
-    "verdad",
-    "cultura",
-    "potencia cultural",
-    "historia",
-    "Crónica de Núremberg",
-    "INE",
-    "oposición",
-    "democracia",
-    "#NoALaSobrerrepresentación",
-    "marcha",
-    "Campo Marte",
-    "narcopacto",
-    "Taddei",
-    "gasolina",
-    "impuesto",
+    "desmiente",
     "Buen Fin",
-    "inversión",
-    "Volvo",
-    "Nuevo León"
+    "récord",
+    "potencia cultural",
+    "cultura",
+    "salud",
+    "Operación Enjambre",
+    "narcopacto",
+    "INE",
+    "árbitro",
+    "sobrerrepresentación",
+    "gasolina",
+    "alianza",
+    "Fuerza Civil",
+    "Volvo"
   ],
   "trend_radar": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "title": "Trends and post ideas",
     "window": {
-      "end": "2026-12-04T22:50:00+00:00",
-      "label24": "03.12 22:50 - 04.12 22:50 UTC",
-      "label48": "02.12 22:50 - 04.12 22:50 UTC"
+      "end": "2026-12-05T11:50:00+00:00",
+      "label24": "04.12 11:50 - 05.12 11:50 UTC",
+      "label48": "03.12 11:50 - 05.12 11:50 UTC"
     },
     "corpus": {
       "posts": 17,
@@ -786,37 +782,37 @@
       }
     },
     "summary": {
-      "top10_line": "1) @RicardoBSalinas \"Pues no sé de cuál Ricardo Salinas hablan en esa NOTA FALSA.\" 69,677; 2) @Claudiashein \"México es maravilloso. Somos potencia cultural gracias a las\" 54,115; 3) @RicardoBSalinas \"Fíjense en esta joya absoluta de la historia humana que resg\" 48,486; 4) @LillyTellez \"Agradezco a mi compañera Senadora @VeroRdzSLP\" 33,641; 5) @m_ebrard \"Lamento mucho el fallecimiento de Adalberto Aranda , maestro\" 32,911; 6) @m_ebrard \"Buenos datos del Buen Fin 2026 !! https://t.co/uKL89rq3cm\" 23,889; 7) @LillyTellez \"Es la amiga de Taddei, la que la defendía, ahí sigue avalada\" 22,255; 8) @JorgeRoHe \"Comenzó una nueva era para la oposición en México. En @Accio\" 21,762; 9) @JorgeRoHe \"En @AccionNacional propusimos bajar el impuesto por litro pa\" 20,961; 10) @LillyTellez \"Propuesta a la presidente @Claudiashein :\" 19,524.",
-      "headline": "Tarde del 4 de diciembre: @RicardoBSalinas 1º de 7 con 118,163 en 2 originales (desmentido de la nota falsa en video 69,677; Crónica de Núremberg 48,486); @LillyTellez 2ª con 103,977 en 5; @JorgeRoHe 3º con 95,608 en 5.",
-      "takeaway": "Ricardo encabezó la tarde con dos posts sin pleito: el desmentido con humor de una nota falsa (69,677) y la joya histórica de sus colecciones (48,486, casi el doble que a las 6:00). Le siguieron Lilly Téllez con acusaciones y exigencias a la Presidenta (5 posts, 103,977) y Jorge Romero con INE, gasolina y la 'nueva era de la oposición' (95,608). Lo cultural también jaló en Sheinbaum ('México es maravilloso… potencia cultural', 54,115) y lo económico en Ebrard (Buen Fin, 23,889). Los borradores van por verificar antes de compartir, cultura e historia como inversión en el futuro, y el comercio de barrio, sin nombres ni ataques.",
+      "top10_line": "1) @RicardoBSalinas \"Pues no sé de cuál Ricardo Salinas hablan en esa NOTA FALSA.\" 281,800; 2) @m_ebrard \"Lamento mucho el fallecimiento de Adalberto Aranda , maestro\" 144,273; 3) @Claudiashein \"México es maravilloso. Somos potencia cultural gracias a las\" 73,124; 4) @Claudiashein \"¡La salud es un derecho, no un privilegio!\" 47,366; 5) @m_ebrard \"Buenos datos del Buen Fin 2026 !! https://t.co/uKL89rq3cm\" 45,780; 6) @LillyTellez \"Propuesta a la presidente @Claudiashein :\" 40,082; 7) @LillyTellez \"Es la amiga de Taddei, la que la defendía, ahí sigue avalada\" 30,650; 8) @LillyTellez \"La presidente miente.\" 30,060; 9) @LillyTellez \"Aquí una propuesta para Sheinbaum:\" 27,882; 10) @JorgeRoHe \"Esto hace el @inemexico cuando votas por la oposición.\" 27,648.",
+      "headline": "Mañana del 5 de diciembre: @RicardoBSalinas queda 1.º de 7 con 281,800 vistas en 1 original (desmiente con humor la nota falsa del atentado); @m_ebrard 2.º con 190,053 en 2 (condolencias por Adalberto Aranda, 144,273, y Buen Fin, 45,780); @LillyTellez 3.ª con 128,674 en 4 (exigencias a la Presidenta). @OHarfuch sin originales; @MaruCampos_G y @acostanaranjo sin publicación arriba de 5,000.",
+      "takeaway": "Lo que jala: (1) desmentir con calma, humor y video (@RicardoBSalinas, 281,800); (2) buena noticia económica con dato duro (@m_ebrard, Buen Fin récord, 45,780); (3) orgullo cultural (@Claudiashein, \"potencia cultural\", 73,124); (4) obra de servicio con imagen concreta (@Claudiashein, centro de salud, 47,366); (5) exigencia directa a la Presidenta (@LillyTellez, 4 posts, 128,674). Lo que no jala: series de actividades partidistas (@alitomorenoc, 8 posts de 1,334 a 3,272), obra local sin historia (@MaruCampos_G, 1,023 y 1,194) y promoción personal (@samuel_garcias, audiolibro 4,970).",
       "stats": {
         "all": {
           "n": 17,
-          "trend_n": 3,
-          "trend_pct": 18,
-          "avg_trend": 26892,
-          "avg_other": 26540,
-          "median_trend": 21762,
-          "median_other": 20242,
+          "trend_n": 0,
+          "trend_pct": 0,
+          "avg_trend": null,
+          "avg_other": 50661,
+          "median_trend": null,
+          "median_other": 27882,
           "verdicts": {
-            "tendencia": 3,
-            "visual": 7,
-            "autor/audiencia": 7,
+            "tendencia": 0,
+            "visual": 11,
+            "autor/audiencia": 6,
             "coincidencia/otro": 0
           }
         },
         "watchlist": {
           "n": 17,
-          "trend_n": 3,
-          "trend_pct": 18,
-          "avg_trend": 26892,
-          "avg_other": 26540,
-          "median_trend": 21762,
-          "median_other": 20242,
+          "trend_n": 0,
+          "trend_pct": 0,
+          "avg_trend": null,
+          "avg_other": 50661,
+          "median_trend": null,
+          "median_other": 27882,
           "verdicts": {
-            "tendencia": 3,
-            "visual": 7,
-            "autor/audiencia": 7,
+            "tendencia": 0,
+            "visual": 11,
+            "autor/audiencia": 6,
             "coincidencia/otro": 0
           }
         },
@@ -837,171 +833,193 @@
         },
         "top10": {
           "n": 10,
-          "trend_n": 2,
-          "trend_pct": 20,
-          "avg_trend": 35124,
-          "avg_other": 34622,
-          "median_trend": 35124,
-          "median_other": 28400,
+          "trend_n": 0,
+          "trend_pct": 0,
+          "avg_trend": null,
+          "avg_other": 74866,
+          "median_trend": null,
+          "median_other": 42931,
           "verdicts": {
-            "tendencia": 2,
-            "visual": 4,
-            "autor/audiencia": 4,
+            "tendencia": 0,
+            "visual": 5,
+            "autor/audiencia": 5,
             "coincidencia/otro": 0
           }
         },
         "media": {
-          "video_n": 4,
-          "median_video": 19782,
-          "other_n": 13,
-          "median_other": 20961
+          "video_n": 5,
+          "median_video": 27648,
+          "other_n": 12,
+          "median_other": 28971
         }
       }
     },
     "topics": [
       {
-        "name": "Nota falsa desmentida y colecciones (@RicardoBSalinas)",
+        "name": "Nota falsa desmentida con humor (@RicardoBSalinas)",
         "keywords": [
           "nota falsa",
-          "verdad",
-          "historia",
-          "Crónica de Núremberg"
-        ],
-        "posts_24h": 2,
-        "views_24h": 118163,
-        "momentum": "nuevo",
-        "evidence": [
-          "https://x.com/RicardoBSalinas/status/2128952772485943504",
-          "https://x.com/RicardoBSalinas/status/2128678530414432458"
-        ]
-      },
-      {
-        "name": "Cultura e identidad (@Claudiashein)",
-        "keywords": [
-          "cultura",
-          "potencia cultural",
-          "México"
+          "desmiente",
+          "humor"
         ],
         "posts_24h": 1,
-        "views_24h": 54115,
+        "views_24h": 281800,
         "momentum": "nuevo",
         "evidence": [
-          "https://x.com/Claudiashein/status/2128848091444883914"
+          "https://x.com/RicardoBSalinas/status/2128952772485943504"
         ]
       },
       {
-        "name": "Exigencias a la Presidenta (@LillyTellez)",
-        "keywords": [
-          "narcopacto",
-          "INE",
-          "Taddei"
-        ],
-        "posts_24h": 5,
-        "views_24h": 103977,
-        "momentum": "sube",
-        "evidence": [
-          "https://x.com/LillyTellez/status/2128722423377781232",
-          "https://x.com/LillyTellez/status/2128869679435518439",
-          "https://x.com/LillyTellez/status/2128938098855940475",
-          "https://x.com/LillyTellez/status/2128910575233126469",
-          "https://x.com/LillyTellez/status/2128911304056606777"
-        ]
-      },
-      {
-        "name": "Oposición, INE y gasolina (@JorgeRoHe, @acostanaranjo)",
-        "keywords": [
-          "INE",
-          "oposición",
-          "#NoALaSobrerrepresentación",
-          "gasolina",
-          "marcha"
-        ],
-        "posts_24h": 6,
-        "views_24h": 106035,
-        "momentum": "sigue",
-        "evidence": [
-          "https://x.com/JorgeRoHe/status/2128888437293945079",
-          "https://x.com/JorgeRoHe/status/2128879425890439565",
-          "https://x.com/JorgeRoHe/status/2128894295427977289",
-          "https://x.com/JorgeRoHe/status/2128968443101663496",
-          "https://x.com/JorgeRoHe/status/2128850330632732788",
-          "https://x.com/acostanaranjo/status/2128721534781198706"
-        ]
-      },
-      {
-        "name": "Economía: Buen Fin e inversión (@m_ebrard, @samuel_garcias)",
+        "name": "Economía: Buen Fin récord y despedida a un maestro (@m_ebrard)",
         "keywords": [
           "Buen Fin",
-          "inversión",
-          "Volvo",
-          "Nuevo León"
+          "récord",
+          "consumo"
         ],
         "posts_24h": 2,
-        "views_24h": 37033,
+        "views_24h": 190053,
         "momentum": "nuevo",
         "evidence": [
           "https://x.com/m_ebrard/status/2128895403076538555",
-          "https://x.com/samuel_garcias/status/2128674267332034961"
+          "https://x.com/m_ebrard/status/2128924723006308415"
+        ]
+      },
+      {
+        "name": "Cultura y salud (@Claudiashein)",
+        "keywords": [
+          "potencia cultural",
+          "salud",
+          "Oaxaca"
+        ],
+        "posts_24h": 2,
+        "views_24h": 120490,
+        "momentum": "nuevo",
+        "evidence": [
+          "https://x.com/Claudiashein/status/2128848091444883914",
+          "https://x.com/Claudiashein/status/2129034262154183046"
+        ]
+      },
+      {
+        "name": "Exigencias a la Presidenta: narcopacto y Taddei (@LillyTellez)",
+        "keywords": [
+          "narcopacto",
+          "Taddei",
+          "INE"
+        ],
+        "posts_24h": 3,
+        "views_24h": 100792,
+        "momentum": "sigue",
+        "evidence": [
+          "https://x.com/LillyTellez/status/2128938098855940475",
+          "https://x.com/LillyTellez/status/2128910575233126469",
+          "https://x.com/LillyTellez/status/2128869679435518439"
+        ]
+      },
+      {
+        "name": "INE, árbitro y sobrerrepresentación (@JorgeRoHe, @alitomorenoc, @LillyTellez)",
+        "keywords": [
+          "INE",
+          "árbitro",
+          "sobrerrepresentación"
+        ],
+        "posts_24h": 5,
+        "views_24h": 103535,
+        "momentum": "sigue",
+        "evidence": [
+          "https://x.com/LillyTellez/status/2128911304056606777",
+          "https://x.com/JorgeRoHe/status/2129014621616959882",
+          "https://x.com/JorgeRoHe/status/2128968443101663496",
+          "https://x.com/JorgeRoHe/status/2128888437293945079",
+          "https://x.com/alitomorenoc/status/2128971327654768659"
+        ]
+      },
+      {
+        "name": "Propuestas y pleitos de @JorgeRoHe",
+        "keywords": [
+          "gasolina",
+          "impuestos",
+          "Orangután"
+        ],
+        "posts_24h": 3,
+        "views_24h": 58757,
+        "momentum": "nuevo",
+        "evidence": [
+          "https://x.com/JorgeRoHe/status/2128879425890439565",
+          "https://x.com/JorgeRoHe/status/2128894295427977289",
+          "https://x.com/JorgeRoHe/status/2128850330632732788"
+        ]
+      },
+      {
+        "name": "Inversión en Nuevo León (@samuel_garcias)",
+        "keywords": [
+          "inversión",
+          "Nuevo León"
+        ],
+        "posts_24h": 1,
+        "views_24h": 5813,
+        "momentum": "sigue",
+        "evidence": [
+          "https://x.com/samuel_garcias/status/2128877313567650108"
         ]
       }
     ],
     "ideas": [
       {
-        "title": "Piensa antes de compartir",
-        "topic": "Verdad y libertad",
+        "title": "La verdad llega más lejos",
+        "topic": "Verdad, calma y trabajo",
         "keywords": [
-          "nota falsa",
           "verdad",
-          "fuente",
-          "libertad",
-          "redes"
+          "calma",
+          "buen humor",
+          "trabajo",
+          "México"
         ],
         "format": "video",
         "visual_type": "video",
-        "visual": "Celular con titular borroso, rótulos de preguntas, cierre a cámara",
-        "angle": "Defender la verdad sin nombrar a nadie",
-        "hook_en": "No todo lo que circula en redes es cierto.",
-        "why": "El desmentido de la nota falsa fue su post más visto de la tarde (69,677).",
+        "visual": "Celular con notificaciones; oficina que se ilumina al amanecer",
+        "angle": "Responder al ruido con serenidad",
+        "hook_en": "Las mentiras corren rápido, pero la verdad llega más lejos.",
+        "why": "Su desmentido con humor llegó a 281,800 vistas y 4,911 likes, el más visto de la lista.",
         "x_keywords": [],
         "x_rank": null,
         "source": "watchlist"
       },
       {
-        "title": "Cuidar la cultura es invertir en el futuro",
-        "topic": "Cultura e historia",
+        "title": "La confianza mueve la economía",
+        "topic": "Consumo, crédito y pequeño negocio",
         "keywords": [
-          "historia",
-          "cultura",
-          "potencia cultural",
-          "visión",
-          "futuro"
-        ],
-        "format": "video",
-        "visual_type": "video",
-        "visual": "Páginas antiguas, grabado, jóvenes en museo",
-        "angle": "Visión de largo plazo, tono de estadista",
-        "hook_en": "La historia nos enseña que las grandes épocas nacen de la curiosidad.",
-        "why": "La Crónica de Núremberg llegó a 48,486 y el post cultural de Sheinbaum a 54,115.",
-        "x_keywords": [],
-        "x_rank": null,
-        "source": "watchlist"
-      },
-      {
-        "title": "El negocio del barrio mueve a México",
-        "topic": "Comercio y empleo",
-        "keywords": [
-          "Buen Fin",
-          "comercio",
-          "emprendedor",
+          "confianza",
+          "consumo",
+          "pequeño negocio",
           "empleo",
-          "confianza"
+          "libertad"
         ],
         "format": "video",
         "visual_type": "video",
-        "visual": "Negocios que abren, cajera, familia con bolsas",
-        "angle": "Optimismo económico sin pleito",
-        "hook_en": "Cada compra en la tiendita de la esquina sostiene empleos y sueños.",
-        "why": "Los datos del Buen Fin de Ebrard llegaron a 23,889: economía positiva conecta.",
+        "visual": "Tiendita que sube la cortina; letrero de \"Se solicita personal\"",
+        "angle": "Economía positiva sin pleito",
+        "hook_en": "Cuando la gente confía, compra.",
+        "why": "El Buen Fin récord de @m_ebrard sumó 45,780; la buena noticia económica con dato funciona.",
+        "x_keywords": [],
+        "x_rank": null,
+        "source": "watchlist"
+      },
+      {
+        "title": "Raíces que dan futuro",
+        "topic": "Cultura y artesanos",
+        "keywords": [
+          "cultura",
+          "raíces",
+          "artesanos",
+          "patrimonio",
+          "México"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "Manos que forman un tapete de flores; toma cenital",
+        "angle": "Orgullo cultural que une",
+        "hook_en": "Nuestras raíces son nuestra mayor riqueza.",
+        "why": "\"México es maravilloso\" de @Claudiashein juntó 73,124 y 2,660 likes: el orgullo cultural conecta.",
         "x_keywords": [],
         "x_rank": null,
         "source": "watchlist"
@@ -1013,7 +1031,7 @@
         "id": "2128952772485943504",
         "handle": "@RicardoBSalinas",
         "lane": "watchlist",
-        "views": 69677,
+        "views": 281800,
         "trend_match": 20,
         "verdict": "visual",
         "matched_keywords": [
@@ -1026,60 +1044,10 @@
         "note": ""
       },
       {
-        "id": "2128848091444883914",
-        "handle": "@Claudiashein",
-        "lane": "watchlist",
-        "views": 54115,
-        "trend_match": 36,
-        "verdict": "autor/audiencia",
-        "matched_keywords": [
-          "cultura",
-          "potencia cultural"
-        ],
-        "media": "sin datos",
-        "followers": 5265950,
-        "topic": null,
-        "self_quote": false,
-        "note": "media: sin datos"
-      },
-      {
-        "id": "2128678530414432458",
-        "handle": "@RicardoBSalinas",
-        "lane": "watchlist",
-        "views": 48486,
-        "trend_match": 59,
-        "verdict": "tendencia",
-        "matched_keywords": [
-          "verdad",
-          "historia",
-          "Crónica de Núremberg",
-          "INE"
-        ],
-        "media": "photo",
-        "followers": 2238473,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2128722423377781232",
-        "handle": "@LillyTellez",
-        "lane": "watchlist",
-        "views": 33641,
-        "trend_match": 0,
-        "verdict": "autor/audiencia",
-        "matched_keywords": [],
-        "media": "sin datos",
-        "followers": 1128795,
-        "topic": null,
-        "self_quote": false,
-        "note": "media: sin datos"
-      },
-      {
         "id": "2128924723006308415",
         "handle": "@m_ebrard",
         "lane": "watchlist",
-        "views": 32911,
+        "views": 144273,
         "trend_match": 0,
         "verdict": "visual",
         "matched_keywords": [],
@@ -1090,10 +1058,43 @@
         "note": ""
       },
       {
+        "id": "2128848091444883914",
+        "handle": "@Claudiashein",
+        "lane": "watchlist",
+        "views": 73124,
+        "trend_match": 36,
+        "verdict": "autor/audiencia",
+        "matched_keywords": [
+          "potencia cultural",
+          "cultura"
+        ],
+        "media": "sin datos",
+        "followers": 5265950,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: sin datos"
+      },
+      {
+        "id": "2129034262154183046",
+        "handle": "@Claudiashein",
+        "lane": "watchlist",
+        "views": 47366,
+        "trend_match": 20,
+        "verdict": "visual",
+        "matched_keywords": [
+          "salud"
+        ],
+        "media": "video",
+        "followers": 5265950,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
         "id": "2128895403076538555",
         "handle": "@m_ebrard",
         "lane": "watchlist",
-        "views": 23889,
+        "views": 45780,
         "trend_match": 20,
         "verdict": "visual",
         "matched_keywords": [
@@ -1106,62 +1107,10 @@
         "note": ""
       },
       {
-        "id": "2128869679435518439",
-        "handle": "@LillyTellez",
-        "lane": "watchlist",
-        "views": 22255,
-        "trend_match": 20,
-        "verdict": "autor/audiencia",
-        "matched_keywords": [
-          "Taddei"
-        ],
-        "media": "sin datos",
-        "followers": 1128795,
-        "topic": null,
-        "self_quote": false,
-        "note": "media: sin datos"
-      },
-      {
-        "id": "2128888437293945079",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 21762,
-        "trend_match": 59,
-        "verdict": "tendencia",
-        "matched_keywords": [
-          "verdad",
-          "INE",
-          "oposición",
-          "democracia"
-        ],
-        "media": "video",
-        "followers": 105564,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2128879425890439565",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 20961,
-        "trend_match": 36,
-        "verdict": "visual",
-        "matched_keywords": [
-          "gasolina",
-          "impuesto"
-        ],
-        "media": "photo",
-        "followers": 105564,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
         "id": "2128938098855940475",
         "handle": "@LillyTellez",
         "lane": "watchlist",
-        "views": 19524,
+        "views": 40082,
         "trend_match": 20,
         "verdict": "autor/audiencia",
         "matched_keywords": [
@@ -1174,48 +1123,29 @@
         "note": "media: sin datos"
       },
       {
-        "id": "2128894295427977289",
-        "handle": "@JorgeRoHe",
+        "id": "2128869679435518439",
+        "handle": "@LillyTellez",
         "lane": "watchlist",
-        "views": 19489,
+        "views": 30650,
         "trend_match": 0,
         "verdict": "autor/audiencia",
         "matched_keywords": [],
         "media": "sin datos",
-        "followers": 105564,
+        "followers": 1128795,
         "topic": null,
         "self_quote": false,
         "note": "media: sin datos"
-      },
-      {
-        "id": "2128968443101663496",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 17802,
-        "trend_match": 49,
-        "verdict": "visual",
-        "matched_keywords": [
-          "INE",
-          "oposición",
-          "#NoALaSobrerrepresentación"
-        ],
-        "media": "video",
-        "followers": 105564,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
       },
       {
         "id": "2128910575233126469",
         "handle": "@LillyTellez",
         "lane": "watchlist",
-        "views": 15925,
-        "trend_match": 49,
+        "views": 30060,
+        "trend_match": 36,
         "verdict": "autor/audiencia",
         "matched_keywords": [
-          "verdad",
-          "INE",
-          "narcopacto"
+          "narcopacto",
+          "INE"
         ],
         "media": "sin datos",
         "followers": 1128795,
@@ -1224,42 +1154,10 @@
         "note": "media: sin datos"
       },
       {
-        "id": "2128850330632732788",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 15594,
-        "trend_match": 0,
-        "verdict": "visual",
-        "matched_keywords": [],
-        "media": "photo",
-        "followers": 105564,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2128674267332034961",
-        "handle": "@samuel_garcias",
-        "lane": "watchlist",
-        "views": 13144,
-        "trend_match": 49,
-        "verdict": "visual",
-        "matched_keywords": [
-          "inversión",
-          "Volvo",
-          "Nuevo León"
-        ],
-        "media": "video",
-        "followers": 444209,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
         "id": "2128911304056606777",
         "handle": "@LillyTellez",
         "lane": "watchlist",
-        "views": 12632,
+        "views": 27882,
         "trend_match": 20,
         "verdict": "autor/audiencia",
         "matched_keywords": [
@@ -1272,23 +1170,132 @@
         "note": "media: sin datos"
       },
       {
-        "id": "2128721534781198706",
-        "handle": "@acostanaranjo",
+        "id": "2128968443101663496",
+        "handle": "@JorgeRoHe",
         "lane": "watchlist",
-        "views": 10427,
-        "trend_match": 59,
-        "verdict": "tendencia",
+        "views": 27648,
+        "trend_match": 36,
+        "verdict": "visual",
         "matched_keywords": [
           "INE",
-          "democracia",
-          "marcha",
-          "Campo Marte"
+          "sobrerrepresentación"
         ],
+        "media": "video",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128888437293945079",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 23144,
+        "trend_match": 36,
+        "verdict": "visual",
+        "matched_keywords": [
+          "INE",
+          "árbitro"
+        ],
+        "media": "video",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128879425890439565",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 22169,
+        "trend_match": 20,
+        "verdict": "visual",
+        "matched_keywords": [
+          "gasolina"
+        ],
+        "media": "photo",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128894295427977289",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 20566,
+        "trend_match": 0,
+        "verdict": "autor/audiencia",
+        "matched_keywords": [],
         "media": "sin datos",
-        "followers": 188857,
+        "followers": 105564,
         "topic": null,
         "self_quote": false,
         "note": "media: sin datos"
+      },
+      {
+        "id": "2129014621616959882",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 17033,
+        "trend_match": 49,
+        "verdict": "visual",
+        "matched_keywords": [
+          "INE",
+          "árbitro",
+          "sobrerrepresentación"
+        ],
+        "media": "photo",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128850330632732788",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 16022,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "photo",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128971327654768659",
+        "handle": "@alitomorenoc",
+        "lane": "watchlist",
+        "views": 7828,
+        "trend_match": 20,
+        "verdict": "visual",
+        "matched_keywords": [
+          "INE"
+        ],
+        "media": "video",
+        "followers": 242203,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128877313567650108",
+        "handle": "@samuel_garcias",
+        "lane": "watchlist",
+        "views": 5813,
+        "trend_match": 20,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Volvo"
+        ],
+        "media": "photo",
+        "followers": 444209,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
       }
     ],
     "labels": {
@@ -1304,466 +1311,453 @@
     "legend": "Trend match 0-100% = 1 - prod(1 - w) over matched 24 h keywords that another author also used in the 48 h window (w: rank 1-10 0.35, 11-25 0.22, 26-40 0.12, curated 0.20). Verdict: >= 50% -> tendencia; else video/image in the post data -> visual; else >= 100K followers (outsiders without follower data: >= 500K views, estimate) -> autor/audiencia; else coincidencia/otro. Missing data shows as 'sin datos'. Heat = sum log10(views) of topic posts (24 h x1, 24-48 h x0.5), scaled to 100. Momentum = log-views last 24 h / previous 24 h. Trend-input-only accounts feed the corpus but are never shown as hits."
   },
   "imagen_rsp": {
-    "fecha": "2026-12-04 (17:00)",
+    "fecha": "2026-12-05 (06:00)",
     "parcial": false,
-    "ventana": "2026-12-03T22:50Z a 2026-12-04T22:50Z (3 dic 4:50 p.m. a 4 dic 4:50 p.m., hora del centro de México)",
+    "ventana": "2026-12-04T11:50Z a 2026-12-05T11:50Z (4 dic 5:50 a.m. a 5 dic 5:50 a.m., hora del centro de México)",
     "posts_propios": {
+      "originales": 1,
+      "vistas": 281800,
+      "likes": 4911,
+      "reposts": 567,
+      "respuestas": 188,
+      "citas": 7,
+      "guardados": 137,
+      "top": "https://x.com/RicardoBSalinas/status/2128952772485943504",
+      "detalle": [
+        {
+          "url": "https://x.com/RicardoBSalinas/status/2128952772485943504",
+          "vistas": 281800,
+          "likes": 4911,
+          "reposts": 567,
+          "respuestas": 188,
+          "citas": 7,
+          "guardados": 137,
+          "vistas_17h": 69677,
+          "nota": "4 dic 2:41 p.m. (hora del centro), video + cita a @MemoSalinas: \"Pues no sé de cuál Ricardo Salinas hablan en esa NOTA FALSA. Anoche, después de cenar con mis colaboradores, volé a mi casita con mi amorcito @MLMSalinas. 😌🤷🏻‍♂️\". Su único original de la ventana; desmiente la nota apócrifa del atentado (confirmada como falsa por Cinco Radio y El Bastión). Contra 69,677 a las 5:00 p.m. de ayer: +304.4%. Positivo, riesgo bajo: calma y humor sin atacar a nadie; el helicóptero del video le da material a la burla de \"millonario desconectado\"."
+        }
+      ],
+      "nota": "1 original (video, 4 dic 2:41 p.m.), sin contar 3 respuestas: 281,800 vistas, 4,911 likes, 567 reposts y 188 respuestas. Contra el corte de ayer 5:00 p.m. (2 originales, 118,163, 1.º de 7) +138.5%; contra ayer 6:00 a.m. (1 original, 24,997, 6.º de 8) +1027.3%. Son ventanas distintas: la de hoy ya no incluye la Crónica de Núremberg. Queda 1.º de 7."
+    },
+    "dia_previo_referencia": {
+      "fecha": "2026-12-04 (17:00)",
       "originales": 2,
       "vistas": 118163,
       "likes": 2762,
       "reposts": 405,
       "respuestas": 119,
-      "citas": 7,
-      "guardados": 88,
-      "top": "https://x.com/RicardoBSalinas/status/2128952772485943504",
-      "detalle": [
-        {
-          "url": "https://x.com/RicardoBSalinas/status/2128952772485943504",
-          "vistas": 69677,
-          "likes": 1362,
-          "reposts": 151,
-          "respuestas": 67,
-          "citas": 2,
-          "guardados": 33,
-          "vistas_6h": null,
-          "nota": "4 dic 2:41 p.m. (hora del centro), video + cita a @MemoSalinas: \"Pues no sé de cuál Ricardo Salinas hablan en esa NOTA FALSA. Anoche, después de cenar con mis colaboradores, volé a mi casita con mi amorcito @MLMSalinas. 😌🤷🏻‍♂️\". Desmiente una nota falsa que circuló hoy con una página que imitaba a El Universal (lo reportan Cinco Radio y El Bastión). Su post más visto de la tarde. Riesgo bajo: humor y serenidad, sin atacar a nadie; algunos críticos lo usan para burlarse del helicóptero. No estaba en el corte de las 6:00 a.m."
-        },
-        {
-          "url": "https://x.com/RicardoBSalinas/status/2128678530414432458",
-          "vistas": 48486,
-          "likes": 1400,
-          "reposts": 254,
-          "respuestas": 52,
-          "citas": 5,
-          "guardados": 55,
-          "vistas_6h": 24997,
-          "nota": "3 dic 8:31 p.m., fotos: la Crónica de Núremberg (1493) que resguardan sus @ColeccionesRSP. Positivo, riesgo bajo: cultura e historia, buen tono de estadista. Contra 24,997 a las 6:00 a.m.: +94.0%."
-        }
-      ],
-      "nota": "2 originales (1 video con cita y 1 con fotos), sin respuestas ni reposts: 118,163 vistas, 2,762 likes, 405 reposts y 119 respuestas. Contra el corte de hoy 6:00 a.m. (1 original, 24,997, 6.º de 8; otra ventana) +372.7%; contra ayer 5:00 p.m. (4 originales, 372,670, 3.º de 7) −68.3%. Queda 1.º de 7 en la tarde."
-    },
-    "dia_previo_referencia": {
-      "fecha": "2026-12-04 (06:00)",
-      "originales": 1,
-      "vistas": 24997,
-      "likes": 739,
-      "reposts": 152,
-      "respuestas": 27,
-      "rank": "6 de 8",
-      "ayer_17h": {
-        "fecha": "2026-12-03 (17:00)",
-        "originales": 4,
-        "vistas": 372670,
-        "likes": 13642,
-        "reposts": 3006,
-        "respuestas": 1764,
-        "rank": "3 de 7"
+      "rank": "1 de 7",
+      "ayer_06h": {
+        "fecha": "2026-12-04 (06:00)",
+        "originales": 1,
+        "vistas": 24997,
+        "rank": "6 de 8"
       }
     },
     "posts_previos_actualizados": [
       {
-        "url": "https://x.com/RicardoBSalinas/status/2127931361239404698",
-        "vistas": 342049,
-        "likes": 8348,
-        "respuestas": 855,
-        "vistas_6h": 336631,
-        "cambio_pct": 1.6,
-        "nota": "\"Decrépito de cara y espíritu\" (1 dic): +1.6% contra 336,631 de las 6:00 (fuera de la ventana de esta tarde)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2128224504270995934",
-        "vistas": 167649,
-        "likes": 3020,
-        "respuestas": 162,
-        "vistas_6h": 157514,
-        "cambio_pct": 6.4,
-        "nota": "Comida con la gente que defiende la libertad (video): +6.4% contra 157,514 de las 6:00 (fuera de la ventana de esta tarde)."
+        "url": "https://x.com/RicardoBSalinas/status/2128678530414432458",
+        "vistas": 55732,
+        "likes": 1514,
+        "reposts": 274,
+        "respuestas": 60,
+        "vistas_17h": 48486,
+        "cambio_pct": 14.9,
+        "nota": "Crónica de Núremberg (3 dic 8:31 p.m.): +14.9% contra 48,486 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
       },
       {
         "url": "https://x.com/RicardoBSalinas/status/2128364995910177206",
-        "vistas": 149994,
-        "likes": 8589,
-        "respuestas": 127,
-        "vistas_6h": 138947,
-        "cambio_pct": 8,
-        "nota": "\"Qué cagada de la justicia mexicana\" (Valle de Bravo): +8.0% contra 138,947 de las 6:00 (fuera de la ventana de esta tarde)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2128262404962467942",
-        "vistas": 148968,
-        "likes": 8179,
-        "respuestas": 2036,
-        "vistas_6h": 138718,
-        "cambio_pct": 7.4,
-        "nota": "\"Somos los buenos contra los malos\" (2 dic 4:57 p.m.): +7.4% contra 138,718 de las 6:00 (fuera de la ventana de esta tarde)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2127842294674116908",
-        "vistas": 128475,
-        "likes": 9067,
-        "respuestas": 709,
-        "vistas_6h": 127486,
-        "cambio_pct": 0.8,
-        "nota": "Invitación a la marcha del 6 de diciembre: +0.8% contra 127,486 de las 6:00 (fuera de la ventana de esta tarde)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2128147288920916427",
-        "vistas": 125263,
-        "likes": 5847,
-        "respuestas": 440,
-        "vistas_6h": 121854,
-        "cambio_pct": 2.8,
-        "nota": "Cita sobre \"regentear\": +2.8% contra 121,854 de las 6:00 (fuera de la ventana de esta tarde)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2127984559962943710",
-        "vistas": 114231,
-        "likes": 2073,
-        "respuestas": 94,
-        "vistas_6h": 113328,
-        "cambio_pct": 0.8,
-        "nota": "Ideas de Buffett en inglés: +0.8% contra 113,328 de las 6:00 (fuera de la ventana de esta tarde)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2127931196105789749",
-        "vistas": 105370,
-        "likes": 10092,
-        "respuestas": 229,
-        "vistas_6h": 104280,
-        "cambio_pct": 1,
-        "nota": "\"Ineptos, corruptos y mentirosos\": +1.0% contra 104,280 de las 6:00 (fuera de la ventana de esta tarde)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2128366304440528939",
-        "vistas": 102790,
-        "likes": 1252,
-        "respuestas": 133,
-        "vistas_6h": 98793,
-        "cambio_pct": 4,
-        "nota": "\"ESO ES LA BATALLA CULTURAL\": +4.0% contra 98,793 de las 6:00 (fuera de la ventana de esta tarde)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2127915805170172334",
-        "vistas": 100043,
-        "likes": 5248,
-        "respuestas": 442,
-        "vistas_6h": 98995,
-        "cambio_pct": 1.1,
-        "nota": "\"Viejito corrupto\" (violencia política de género): +1.1% contra 98,995 de las 6:00 (fuera de la ventana de esta tarde)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2128150943309152670",
-        "vistas": 89218,
-        "likes": 4814,
-        "respuestas": 83,
-        "vistas_6h": 88191,
-        "cambio_pct": 1.2,
-        "nota": "\"Eso jóvenes… persíganlos\": +1.2% contra 88,191 de las 6:00 (fuera de la ventana de esta tarde)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2127927767756869738",
-        "vistas": 75126,
-        "likes": 3104,
-        "respuestas": 99,
-        "vistas_6h": 74605,
-        "cambio_pct": 0.7,
-        "nota": "\"Este tren no lo para nadie\": +0.7% contra 74,605 de las 6:00 (fuera de la ventana de esta tarde)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2127929890104393731",
-        "vistas": 67634,
-        "likes": 2609,
-        "respuestas": 44,
-        "vistas_6h": 67108,
-        "cambio_pct": 0.8,
-        "nota": "Despedida a Warren Buffett: +0.8% contra 67,108 de las 6:00 (fuera de la ventana de esta tarde)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2127989854936105354",
-        "vistas": 54596,
-        "likes": 1487,
-        "respuestas": 58,
-        "vistas_6h": 53808,
-        "cambio_pct": 1.5,
-        "nota": "Bienvenida a Luis Cárdenas: +1.5% contra 53,808 de las 6:00 (fuera de la ventana de esta tarde)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2128184824745603126",
-        "vistas": 52485,
-        "likes": 1104,
-        "respuestas": 50,
-        "vistas_6h": 51275,
-        "cambio_pct": 2.4,
-        "nota": "\"Un INEC…\": +2.4% contra 51,275 de las 6:00 (fuera de la ventana de esta tarde)."
+        "vistas": 156647,
+        "likes": 9016,
+        "reposts": 2477,
+        "respuestas": 134,
+        "vistas_17h": 149994,
+        "cambio_pct": 4.4,
+        "nota": "\"Qué cagada de la justicia mexicana\" (Valle de Bravo): +4.4% contra 149,994 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
       },
       {
         "url": "https://x.com/RicardoBSalinas/status/2128266214329761891",
-        "vistas": 49598,
-        "likes": 560,
-        "respuestas": 18,
-        "vistas_6h": 47374,
-        "cambio_pct": 4.7,
-        "nota": "\"😂\" a @vampipe: +4.7% contra 47,374 de las 6:00 (fuera de la ventana de esta tarde)."
+        "vistas": 51691,
+        "likes": 567,
+        "reposts": 57,
+        "respuestas": 19,
+        "vistas_17h": 49598,
+        "cambio_pct": 4.2,
+        "nota": "\"😂\" a @vampipe: +4.2% contra 49,598 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2128366304440528939",
+        "vistas": 106684,
+        "likes": 1285,
+        "reposts": 355,
+        "respuestas": 138,
+        "vistas_17h": 102790,
+        "cambio_pct": 3.8,
+        "nota": "\"ESO ES LA BATALLA CULTURAL\": +3.8% contra 102,790 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2128184824745603126",
+        "vistas": 53695,
+        "likes": 1107,
+        "reposts": 300,
+        "respuestas": 51,
+        "vistas_17h": 52485,
+        "cambio_pct": 2.3,
+        "nota": "\"Un INEC…\": +2.3% contra 52,485 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2128262404962467942",
+        "vistas": 151886,
+        "likes": 8241,
+        "reposts": 1865,
+        "respuestas": 2049,
+        "vistas_17h": 148968,
+        "cambio_pct": 2.0,
+        "nota": "\"Somos los buenos contra los malos\" (2 dic): +2.0% contra 148,968 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2127989854936105354",
+        "vistas": 55505,
+        "likes": 1489,
+        "reposts": 239,
+        "respuestas": 58,
+        "vistas_17h": 54596,
+        "cambio_pct": 1.7,
+        "nota": "Bienvenida a Luis Cárdenas: +1.7% contra 54,596 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2128147288920916427",
+        "vistas": 127012,
+        "likes": 5864,
+        "reposts": 2230,
+        "respuestas": 443,
+        "vistas_17h": 125263,
+        "cambio_pct": 1.4,
+        "nota": "Cita sobre \"regentear\": +1.4% contra 125,263 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2128150943309152670",
+        "vistas": 90378,
+        "likes": 4817,
+        "reposts": 1528,
+        "respuestas": 83,
+        "vistas_17h": 89218,
+        "cambio_pct": 1.3,
+        "nota": "\"Eso jóvenes… persíganlos\": +1.3% contra 89,218 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2128224504270995934",
+        "vistas": 169620,
+        "likes": 3035,
+        "reposts": 367,
+        "respuestas": 163,
+        "vistas_17h": 167649,
+        "cambio_pct": 1.2,
+        "nota": "Comida con la gente que defiende la libertad (video): +1.2% contra 167,649 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2127931361239404698",
+        "vistas": 345980,
+        "likes": 8355,
+        "reposts": 2646,
+        "respuestas": 856,
+        "vistas_17h": 342049,
+        "cambio_pct": 1.1,
+        "nota": "\"Decrépito de cara y espíritu\" (1 dic): +1.1% contra 342,049 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2127984559962943710",
+        "vistas": 115238,
+        "likes": 2073,
+        "reposts": 266,
+        "respuestas": 94,
+        "vistas_17h": 114231,
+        "cambio_pct": 0.9,
+        "nota": "Ideas de Buffett en inglés: +0.9% contra 114,231 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2127931196105789749",
+        "vistas": 106312,
+        "likes": 10096,
+        "reposts": 3537,
+        "respuestas": 229,
+        "vistas_17h": 105370,
+        "cambio_pct": 0.9,
+        "nota": "\"Ineptos, corruptos y mentirosos\": +0.9% contra 105,370 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2127915805170172334",
+        "vistas": 100855,
+        "likes": 5252,
+        "reposts": 2274,
+        "respuestas": 445,
+        "vistas_17h": 100043,
+        "cambio_pct": 0.8,
+        "nota": "\"Viejito corrupto\" (violencia política de género): +0.8% contra 100,043 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2127929890104393731",
+        "vistas": 68197,
+        "likes": 2610,
+        "reposts": 255,
+        "respuestas": 44,
+        "vistas_17h": 67634,
+        "cambio_pct": 0.8,
+        "nota": "Despedida a Warren Buffett: +0.8% contra 67,634 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2127927767756869738",
+        "vistas": 75676,
+        "likes": 3105,
+        "reposts": 637,
+        "respuestas": 100,
+        "vistas_17h": 75126,
+        "cambio_pct": 0.7,
+        "nota": "\"Este tren no lo para nadie\": +0.7% contra 75,126 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2127842294674116908",
+        "vistas": 129266,
+        "likes": 9082,
+        "reposts": 3680,
+        "respuestas": 710,
+        "vistas_17h": 128475,
+        "cambio_pct": 0.6,
+        "nota": "Invitación a la marcha del 6 de diciembre: +0.6% contra 128,475 de ayer 5:00 p.m. (fuera de la ventana de hoy; ya no suma a la semana ni al mes)."
       }
     ],
-    "respuestas_destacadas": [],
+    "respuestas_destacadas": [
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2128973357303595514",
+        "vistas": 5375,
+        "likes": 207,
+        "nota": "Respuesta a un usuario: \"Allá anda tu mamá, sentada\" (4 dic 4:02 p.m.). Burla que choca con la imagen de estadista."
+      }
+    ],
     "menciones": {
-      "volumen_24h": 3073,
-      "volumen_24h_previas": 4998,
-      "nota_volumen": "Conteo de X por hora para @RicardoBSalinas, \"Salinas Pliego\" o \"Ricardo Salinas\", sin reposts ni posts propios, 3 dic 22:50Z a 4 dic 22:50Z (4:50 p.m. a 4:50 p.m., hora del centro): 3,073, −38.5% contra las 24 h anteriores (4,998); contra el corte de hoy 6:00 (3,793, otra ventana) −19.0% y contra ayer 5:00 p.m. (4,948) −37.9%. Picos de 235 por hora a las 8 p.m. del 3 dic y 231 a las 3 p.m. del 4 dic (tras el desmentido); mínimo 18 a las 4 a.m.",
-      "muestra": 49,
+      "volumen_24h": 2634,
+      "volumen_24h_previas": 3721,
+      "nota_volumen": "Conteo de X por hora para @RicardoBSalinas, \"Salinas Pliego\" o \"Ricardo Salinas\", sin reposts ni posts propios, del 4 dic 12:00Z al 5 dic 11:50Z (6:00 a.m. a 5:50 a.m., hora del centro): 2,634, −29.2% contra las 24 h anteriores (3,721); contra el corte de ayer 6:00 a.m. (3,793) −30.6% y contra ayer 5:00 p.m. (3,073, otra ventana) −14.3%. Pico de 231 por hora a las 3 p.m. del 4 dic, justo después del desmentido; mínimo 10 a las 4 a.m.",
+      "muestra": 50,
       "repetidas": 0,
-      "excluidas_bots": 21,
-      "excluidas_pro_morena": 5,
-      "excluidas_fuera_de_tema": 2,
-      "excluidas_no_verificadas": 2,
-      "nota_filtro": "Filtro sobre 49 menciones (24 por relevancia y 25 recientes; sin reposts ni posts propios). Bots (21) = una cuenta que pegó 8 veces el mismo texto de un hilo de Reddit, cuentas creadas en 2025-2026 con 0 a 64 seguidores, avatar por defecto o handles con cadenas largas de números. Pro-Morena (5) = bios \"100% Obradorista\", #4T, \"mujer de izquierda\" y hashtags #LaPerritaDeTrump. Fuera de tema (2). No verificadas (2) = un rumor sobre su salud sin fuente y un titular de un portal menor sobre un pago al SAT sin confirmar; no se repiten.",
-      "analizadas": 19,
-      "tono": "Volumen a la baja (3,073; −38.5%). De 19 menciones válidas, 10 son críticas, 7 favorables y 2 informativas. El tema del día fue la nota falsa que él desmintió: las favorables celebran el desmentido y el humor; las críticas se burlan del helicóptero y repiten reproches de misoginia por el cruce con Téllez. La muestra trae pocas vistas por mención, así que el tono es indicativo, no una medición del total.",
+      "excluidas_bots": 13,
+      "excluidas_pro_morena": 7,
+      "excluidas_fuera_de_tema": 7,
+      "excluidas_no_verificadas": 5,
+      "nota_filtro": "Filtro sobre 50 menciones (25 por relevancia y 25 recientes; sin reposts ni posts propios; 0 repetidas). Bots (13) = una red de 9 portales creados en mayo de 2026 con 0 a 19 seguidores que publicaron la misma nota del desmentido casi a la misma hora, una cuenta de 0 seguidores que solo comparte videos de YouTube, una creada en mayo de 2026 con 1 seguidor y otra creada en mayo de 2026 que etiqueta en masa a decenas de cuentas (2). Pro-Morena (7) = bios \"100% Obradorista\", \"De Sangre Guinda\", #EsUnHonorEstarConClaudia y hashtags #LaPerritaDeTrump. Fuera de tema (7) = enlaces sueltos, discusiones entre otros usuarios y comentarios sin relación. No verificadas (5) = una cuenta que repitió 4 veces un rumor falso sobre su salud y una acusación sin fuente de una cuenta creada en dic de 2025; no se repiten.",
+      "analizadas": 18,
+      "tono": "Volumen a la baja (2,634; −29.2%). De 18 menciones válidas, 11 son críticas, 5 favorables y 2 informativas. El tema propio fue la nota falsa del atentado: las favorables celebran el desmentido y le mandan saludos; las informativas advierten que la nota era falsa. Las críticas son insultos (\"usurero\", \"evasor\") y siguen ligándolo con Téllez. La muestra trae muy pocas vistas por mención (la mayor válida, 205), así que el tono es indicativo, no una medición del total.",
       "temas": [
-        "Nota falsa desmentida: él respondió en video con humor; su hijo @MemoSalinas lo reforzó.",
-        "Burlas por el helicóptero y por \"juniors\".",
-        "Reproches de misoginia (cruce con Téllez), también desde la cuenta gubernamental @infodemiaMex.",
-        "Respaldo de seguidores (\"del lado del bien\")."
-      ],
-      "menciones_destacadas": [
-        {
-          "handle": "@MemoSalinas",
-          "vistas": 122393,
-          "url": "https://x.com/MemoSalinas/status/2128935179972419972",
-          "likes": 217,
-          "texto": "Favorable, en tono de broma: \"Ni 'James Bond' la libra de esa\". Es el post que Ricardo citó en su desmentido (consulta directa, fuera de la muestra de 49)."
-        },
-        {
-          "handle": "@VigiaCiudadano7",
-          "vistas": 2935,
-          "url": "https://x.com/VigiaCiudadano7/status/2128647706956517886",
-          "likes": 23,
-          "texto": "Informativa: recicla la respuesta de Sheinbaum a la \"rebelión fiscal\" (fue el 26 nov, según El Universal y La Jornada)."
-        },
-        {
-          "handle": "@infodemiaMex",
-          "vistas": 729,
-          "url": "https://x.com/infodemiaMex/status/2128949501830574439",
-          "likes": 13,
-          "texto": "Crítica (cuenta del gobierno federal): lo acusa de insultar a las mujeres."
-        }
+        "Nota falsa del atentado: él la desmintió en video y con humor; su hijo @MemoSalinas la tomó en broma.",
+        "Crítica recurrente: \"usurero\", \"evasor\" y la concesión de TV Azteca.",
+        "Cruce con Téllez: lo siguen usando para insultarla a ella y a él.",
+        "Respaldo de seguidores (\"Enhorabuena, Don Ricardo\")."
       ],
       "mas_vistas": [
         {
           "handle": "@MemoSalinas",
-          "vistas": 122393,
-          "url": "https://x.com/MemoSalinas/status/2128935179972419972",
+          "vistas": 412243,
           "tono": "favorable",
-          "resumen": "Favorable, en tono de broma: \"Ni 'James Bond' la libra de esa\". Es el post que Ricardo citó en su desmentido (consulta directa, fuera de la muestra de 49)."
+          "url": "https://x.com/MemoSalinas/status/2128935179972419972",
+          "resumen": "En broma: \"Ni 'James Bond' la libra de esa\"; es el post que Ricardo citó (lectura directa, fuera de la muestra de 50)"
         },
         {
-          "handle": "@VigiaCiudadano7",
-          "vistas": 2935,
-          "url": "https://x.com/VigiaCiudadano7/status/2128647706956517886",
-          "tono": "informativa",
-          "resumen": "Informativa: recicla la respuesta de Sheinbaum a la \"rebelión fiscal\" (fue el 26 nov, según El Universal y La Jornada)."
-        },
-        {
-          "handle": "@infodemiaMex",
-          "vistas": 729,
-          "url": "https://x.com/infodemiaMex/status/2128949501830574439",
+          "handle": "@5aamm1y",
+          "vistas": 205,
           "tono": "crítica",
-          "resumen": "Crítica (cuenta del gobierno federal): lo acusa de insultar a las mujeres."
+          "url": "https://x.com/5aamm1y/status/2128975270799442164",
+          "resumen": "Cuestiona cómo obtuvo la televisora"
+        },
+        {
+          "handle": "@gasparfgarcia",
+          "vistas": 46,
+          "tono": "crítica",
+          "url": "https://x.com/gasparfgarcia/status/2129160111616827726",
+          "resumen": "Revive sus insultos a Citlalli Hernández para restarle peso a la defensa de Téllez"
         }
       ]
     },
     "riesgos": [
-      "El helicóptero del desmentido le da material a las burlas de \"millonario desconectado\"; conviene que el siguiente post hable de trabajo y gente.",
-      "La cuenta gubernamental @infodemiaMex insiste en el tema de las mujeres; no conviene engancharse.",
-      "Siguen circulando textos copiados sobre un supuesto patrocinio a un medio (no verificado; no se repite)."
+      "El rumor falso sobre su salud lo repite una cuenta (4 veces, la mayor con 5,572 vistas); ya quedó desmentido con su video, así que no conviene darle más vuelo ni contestarle.",
+      "Anoche contestó 3 respuestas a usuarios en tono de burla (\"Allá anda tu mamá, sentada\", 5,375 vistas); chocan con la imagen de estadista que dejó el desmentido.",
+      "El cruce con Téllez sigue siendo la munición de los críticos (\"misógino\", \"regentea\"); conviene no volver a ese tema."
     ],
     "medios": [
       {
-        "titulo": "Circula noticia falsa sobre ataque a Ricardo Salinas Pliego con página que simula ser de El Universal",
-        "medio": "Cinco Radio",
+        "texto": "Cinco Radio: circula noticia falsa sobre ataque a Ricardo Salinas Pliego con página que simula ser de El Universal (4 dic)",
         "url": "https://cincoradio.com.mx/circula-noticia-falsa-sobre-ataque-a-ricardo-salinas-pliego-con-p-gina-que-simular-ser-de-el-univers-cr-d4a266d0e8af25d517ab3e0aad69ff88/"
       },
       {
-        "titulo": "Desmienten ataque armado contra Ricardo Salinas Pliego difundido por página apócrifa",
-        "medio": "El Bastión",
+        "texto": "El Bastión: desmienten ataque armado contra Ricardo Salinas Pliego difundido por página apócrifa (4 dic)",
         "url": "https://elbastion.com.mx/index.php/2026/12/04/desmienten-ataque-armado-contra-ricardo-salinas-pliego-difundido-por-pagina-apocrifa/"
       }
     ],
-    "lectura": "Quedó 1.º de 7 con 118,163 vistas en 2 originales, ambos sin pleito: el desmentido con humor (69,677) y la Crónica de Núremberg (48,486, casi el doble que a las 6:00). Es el tono que mejor le sirve: sereno y cultural. Las menciones bajaron −38.5% porque no hubo choques nuevos."
+    "lectura": "Su mejor día de la semana en una sola publicación: el desmentido con humor llegó a 281,800 vistas y 4,911 likes y quedó 1.º de 7. Ganó la calma, no el pleito. Las menciones bajaron 29% y el tono sigue crítico, pero con poquísimo alcance. Para sostener la racha, lo siguiente debería ser positivo (trabajo, economía, cultura) y evitar contestar burlas a usuarios."
   },
   "rivales": {
-    "fecha": "2026-12-04 (06:00)",
+    "fecha": "2026-12-05 (06:00)",
     "parcial_x": false,
-    "nota_base": "Comparado contra data/rivales_state.json del 2026-12-03 (06:00). Solo lo que cambió del 3 dic 5:50 a.m. al 4 dic 5:50 a.m. (hora del centro de México).",
-    "fuentes": "Búsqueda web en La Jornada, El País México, Milenio, Infobae, Reforma, La Razón, UnoTV, Eje Central, El Nuevo Herald, Gobierno de Chihuahua, El Diario de Chihuahua y Gobierno de Nuevo León, búsqueda de noticias de X y lectura en X de las 10 cuentas.",
-    "contexto": "Jueves 3 dic: la Operación Enjambre detuvo a 4 alcaldes en funciones del Estado de México y a otros 9 funcionarios; el INE volvió a sesionar de forma presencial tras el plantón y rechazó por unanimidad las sesiones presenciales obligatorias.",
+    "nota_base": "Comparado contra data/rivales_state.json del 2026-12-04 (06:00). Solo lo que cambió del 4 dic 5:50 a.m. al 5 dic 5:50 a.m. (hora del centro de México).",
+    "fuentes": "Búsqueda web en Infobae, Excélsior, Expansión, Milenio, PulsoSur y Gobierno de Nuevo León, búsqueda de noticias de X (sin notas mexicanas útiles) y lectura en X de las 10 cuentas.",
+    "contexto": "Viernes 4 dic: la Presidenta reportó 138 detenidos en la Operación Enjambre; el Buen Fin rompió récord; PAN y PRI confirmaron alianzas en tres estados; circuló una nota falsa sobre un atentado contra Ricardo Salinas, que él desmintió.",
     "rivales": [
       {
         "nombre": "Claudia Sheinbaum",
         "handle": "@Claudiashein",
         "novedades": [
           {
-            "texto": "Confirmó en la mañanera que se reunirá con Donald Trump en Miami (sin fecha) y que viajará al G20 el 14 y 15 de dic; anunció que en 2027 empezará la discusión para regular la inteligencia artificial y pidió investigar el presunto reclutamiento de unas 80 personas para ir a Rusia (Eje Central).",
-            "url": "https://www.ejecentral.com.mx/nuestro-eje/mananera-de-claudia-sheinbaum-hoy-3-de-diciembre-reunion-con-trump-acuerdo-con-nestle-y-regulacion-de-ia"
+            "texto": "En la mañanera informó 138 detenidos en la Operación Enjambre, entre ellos 26 alcaldes y 11 exalcaldes, y adelantó que se negocia con EE. UU. quitar aranceles al acero, aluminio y autos (Infobae).",
+            "url": "https://www.infobae.com/mexico/2026/12/04/en-vivo-la-mananera-de-la-presidenta-claudia-sheinbaum-hoy-viernes-4-de-diciembre/"
           },
           {
-            "texto": "Sobre la Operación Enjambre dijo que la investigación de Valle de Bravo empezó por denuncias de empresarios y ciudadanos y que \"da igual de qué partido sea, hay que proceder\" (El País).",
-            "url": "https://elpais.com/mexico/2026-12-03/detenida-la-alcaldesa-de-valle-de-bravo-y-otros-tres-presidentes-municipales-del-estado-de-mexico-por-extorsion.html"
+            "texto": "Ante la petición del PAN de que renuncie el consejero Espadas, respondió: \"Que ya se pongan a hacer campaña, que propongan algo\" (Excélsior).",
+            "url": "https://www.excelsior.com.mx/nacional/mananera-sheinbaum-hoy-temas-conferencia-4-diciembre-2026"
           }
         ],
-        "nota": "En X baja de 3 publicaciones (119,954) a 2 (96,817); la más vista: la mañanera (49,595), seguida del Premio Nacional de Deportes (47,222). Queda 4.ª."
+        "nota": "En X sube de 96,817 a 120,490 (2 originales: \"México es maravilloso… potencia cultural\" 73,124 y el centro de salud en Oaxaca 47,366). Queda 5.ª."
       },
       {
         "nombre": "Omar García Harfuch",
         "handle": "@OHarfuch",
         "novedades": [
           {
-            "texto": "Anunció la detención de 4 alcaldes en funciones del Estado de México (Valle de Bravo, Jilotzingo, Texcaltitlán y Villa Guerrero), un exalcalde de Malinalco y otros 8 funcionarios, 13 en total, por extorsión, secuestro y abuso de autoridad, dentro de la Operación Enjambre (La Jornada, Milenio). El País lo liga a La Nueva Familia Michoacana, aunque Harfuch no lo dijo.",
-            "url": "https://www.jornada.com.mx/noticia/2026/12/03/estados/garcia-harfuch-confirma-detencion-de-4-alcaldes-y-un-ex-edil-del-edomex-por-extorsion"
+            "texto": "En el 108 aniversario de los servicios de inteligencia dijo que el CNI ha emitido 24 mil alertas y que el promedio diario de homicidios bajó 50% (cifra oficial) (PulsoSur, mensaje íntegro).",
+            "url": "https://pulsosur.com/mensaje-del-sdesypc-omar-garcia-harfuch-en-ceremonia-del-108-aniversario-de-servicios-de-inteligencia-en-mexico/"
           }
         ],
-        "nota": "En X sube de 86,703 a 490,901 (3 originales; el anuncio de la instrucción contra la extorsión llegó a 335,831). Queda 1.º."
+        "nota": "En X no publicó originales; ayer fue 1.º con 490,901."
       },
       {
         "nombre": "Marcelo Ebrard",
         "handle": "@m_ebrard",
         "novedades": [
           {
-            "texto": "Volvió de Washington; la presidenta dijo que él se mostró optimista sobre un acuerdo comercial, pero todavía no hay términos definitivos. México pide bajar aranceles a autos, acero y aluminio (La Jornada, El Nuevo Herald).",
-            "url": "https://www.jornada.com.mx/noticia/2026/12/03/politica/sheinbaum-optimista-sobre-acuerdo-comercial-con-eu-sin-ceder-soberania-ni-poner-en-riesgo-la-constitucion"
+            "texto": "Anunció que el Buen Fin 2026 vendió 241,500 millones de pesos, récord y 10.2% más que en 2025 (Expansión).",
+            "url": "https://expansion.mx/economia/2026/12/04/el-buen-fin-2026-rompe-record-al-alcanzar-la-cifra-de-241-500-mdp-en-ventas"
           }
         ],
-        "nota": "En X vuelve con 1 original (👏👏👏, 23,047); ayer no tuvo. Queda 7.º."
+        "nota": "En X sube de 23,047 a 190,053 (2 originales; sus condolencias por Adalberto Aranda llegaron a 144,273 con solo 127 likes). Queda 2.º."
       },
       {
         "nombre": "Lilly Téllez",
         "handle": "@LillyTellez",
         "novedades": [
           {
-            "texto": "El consejero Uuc-kib Espadas reculó: dijo que usó \"regentear\" en el sentido de \"mangonear\", pero no renunciará; el PAN en el Senado insiste en su renuncia (Reforma, Milenio). Ella agradeció el discurso de la senadora Verónica Rodríguez en el INE (su post, 8,122).",
-            "url": "https://www.reforma.com/recula-espadas-expresion-hacia-lilly-tellez-piden-renuncia/ar3326973"
+            "texto": "Respondió a la Presidenta (\"que se pongan a hacer campaña\") con \"La presidente miente. Mis señalamientos no obedecen a una estrategia electoral\" y \"Rompa el narcopacto\" (sus posts). Son señalamientos suyos, sin pruebas nuevas.",
+            "url": "https://x.com/LillyTellez/status/2128910575233126469"
           }
         ],
-        "nota": "En X baja de 2 publicaciones (53,107) a 1 (8,122). Queda 8.ª."
+        "nota": "En X sube de 8,122 a 128,674 (4 originales; \"Rompa el narcopacto\" 40,082). Queda 3.ª."
       },
       {
         "nombre": "Maru Campos",
         "handle": "@MaruCampos_G",
-        "novedades": [
-          {
-            "texto": "Inauguró la planta aeroespacial de ATI Forged Products en Chihuahua: 80 millones de dólares de inversión y 325 empleos especializados (Gobierno de Chihuahua, El Diario de Chihuahua).",
-            "url": "https://www.chihuahua.gob.mx/prensa/inaugura-ati-planta-aeroespacial-con-inversion-de-80-millones-de-dolares-en-chihuahua"
-          }
-        ],
-        "nota": "En X 2 posts (940 de la planta ATI y 980 de la pista de hielo); ninguno pasó de 5,000."
+        "novedades": [],
+        "nota": "Sin novedades propias. Jorge Romero confirmó que en Chihuahua habrá alianza PAN-PRI con siglas del PAN (Milenio). En X 2 posts (máximo 1,194)."
       },
       {
         "nombre": "Alejandro Moreno",
         "handle": "@alitomorenoc",
         "novedades": [
           {
-            "texto": "En el Consejo General del INE pidió sancionar a la presidenta por usar las mañaneras para promover a Morena (artículo 134); dijo que hay más de 100 denuncias sin respuesta (Infobae). Salió del salón antes de que se votara (y se rechazara 10 a 0) la propuesta de sesiones presenciales obligatorias (UnoTV).",
-            "url": "https://www.infobae.com/mexico/2026/12/03/alito-moreno-exige-al-ine-sancionar-a-sheinbaum-por-promover-a-morena-en-las-mananeras/"
-          },
-          {
-            "texto": "Le exigió a Jorge Álvarez Máynez explicar su cercanía con la alcaldesa detenida de Valle de Bravo (Infobae); es su señalamiento, sin pruebas públicas de un vínculo ilegal.",
-            "url": "https://www.infobae.com/mexico/2026/12/03/pri-exige-a-jorge-alvarez-maynez-explicar-su-relacion-con-michelle-nunez-ponce-alcaldesa-de-morena-detenida/"
+            "texto": "Advirtió que la oposición podría volver a tomar la herradura del INE si el árbitro \"juega a favor de Morena\" y reiteró su denuncia por las mañaneras (artículo 134) (Milenio).",
+            "url": "https://www.milenio.com/politica/alito-moreno-advierte-toma-del-ine-si-actua-a-favor-de-un-partido"
           }
         ],
-        "nota": "En X baja de 9 publicaciones (244,852) a 7 (211,089); la más vista: la pregunta sobre Máynez (91,587). Queda 3.º."
+        "nota": "En X se desploma de 211,089 a 7,828 (1 post arriba de 5,000, el video de la protesta en el INE, de 9 originales). Queda 6.º."
       },
       {
         "nombre": "Jorge Romero",
         "handle": "@JorgeRoHe",
         "novedades": [
           {
-            "texto": "El INE volvió a sesionar en la herradura y rechazó 10 a 0 las sesiones presenciales obligatorias; Romero acusó \"intervencionismo presidencial\", anunció \"Acción Nacional se levanta de esta mesa\" y salió antes de votar (La Razón, UnoTV).",
-            "url": "https://www.razon.com.mx/mexico/2026/12/03/retoma-ine-sesiones-tras-planton-debate-deriva-en-pleito-por-plurinominales/"
+            "texto": "Confirmó alianzas PAN-PRI para 2027 en Guerrero, Sonora y Chihuahua (Milenio).",
+            "url": "https://www.milenio.com/politica/alianza-pan-pri-2027-jorge-romero-confirma-acuerdos-reta-morena"
           }
         ],
-        "nota": "En X casi igual: de 14 publicaciones (240,500) a 13 (238,325), todas del INE (máximo 21,058). Queda 2.º."
+        "nota": "En X baja de 238,325 a 126,582 (6 originales; el video del INE 27,648 y la propuesta de gasolina más barata 22,169). Queda 4.º."
       },
       {
         "nombre": "Samuel García",
         "handle": "@samuel_garcias",
         "novedades": [
           {
-            "texto": "Inauguró Monterrey Valley Operations, la nueva planta de camiones de Volvo en Ciénega de Flores, con una proyección de 2 mil empleos (Gobierno de Nuevo León, Volvo Group).",
-            "url": "https://www.nl.gob.mx/es/boletines/inaugura-samuel-garcia-nueva-planta-de-grupo-volvo-en-nl"
+            "texto": "Graduó a 287 cadetes y Fuerza Civil llegó a 8 mil elementos (Gobierno de Nuevo León).",
+            "url": "https://www.nl.gob.mx/es/boletines/fortalece-samuel-garcia-blindaje-de-nuevo-leon-suma-fuerza-civil-287-nuevos-policias"
           }
         ],
-        "nota": "En X baja de 135,099 a 26,039 (3 originales; la planta de Volvo, 11,336). Queda 5.º."
+        "nota": "En X baja de 26,039 a 5,813 (1 post arriba de 5,000, inversión en Nuevo León). Queda 7.º."
       },
       {
         "nombre": "Guadalupe Acosta Naranjo",
         "handle": "@acostanaranjo",
         "novedades": [],
-        "nota": "Sin novedades de fondo: reiteró la convocatoria a la marcha del domingo 6 dic a las 10 a.m. (su post, 3,187; https://x.com/acostanaranjo/status/2128721534781198706)."
+        "nota": "Sin novedades de fondo; no publicó originales (solo una respuesta, 2,763)."
       }
     ],
     "sin_cambios": [
+      "@MaruCampos_G",
       "@acostanaranjo"
     ]
   },
   "leaderboards": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "tracking_start": "2026-10-26",
     "days_included": [
-      "2026-11-28",
       "2026-11-29",
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
     ],
     "month_days_included": [
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
     ],
     "week": {
       "label": "Semana",
       "range": [
-        "2026-11-28",
-        "2026-12-04"
+        "2026-11-29",
+        "2026-12-05"
       ],
       "entries": [
         {
           "handle": "@ricardobsalinas",
           "name": "Ricardo B. Salinas",
-          "hits": 35,
-          "days": 7,
-          "views": 2586690,
+          "hits": 32,
+          "days": 6,
+          "views": 2330274,
           "best": 354726,
           "best_url": "https://x.com/RicardoBSalinas/status/2127555776990323189"
         },
         {
           "handle": "@Claudiashein",
           "name": "Claudia Sheinbaum Pardo",
-          "hits": 18,
+          "hits": 17,
           "days": 7,
-          "views": 1263022,
+          "views": 1208242,
           "best": 283810,
           "best_url": "https://x.com/Claudiashein/status/2127399734088278123"
         },
         {
           "handle": "@JorgeRoHe",
           "name": "Jorge Romero Herrera",
-          "hits": 68,
+          "hits": 59,
           "days": 7,
-          "views": 1235701,
+          "views": 1078349,
           "best": 46584,
           "best_url": "https://x.com/JorgeRoHe/status/2127542748076966316"
         },
         {
           "handle": "@LillyTellez",
           "name": "Lilly Téllez",
-          "hits": 23,
-          "days": 6,
-          "views": 721381,
+          "hits": 22,
+          "days": 5,
+          "views": 677166,
           "best": 154783,
           "best_url": "https://x.com/LillyTellez/status/2127231490014720196"
         },
@@ -1772,7 +1766,7 @@
           "name": "Alejandro Moreno",
           "hits": 31,
           "days": 7,
-          "views": 603563,
+          "views": 603862,
           "best": 85580,
           "best_url": "https://x.com/alitomorenoc/status/2127773046781956404"
         },
@@ -1781,7 +1775,7 @@
           "name": "Samuel García",
           "hits": 12,
           "days": 6,
-          "views": 202650,
+          "views": 202206,
           "best": 80794,
           "best_url": "https://x.com/samuel_garcias/status/2128111367538294922"
         },
@@ -1797,20 +1791,20 @@
         {
           "handle": "@m_ebrard",
           "name": "Marcelo Ebrard C.",
-          "hits": 7,
-          "days": 5,
-          "views": 132052,
+          "hits": 6,
+          "days": 4,
+          "views": 126028,
           "best": 43387,
           "best_url": "https://x.com/m_ebrard/status/2127774580546892124"
         },
         {
           "handle": "@acostanaranjo",
           "name": "Guadalupe Acosta Naranjo",
-          "hits": 8,
-          "days": 5,
-          "views": 108160,
-          "best": 30463,
-          "best_url": "https://x.com/acostanaranjo/status/2126692817078481168"
+          "hits": 6,
+          "days": 4,
+          "views": 68601,
+          "best": 18582,
+          "best_url": "https://x.com/acostanaranjo/status/2127165941419278599"
         },
         {
           "handle": "@MaruCampos_G",
@@ -1827,7 +1821,7 @@
       "label": "Mes",
       "range": [
         "2026-12-01",
-        "2026-12-04"
+        "2026-12-05"
       ],
       "entries": [
         {
@@ -1842,29 +1836,29 @@
         {
           "handle": "@JorgeRoHe",
           "name": "Jorge Romero Herrera",
-          "hits": 42,
-          "days": 4,
-          "views": 790877,
+          "hits": 43,
+          "days": 5,
+          "views": 807910,
           "best": 46584,
           "best_url": "https://x.com/JorgeRoHe/status/2127542748076966316"
         },
         {
-          "handle": "@alitomorenoc",
-          "name": "Alejandro Moreno",
-          "hits": 26,
-          "days": 4,
-          "views": 528684,
-          "best": 85580,
-          "best_url": "https://x.com/alitomorenoc/status/2127773046781956404"
-        },
-        {
           "handle": "@Claudiashein",
           "name": "Claudia Sheinbaum Pardo",
-          "hits": 10,
-          "days": 4,
-          "views": 515478,
+          "hits": 11,
+          "days": 5,
+          "views": 562844,
           "best": 123305,
           "best_url": "https://x.com/Claudiashein/status/2127929700995768330"
+        },
+        {
+          "handle": "@alitomorenoc",
+          "name": "Alejandro Moreno",
+          "hits": 27,
+          "days": 5,
+          "views": 536512,
+          "best": 85580,
+          "best_url": "https://x.com/alitomorenoc/status/2127773046781956404"
         },
         {
           "handle": "@LillyTellez",
@@ -1878,9 +1872,9 @@
         {
           "handle": "@samuel_garcias",
           "name": "Samuel García",
-          "hits": 9,
-          "days": 4,
-          "views": 182618,
+          "hits": 10,
+          "days": 5,
+          "views": 188431,
           "best": 80794,
           "best_url": "https://x.com/samuel_garcias/status/2128111367538294922"
         },

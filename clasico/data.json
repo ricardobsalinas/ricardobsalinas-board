@@ -34,97 +34,108 @@
   "virals_window": "últimas 24 h",
   "virals_target": 20,
   "timezone": "America/Mexico_City",
-  "title": "Digest de la tarde en X — 2026-12-06",
-  "date": "2026-12-06",
-  "updated": "2026-12-06T16:52:36-06:00",
+  "title": "Digest de la mañana en X — 2026-12-07",
+  "date": "2026-12-07",
+  "updated": "2026-12-07T05:59:12-06:00",
   "hits": [
     {
-      "id": "2129442263067754798",
+      "id": "2129734190472302901",
       "handle": "@RicardoBSalinas",
       "display_name": "Don Ricardo Salinas Pliego",
       "name": "Don Ricardo Salinas Pliego",
-      "followers": 2238240,
-      "text": "El changoleon siendo el payaso miserable y espantapendejos que es… me “reta” pero me tiene bloqueado jajaja. https://t.co/dnGEK5LtSz",
-      "original_en": "El changoleon siendo el payaso miserable y espantapendejos que es… me “reta” pero me tiene bloqueado jajaja. https://t.co/dnGEK5LtSz",
-      "views": 138149,
-      "views_label": "138,149",
-      "likes": 7939,
-      "reposts": 1474,
-      "replies": 368,
-      "quotes": 39,
-      "bookmarks": 65,
-      "url": "https://x.com/RicardoBSalinas/status/2129442263067754798",
-      "status_url": "https://x.com/RicardoBSalinas/status/2129442263067754798",
-      "created_local": "2026-12-05 23:06",
-      "created_at": "2026-12-06T05:06:13.000Z",
-      "posted_at": "2026-12-06T05:06:13.000Z",
+      "followers": 2238473,
+      "text": "ISR\nIMSS\nINVOFAVIT\nIEPS\nIVA\n\nSAQUE CUENTAS CUÁNTO LE ROBAN Y QUÉ LE DAN A CAMBIO. https://t.co/xAuxYKNYWL https://t.co/eXNamE9Tll",
+      "original_en": "ISR\nIMSS\nINVOFAVIT\nIEPS\nIVA\n\nSAQUE CUENTAS CUÁNTO LE ROBAN Y QUÉ LE DAN A CAMBIO. https://t.co/xAuxYKNYWL https://t.co/eXNamE9Tll",
+      "views": 153636,
+      "views_label": "153,636",
+      "likes": 3641,
+      "reposts": 1045,
+      "replies": 105,
+      "quotes": 8,
+      "bookmarks": 191,
+      "url": "https://x.com/RicardoBSalinas/status/2129734190472302901",
+      "status_url": "https://x.com/RicardoBSalinas/status/2129734190472302901",
+      "created_local": "2026-12-06 18:26",
+      "created_at": "2026-12-07T00:26:14.000Z",
+      "posted_at": "2026-12-07T00:26:14.000Z",
       "lang": null,
       "media": [
-        "photo"
+        "video"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": true,
+      "draft_en": "Haz la cuenta de tu recibo de nómina: lo que ganas y lo que te llega. Un país que premia el trabajo deja más dinero en el bolsillo de quien lo produce. Esa es la verdadera libertad económica. 💪🇲🇽",
+      "video_tip": "Video vertical de 20 s: manos que despliegan un recibo de nómina sobre una mesa de cocina; rótulos animados \"Lo que ganas\" → \"Lo que te llega\". Corte a un taller que abre y a una familia en el mercado. Cierre a cámara, tono sereno; sin nombres, partidos ni cifras.",
+      "draft_keywords": [
+        "impuestos",
+        "salario",
+        "trabajo",
+        "libertad",
+        "bolsillo"
+      ],
+      "top10_rank": 1,
+      "category": "Seguridad"
+    },
+    {
+      "id": "2129706661350682953",
+      "handle": "@Claudiashein",
+      "display_name": "Claudia Sheinbaum Pardo",
+      "name": "Claudia Sheinbaum Pardo",
+      "followers": 5265950,
+      "text": "Democracia es el poder del pueblo. Demos significa en griego pueblo y cratos poder, es decir, es el poder del pueblo.\n\nDemocracia ya no es la representación de las élites, no es la simulación del porfiriato o la falsa democracia del neoliberalismo, sino la de su significado más https://t.co/vI9YamTpa3",
+      "original_en": "Democracia es el poder del pueblo. Demos significa en griego pueblo y cratos poder, es decir, es el poder del pueblo.\n\nDemocracia ya no es la representación de las élites, no es la simulación del porfiriato o la falsa democracia del neoliberalismo, sino la de su significado más https://t.co/vI9YamTpa3",
+      "views": 114234,
+      "views_label": "114,234",
+      "likes": 4319,
+      "reposts": 2054,
+      "replies": 1066,
+      "quotes": 110,
+      "bookmarks": 105,
+      "url": "https://x.com/Claudiashein/status/2129706661350682953",
+      "status_url": "https://x.com/Claudiashein/status/2129706661350682953",
+      "created_local": "2026-12-06 16:36",
+      "created_at": "2026-12-06T22:36:50.000Z",
+      "posted_at": "2026-12-06T22:36:50.000Z",
+      "lang": null,
+      "media": [
+        "video"
       ],
       "star": true,
       "highlight": true,
       "quote": false,
-      "top10_rank": 1,
-      "category": "Economía y empleo"
-    },
-    {
-      "id": "2129356749803241619",
-      "handle": "@LillyTellez",
-      "display_name": "Lilly Téllez",
-      "name": "Lilly Téllez",
-      "followers": 1129611,
-      "text": "Esta propuesta SÍ es posible:\nQue tu sueldo suba 66% https://t.co/7WwLCGNyb1",
-      "original_en": "Esta propuesta SÍ es posible:\nQue tu sueldo suba 66% https://t.co/7WwLCGNyb1",
-      "views": 102527,
-      "views_label": "102,527",
-      "likes": 2830,
-      "reposts": 798,
-      "replies": 503,
-      "quotes": 31,
-      "bookmarks": 59,
-      "url": "https://x.com/LillyTellez/status/2129356749803241619",
-      "status_url": "https://x.com/LillyTellez/status/2129356749803241619",
-      "created_local": "2026-12-05 17:26",
-      "created_at": "2026-12-05T23:26:25.000Z",
-      "posted_at": "2026-12-05T23:26:25.000Z",
-      "lang": null,
-      "media": [],
-      "star": true,
-      "highlight": true,
-      "quote": true,
-      "draft_en": "Diciembre nos recuerda lo que vale un año de esfuerzo. Que lo ganado llegue completo a quien lo trabajó es una forma de respeto. Un país que premia a quien produce es un país que prospera. 🎁💼🇲🇽",
-      "video_tip": "Video vertical de 15 s: una trabajadora cierra su turno, recibe su aguinaldo en un sobre (sin cifras a la vista), compra en un tianguis local y llega a cenar con su familia. Rótulos \"Esfuerzo\" · \"Respeto\" · \"Prosperidad\". Sin nombres, partidos ni cifras.",
+      "draft_en": "La democracia no es de un partido ni de un gobierno: es de cada ciudadano que se informa, opina y participa. Cuando la gente alza la voz con respeto, México se fortalece. La libertad se ejerce todos los días. 🇲🇽",
+      "video_tip": "Video de 15 s: tomas amplias de gente diversa caminando en una avenida con banderas de México, sin logotipos ni pancartas partidistas; corte a una mano que levanta una credencial y a un joven que habla con su abuela. Rótulos \"Voz\" · \"Respeto\" · \"Libertad\".",
       "draft_keywords": [
-        "aguinaldo",
-        "esfuerzo",
-        "trabajo",
-        "diciembre",
-        "prosperidad"
+        "democracia",
+        "ciudadanos",
+        "libertad",
+        "voz",
+        "México"
       ],
       "top10_rank": 2,
-      "category": "Otros"
+      "category": "Elecciones e INE"
     },
     {
-      "id": "2129455307441258827",
+      "id": "2129755429043622330",
       "handle": "@RicardoBSalinas",
       "display_name": "Don Ricardo Salinas Pliego",
       "name": "Don Ricardo Salinas Pliego",
-      "followers": 2238240,
-      "text": "😂 Los narcopolíticos del @PartidoMorenaMx se quieren robar 4.8 millones de credenciales. https://t.co/w6TwqyFli5",
-      "original_en": "😂 Los narcopolíticos del @PartidoMorenaMx se quieren robar 4.8 millones de credenciales. https://t.co/w6TwqyFli5",
-      "views": 56092,
-      "views_label": "56,092",
-      "likes": 2488,
-      "reposts": 1018,
-      "replies": 84,
-      "quotes": 4,
-      "bookmarks": 49,
-      "url": "https://x.com/RicardoBSalinas/status/2129455307441258827",
-      "status_url": "https://x.com/RicardoBSalinas/status/2129455307441258827",
-      "created_local": "2026-12-05 23:58",
-      "created_at": "2026-12-06T05:58:03.000Z",
-      "posted_at": "2026-12-06T05:58:03.000Z",
+      "followers": 2238473,
+      "text": "Mis trabajadores no son explotados por mí ni por nadie, ellos son libres de tomar sus propias decisiones y trabajar donde prefieran y encuentren mejores oportunidades… ahh pero no son libres de escoger si quieren darle al NarcoGobierno la mitad de su paga, ¿cómo ve? https://t.co/ot5mi8vRQV",
+      "original_en": "Mis trabajadores no son explotados por mí ni por nadie, ellos son libres de tomar sus propias decisiones y trabajar donde prefieran y encuentren mejores oportunidades… ahh pero no son libres de escoger si quieren darle al NarcoGobierno la mitad de su paga, ¿cómo ve? https://t.co/ot5mi8vRQV",
+      "views": 105668,
+      "views_label": "105,668",
+      "likes": 2495,
+      "reposts": 438,
+      "replies": 165,
+      "quotes": 6,
+      "bookmarks": 27,
+      "url": "https://x.com/RicardoBSalinas/status/2129755429043622330",
+      "status_url": "https://x.com/RicardoBSalinas/status/2129755429043622330",
+      "created_local": "2026-12-06 19:50",
+      "created_at": "2026-12-07T01:50:37.000Z",
+      "posted_at": "2026-12-07T01:50:37.000Z",
       "lang": null,
       "media": [],
       "star": true,
@@ -134,173 +145,20 @@
       "category": "Seguridad"
     },
     {
-      "id": "2129370395484794985",
-      "handle": "@Claudiashein",
-      "display_name": "Claudia Sheinbaum Pardo",
-      "name": "Claudia Sheinbaum Pardo",
-      "followers": 5263390,
-      "text": "Hoy entregamos becas Rita Cetina a estudiantes de primaria y secundaria en Chilpancingo, Guerrero.\n\nEstamos convencidos de que la educación abre caminos de esperanza y transforma vidas. Por eso, apoyamos la economía de las familias para que ninguna niña, niño o adolescente tenga https://t.co/9F3vHQHTd9",
-      "original_en": "Hoy entregamos becas Rita Cetina a estudiantes de primaria y secundaria en Chilpancingo, Guerrero.\n\nEstamos convencidos de que la educación abre caminos de esperanza y transforma vidas. Por eso, apoyamos la economía de las familias para que ninguna niña, niño o adolescente tenga https://t.co/9F3vHQHTd9",
-      "views": 54780,
-      "views_label": "54,780",
-      "likes": 2620,
-      "reposts": 919,
-      "replies": 300,
-      "quotes": 26,
-      "bookmarks": 38,
-      "url": "https://x.com/Claudiashein/status/2129370395484794985",
-      "status_url": "https://x.com/Claudiashein/status/2129370395484794985",
-      "created_local": "2026-12-05 18:20",
-      "created_at": "2026-12-06T00:20:38.000Z",
-      "posted_at": "2026-12-06T00:20:38.000Z",
-      "lang": null,
-      "media": [
-        "video"
-      ],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "top10_rank": 4,
-      "category": "Economía y empleo"
-    },
-    {
-      "id": "2129386003001717105",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2238240,
-      "text": "¿Cuál seguridad y cual certeza jurídica tenemos hoy que nos roba tanto el gobierno? https://t.co/bTZg8NLY08",
-      "original_en": "¿Cuál seguridad y cual certeza jurídica tenemos hoy que nos roba tanto el gobierno? https://t.co/bTZg8NLY08",
-      "views": 43823,
-      "views_label": "43,823",
-      "likes": 994,
-      "reposts": 175,
-      "replies": 37,
-      "quotes": 2,
-      "bookmarks": 4,
-      "url": "https://x.com/RicardoBSalinas/status/2129386003001717105",
-      "status_url": "https://x.com/RicardoBSalinas/status/2129386003001717105",
-      "created_local": "2026-12-05 19:22",
-      "created_at": "2026-12-06T01:22:39.000Z",
-      "posted_at": "2026-12-06T01:22:39.000Z",
-      "lang": null,
-      "media": [],
-      "star": true,
-      "highlight": true,
-      "quote": true,
-      "top10_rank": 5,
-      "category": "Seguridad"
-    },
-    {
-      "id": "2129660914358206956",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2238240,
-      "text": "Está es la verdadera #FortalezaMexicana https://t.co/1FkRZM0kG6",
-      "original_en": "Está es la verdadera #FortalezaMexicana https://t.co/1FkRZM0kG6",
-      "views": 29628,
-      "views_label": "29,628",
-      "likes": 2916,
-      "reposts": 873,
-      "replies": 85,
-      "quotes": 11,
-      "bookmarks": 36,
-      "url": "https://x.com/RicardoBSalinas/status/2129660914358206956",
-      "status_url": "https://x.com/RicardoBSalinas/status/2129660914358206956",
-      "created_local": "2026-12-06 13:35",
-      "created_at": "2026-12-06T19:35:03.000Z",
-      "posted_at": "2026-12-06T19:35:03.000Z",
-      "lang": null,
-      "media": [],
-      "star": true,
-      "highlight": true,
-      "quote": true,
-      "draft_en": "La verdadera fortaleza de México no está en los discursos: está en la maestra que no se rinde, en el joven que emprende y en las familias que trabajan todos los días. Cuando la gente alza la voz con respeto, el país avanza. 🇲🇽💪",
-      "video_tip": "Video vertical de 20 s: rostros de ciudadanos de distintas edades en una plaza (una maestra, un joven con su negocio, un abuelo, una niña); cada uno dice una palabra: \"Trabajo\" · \"Respeto\" · \"Libertad\" · \"Futuro\". Cierre con rótulo \"#FortalezaMexicana\". Sin pancartas, partidos, nombres ni cifras.",
-      "draft_keywords": [
-        "fortaleza",
-        "ciudadanos",
-        "maestros",
-        "familias",
-        "México"
-      ],
-      "top10_rank": 6,
-      "category": "Otros"
-    },
-    {
-      "id": "2129668323528884695",
-      "handle": "@Claudiashein",
-      "display_name": "Claudia Sheinbaum Pardo",
-      "name": "Claudia Sheinbaum Pardo",
-      "followers": 5263390,
-      "text": "Cuautla, Morelos: paz, seguridad, democracia y justicia social. https://t.co/0cNhD2nBXb",
-      "original_en": "Cuautla, Morelos: paz, seguridad, democracia y justicia social. https://t.co/0cNhD2nBXb",
-      "views": 28791,
-      "views_label": "28,791",
-      "likes": 904,
-      "reposts": 277,
-      "replies": 200,
-      "quotes": 4,
-      "bookmarks": 4,
-      "url": "https://x.com/Claudiashein/status/2129668323528884695",
-      "status_url": "https://x.com/Claudiashein/status/2129668323528884695",
-      "created_local": "2026-12-06 14:04",
-      "created_at": "2026-12-06T20:04:30.000Z",
-      "posted_at": "2026-12-06T20:04:30.000Z",
-      "lang": null,
-      "media": [],
-      "star": true,
-      "highlight": true,
-      "quote": true,
-      "top10_rank": 7,
-      "category": "Elecciones e INE"
-    },
-    {
-      "id": "2129652828872298659",
-      "handle": "@alitomorenoc",
-      "display_name": "Alejandro Moreno",
-      "name": "Alejandro Moreno",
-      "followers": 244006,
-      "text": "Si no es ahora, ¿cuándo? 🇲🇽 https://t.co/SVI6xgxJUP",
-      "original_en": "Si no es ahora, ¿cuándo? 🇲🇽 https://t.co/SVI6xgxJUP",
-      "views": 27141,
-      "views_label": "27,141",
-      "likes": 2185,
-      "reposts": 705,
-      "replies": 147,
-      "quotes": 19,
-      "bookmarks": 24,
-      "url": "https://x.com/alitomorenoc/status/2129652828872298659",
-      "status_url": "https://x.com/alitomorenoc/status/2129652828872298659",
-      "created_local": "2026-12-06 13:02",
-      "created_at": "2026-12-06T19:02:56.000Z",
-      "posted_at": "2026-12-06T19:02:56.000Z",
-      "lang": null,
-      "media": [
-        "video"
-      ],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "top10_rank": 8,
-      "category": "Otros"
-    },
-    {
       "id": "2129637561740177605",
       "handle": "@RicardoBSalinas",
       "display_name": "Don Ricardo Salinas Pliego",
       "name": "Don Ricardo Salinas Pliego",
-      "followers": 2238240,
+      "followers": 2238473,
       "text": "A los políticos corruptos y vividores del @PartidoMorenaMx les conviene que no sepas esto!!!\n\nSi tu credencial del INE dice 2026, VENCE el 31 de diciembre.\n\nUn pueblo sin INE es un pueblo sin voz. ¿A quién le conviene un México callado, mientras la violencia y la corrupción sigue https://t.co/o8pYid8RMg",
       "original_en": "A los políticos corruptos y vividores del @PartidoMorenaMx les conviene que no sepas esto!!!\n\nSi tu credencial del INE dice 2026, VENCE el 31 de diciembre.\n\nUn pueblo sin INE es un pueblo sin voz. ¿A quién le conviene un México callado, mientras la violencia y la corrupción sigue https://t.co/o8pYid8RMg",
-      "views": 26298,
-      "views_label": "26,298",
-      "likes": 1132,
-      "reposts": 486,
-      "replies": 63,
-      "quotes": 10,
-      "bookmarks": 24,
+      "views": 83034,
+      "views_label": "83,034",
+      "likes": 1965,
+      "reposts": 801,
+      "replies": 85,
+      "quotes": 12,
+      "bookmarks": 29,
       "url": "https://x.com/RicardoBSalinas/status/2129637561740177605",
       "status_url": "https://x.com/RicardoBSalinas/status/2129637561740177605",
       "created_local": "2026-12-06 12:02",
@@ -313,29 +171,29 @@
       "star": true,
       "highlight": true,
       "quote": false,
-      "top10_rank": 9,
+      "top10_rank": 4,
       "category": "Elecciones e INE"
     },
     {
-      "id": "2129365642721558564",
-      "handle": "@samuel_garcias",
-      "display_name": "Samuel García",
-      "name": "Samuel García",
-      "followers": 444082,
-      "text": "En mi última donación de sueldo, les prometí al Club de Robótica de la Secundaria N.° 64 llevarlos a visitar la Planta de Producción MÁS GRANDE @LEGO_Group para que vieran ahí la aplicación de los robots que ellos mismos fabrican. Aquí les dejo este video de su visita para que vean que sí cumplimos. ¡Ánimo! 🦁👊🏻",
-      "original_en": "En mi última donación de sueldo, les prometí al Club de Robótica de la Secundaria N.° 64 llevarlos a visitar la Planta de Producción MÁS GRANDE @LEGO_Group para que vieran ahí la aplicación de los robots que ellos mismos fabrican. Aquí les dejo este video de su visita para que vean que sí cumplimos. ¡Ánimo! 🦁👊🏻",
-      "views": 21915,
-      "views_label": "21,915",
-      "likes": 76,
-      "reposts": 3,
-      "replies": 77,
-      "quotes": 1,
-      "bookmarks": 1,
-      "url": "https://x.com/samuel_garcias/status/2129365642721558564",
-      "status_url": "https://x.com/samuel_garcias/status/2129365642721558564",
-      "created_local": "2026-12-05 18:01",
-      "created_at": "2026-12-06T00:01:45.000Z",
-      "posted_at": "2026-12-06T00:01:45.000Z",
+      "id": "2129652828872298659",
+      "handle": "@alitomorenoc",
+      "display_name": "Alejandro Moreno",
+      "name": "Alejandro Moreno",
+      "followers": 242203,
+      "text": "Si no es ahora, ¿cuándo? 🇲🇽 https://t.co/SVI6xgxJUP",
+      "original_en": "Si no es ahora, ¿cuándo? 🇲🇽 https://t.co/SVI6xgxJUP",
+      "views": 65784,
+      "views_label": "65,784",
+      "likes": 4329,
+      "reposts": 1379,
+      "replies": 260,
+      "quotes": 27,
+      "bookmarks": 46,
+      "url": "https://x.com/alitomorenoc/status/2129652828872298659",
+      "status_url": "https://x.com/alitomorenoc/status/2129652828872298659",
+      "created_local": "2026-12-06 13:02",
+      "created_at": "2026-12-06T19:02:56.000Z",
+      "posted_at": "2026-12-06T19:02:56.000Z",
       "lang": "es",
       "media": [
         "video"
@@ -343,62 +201,177 @@
       "star": true,
       "highlight": true,
       "quote": false,
-      "draft_en": "Cuando un joven ve de cerca lo que es capaz de construir, ya nadie le quita el sueño. Invertir en el talento de nuestros niños es la mejor empresa de un país. El talento mexicano no tiene techo. 🤖🇲🇽",
-      "video_tip": "Video vertical de 20 s: estudiantes armando un robot en un aula; primer plano de sus manos, la niña que lo enciende y sonríe, y el grupo que celebra. Rótulo final \"El talento mexicano no tiene techo\". Sin marcas, nombres ni cifras.",
-      "draft_keywords": [
-        "talento",
-        "jóvenes",
-        "educación",
-        "innovación",
-        "México"
-      ],
-      "top10_rank": 10,
-      "category": "Seguridad"
+      "top10_rank": 5,
+      "category": "Otros"
     },
     {
-      "id": "2129361218271883486",
-      "handle": "@JorgeRoHe",
-      "display_name": "Jorge Romero Herrera",
-      "name": "Jorge Romero Herrera",
-      "followers": 105809,
-      "text": "En 2027 defenderemos cada voto y la voluntad de las y los mexicanos. México merece elecciones libres, transparentes y justas. ¡La democracia se defiende!\n\n#DefendamosMéxico #PatriaFamiliaYLibertad https://t.co/beprLx7zIB",
-      "original_en": "En 2027 defenderemos cada voto y la voluntad de las y los mexicanos. México merece elecciones libres, transparentes y justas. ¡La democracia se defiende!\n\n#DefendamosMéxico #PatriaFamiliaYLibertad https://t.co/beprLx7zIB",
-      "views": 21191,
-      "views_label": "21,191",
-      "likes": 301,
-      "reposts": 124,
-      "replies": 108,
-      "quotes": 1,
-      "bookmarks": 0,
-      "url": "https://x.com/JorgeRoHe/status/2129361218271883486",
-      "status_url": "https://x.com/JorgeRoHe/status/2129361218271883486",
-      "created_local": "2026-12-05 17:44",
-      "created_at": "2026-12-05T23:44:10.000Z",
-      "posted_at": "2026-12-05T23:44:10.000Z",
+      "id": "2129668323528884695",
+      "handle": "@Claudiashein",
+      "display_name": "Claudia Sheinbaum Pardo",
+      "name": "Claudia Sheinbaum Pardo",
+      "followers": 5265950,
+      "text": "Cuautla, Morelos: paz, seguridad, democracia y justicia social. https://t.co/0cNhD2nBXb",
+      "original_en": "Cuautla, Morelos: paz, seguridad, democracia y justicia social. https://t.co/0cNhD2nBXb",
+      "views": 54372,
+      "views_label": "54,372",
+      "likes": 1498,
+      "reposts": 451,
+      "replies": 287,
+      "quotes": 10,
+      "bookmarks": 14,
+      "url": "https://x.com/Claudiashein/status/2129668323528884695",
+      "status_url": "https://x.com/Claudiashein/status/2129668323528884695",
+      "created_local": "2026-12-06 14:04",
+      "created_at": "2026-12-06T20:04:30.000Z",
+      "posted_at": "2026-12-06T20:04:30.000Z",
       "lang": null,
+      "media": [],
+      "star": true,
+      "highlight": true,
+      "quote": true,
+      "top10_rank": 6,
+      "category": "Elecciones e INE"
+    },
+    {
+      "id": "2129660914358206956",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2238473,
+      "text": "Está es la verdadera #FortalezaMexicana https://t.co/1FkRZM0kG6",
+      "original_en": "Está es la verdadera #FortalezaMexicana https://t.co/1FkRZM0kG6",
+      "views": 53487,
+      "views_label": "53,487",
+      "likes": 5987,
+      "reposts": 1906,
+      "replies": 146,
+      "quotes": 16,
+      "bookmarks": 58,
+      "url": "https://x.com/RicardoBSalinas/status/2129660914358206956",
+      "status_url": "https://x.com/RicardoBSalinas/status/2129660914358206956",
+      "created_local": "2026-12-06 13:35",
+      "created_at": "2026-12-06T19:35:03.000Z",
+      "posted_at": "2026-12-06T19:35:03.000Z",
+      "lang": null,
+      "media": [],
+      "star": true,
+      "highlight": true,
+      "quote": true,
+      "top10_rank": 7,
+      "category": "Otros"
+    },
+    {
+      "id": "2129621943024545798",
+      "handle": "@m_ebrard",
+      "display_name": "Marcelo Ebrard C.",
+      "name": "Marcelo Ebrard C.",
+      "followers": 2709527,
+      "text": "La Directora Alondra de la Parra en la Musikverein de Viena, primera mexicana conduciendo en la Sala de Conciertos mas prestigiosa de Europa luego de 155 años de su fundación . Felicidades 👏👏👏🇲🇽🇲🇽🇲🇽 https://t.co/biRlIHfxAq",
+      "original_en": "La Directora Alondra de la Parra en la Musikverein de Viena, primera mexicana conduciendo en la Sala de Conciertos mas prestigiosa de Europa luego de 155 años de su fundación . Felicidades 👏👏👏🇲🇽🇲🇽🇲🇽 https://t.co/biRlIHfxAq",
+      "views": 53476,
+      "views_label": "53,476",
+      "likes": 2241,
+      "reposts": 272,
+      "replies": 12,
+      "quotes": 5,
+      "bookmarks": 43,
+      "url": "https://x.com/m_ebrard/status/2129621943024545798",
+      "status_url": "https://x.com/m_ebrard/status/2129621943024545798",
+      "created_local": "2026-12-06 11:00",
+      "created_at": "2026-12-06T17:00:12.000Z",
+      "posted_at": "2026-12-06T17:00:12.000Z",
+      "lang": "es",
+      "media": [
+        "photo"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "draft_en": "Cuando un mexicano llega a la cima del mundo, nos recuerda que el talento sobra: lo que hace la diferencia es la disciplina y la libertad para crecer. El esfuerzo de hoy es el orgullo de mañana. 🎼🇲🇽",
+      "video_tip": "Video de 15 s: ensayo de una orquesta juvenil, primer plano de una batuta y de manos en un violín; corte a una sala de conciertos llena que aplaude. Rótulos \"Talento\" · \"Disciplina\" · \"Orgullo\". Música instrumental, sin nombres.",
+      "draft_keywords": [
+        "talento",
+        "excelencia",
+        "orgullo",
+        "México",
+        "esfuerzo"
+      ],
+      "top10_rank": 8,
+      "category": "Otros"
+    },
+    {
+      "id": "2129590085595095455",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 444209,
+      "text": "UNA CHULADA el NUEVO METRO. Viaducto terminado, todo arbolado, con carriles liberados y comenzamos a entregar estaciones terminadas como Churubusco. \n\nMuy pronto, cientos de miles de personas podrán ir desde San Pedro hasta el Aeropuerto, conectando aún más la ciudad. Gracias por tu paciencia, VALDRÁ LA PENA. 🦁👊🏻",
+      "original_en": "UNA CHULADA el NUEVO METRO. Viaducto terminado, todo arbolado, con carriles liberados y comenzamos a entregar estaciones terminadas como Churubusco. \n\nMuy pronto, cientos de miles de personas podrán ir desde San Pedro hasta el Aeropuerto, conectando aún más la ciudad. Gracias por tu paciencia, VALDRÁ LA PENA. 🦁👊🏻",
+      "views": 40721,
+      "views_label": "40,721",
+      "likes": 231,
+      "reposts": 24,
+      "replies": 68,
+      "quotes": 5,
+      "bookmarks": 14,
+      "url": "https://x.com/samuel_garcias/status/2129590085595095455",
+      "status_url": "https://x.com/samuel_garcias/status/2129590085595095455",
+      "created_local": "2026-12-06 08:53",
+      "created_at": "2026-12-06T14:53:36.000Z",
+      "posted_at": "2026-12-06T14:53:36.000Z",
+      "lang": "es",
       "media": [
         "video"
       ],
       "star": true,
       "highlight": true,
       "quote": false,
-      "category": "Elecciones e INE"
+      "top10_rank": 9,
+      "category": "Otros"
+    },
+    {
+      "id": "2129767676109348969",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2238473,
+      "text": "Y no vamos a ceder ni un centímetro. https://t.co/Fx2OZI4Kea",
+      "original_en": "Y no vamos a ceder ni un centímetro. https://t.co/Fx2OZI4Kea",
+      "views": 39891,
+      "views_label": "39,891",
+      "likes": 2206,
+      "reposts": 620,
+      "replies": 77,
+      "quotes": 4,
+      "bookmarks": 18,
+      "url": "https://x.com/RicardoBSalinas/status/2129767676109348969",
+      "status_url": "https://x.com/RicardoBSalinas/status/2129767676109348969",
+      "created_local": "2026-12-06 20:39",
+      "created_at": "2026-12-07T02:39:17.000Z",
+      "posted_at": "2026-12-07T02:39:17.000Z",
+      "lang": null,
+      "media": [],
+      "star": true,
+      "highlight": true,
+      "quote": true,
+      "top10_rank": 10,
+      "category": "Otros"
     },
     {
       "id": "2129662772539723996",
       "handle": "@RicardoBSalinas",
       "display_name": "Don Ricardo Salinas Pliego",
       "name": "Don Ricardo Salinas Pliego",
-      "followers": 2238240,
+      "followers": 2238473,
       "text": "Mañana los NarcoPolíticos mas corruptos y aliados con los carteles van a salir a decir que fue una marcha pequeña, fíjense bien, solos se van a descubrir. https://t.co/A4qgWXsALj",
       "original_en": "Mañana los NarcoPolíticos mas corruptos y aliados con los carteles van a salir a decir que fue una marcha pequeña, fíjense bien, solos se van a descubrir. https://t.co/A4qgWXsALj",
-      "views": 20910,
-      "views_label": "20,910",
-      "likes": 802,
-      "reposts": 204,
-      "replies": 89,
-      "quotes": 5,
-      "bookmarks": 7,
+      "views": 26785,
+      "views_label": "26,785",
+      "likes": 881,
+      "reposts": 216,
+      "replies": 109,
+      "quotes": 8,
+      "bookmarks": 10,
       "url": "https://x.com/RicardoBSalinas/status/2129662772539723996",
       "status_url": "https://x.com/RicardoBSalinas/status/2129662772539723996",
       "created_local": "2026-12-06 13:42",
@@ -416,14 +389,14 @@
       "handle": "@JorgeRoHe",
       "display_name": "Jorge Romero Herrera",
       "name": "Jorge Romero Herrera",
-      "followers": 105809,
+      "followers": 105564,
       "text": "¡La defensa de la democracia se hace en las calles! 🇲🇽\n\nHoy marchamos con fuerza y convicción para exigir un #INECiudadano, autónomo y al servicio de México, no del poder. ¡La democracia no se entrega, se defiende!\n\n#NoAlFraudeElectoral\n#INEsinMORENA https://t.co/3fHDUIahqZ",
       "original_en": "¡La defensa de la democracia se hace en las calles! 🇲🇽\n\nHoy marchamos con fuerza y convicción para exigir un #INECiudadano, autónomo y al servicio de México, no del poder. ¡La democracia no se entrega, se defiende!\n\n#NoAlFraudeElectoral\n#INEsinMORENA https://t.co/3fHDUIahqZ",
-      "views": 19743,
-      "views_label": "19,743",
-      "likes": 398,
-      "reposts": 147,
-      "replies": 64,
+      "views": 21993,
+      "views_label": "21,993",
+      "likes": 477,
+      "reposts": 173,
+      "replies": 107,
       "quotes": 5,
       "bookmarks": 1,
       "url": "https://x.com/JorgeRoHe/status/2129653145441562662",
@@ -444,18 +417,76 @@
       "category": "Elecciones e INE"
     },
     {
+      "id": "2129738503298732186",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 105564,
+      "text": "En el Consejo Nacional de @AccionNacional reafirmamos nuestro compromiso de seguir dando la batalla por México. \n\nEstamos listos para construir una nueva etapa del PAN, fortalecer nuestro partido y defender la democracia y las libertades de todos los mexicanos. https://t.co/uKj9QfTgZw",
+      "original_en": "En el Consejo Nacional de @AccionNacional reafirmamos nuestro compromiso de seguir dando la batalla por México. \n\nEstamos listos para construir una nueva etapa del PAN, fortalecer nuestro partido y defender la democracia y las libertades de todos los mexicanos. https://t.co/uKj9QfTgZw",
+      "views": 19851,
+      "views_label": "19,851",
+      "likes": 348,
+      "reposts": 107,
+      "replies": 10,
+      "quotes": 0,
+      "bookmarks": 0,
+      "url": "https://x.com/JorgeRoHe/status/2129738503298732186",
+      "status_url": "https://x.com/JorgeRoHe/status/2129738503298732186",
+      "created_local": "2026-12-06 18:43",
+      "created_at": "2026-12-07T00:43:22.000Z",
+      "posted_at": "2026-12-07T00:43:22.000Z",
+      "lang": null,
+      "media": [
+        "video"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "category": "Elecciones e INE"
+    },
+    {
+      "id": "2129667128739651857",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 105564,
+      "text": "¡La democracia se defiende con participación y valentía! México necesita un @INEMexico autónomo e independiente. \n\nEl voto se respeta y la voluntad ciudadana se defiende: ¡INE ciudadano YA!\n\n#INEsinMorena #RepudioTotalAlFraudeElectoral https://t.co/N8jCf7HL58",
+      "original_en": "¡La democracia se defiende con participación y valentía! México necesita un @INEMexico autónomo e independiente. \n\nEl voto se respeta y la voluntad ciudadana se defiende: ¡INE ciudadano YA!\n\n#INEsinMorena #RepudioTotalAlFraudeElectoral https://t.co/N8jCf7HL58",
+      "views": 19123,
+      "views_label": "19,123",
+      "likes": 538,
+      "reposts": 224,
+      "replies": 92,
+      "quotes": 2,
+      "bookmarks": 0,
+      "url": "https://x.com/JorgeRoHe/status/2129667128739651857",
+      "status_url": "https://x.com/JorgeRoHe/status/2129667128739651857",
+      "created_local": "2026-12-06 13:59",
+      "created_at": "2026-12-06T19:59:45.000Z",
+      "posted_at": "2026-12-06T19:59:45.000Z",
+      "lang": null,
+      "media": [
+        "video"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "category": "Elecciones e INE"
+    },
+    {
       "id": "2129631389775798782",
       "handle": "@JorgeRoHe",
       "display_name": "Jorge Romero Herrera",
       "name": "Jorge Romero Herrera",
-      "followers": 105809,
+      "followers": 105564,
       "text": "¡Estamos en las calles alzando la voz por un  #INECiudadano YA! 🇲🇽\n\nMarchamos para defender una institución que le pertenece a todos los mexicanos. ¡No permitiremos que Morena se apodere del @INEMexico!\n\n#NoAlFraudeElectoral\n#INEsinMORENA https://t.co/GkUILVkQ1W",
       "original_en": "¡Estamos en las calles alzando la voz por un  #INECiudadano YA! 🇲🇽\n\nMarchamos para defender una institución que le pertenece a todos los mexicanos. ¡No permitiremos que Morena se apodere del @INEMexico!\n\n#NoAlFraudeElectoral\n#INEsinMORENA https://t.co/GkUILVkQ1W",
-      "views": 18497,
-      "views_label": "18,497",
-      "likes": 385,
-      "reposts": 157,
-      "replies": 49,
+      "views": 19043,
+      "views_label": "19,043",
+      "likes": 408,
+      "reposts": 168,
+      "replies": 57,
       "quotes": 4,
       "bookmarks": 1,
       "url": "https://x.com/JorgeRoHe/status/2129631389775798782",
@@ -482,14 +513,14 @@
       "handle": "@JorgeRoHe",
       "display_name": "Jorge Romero Herrera",
       "name": "Jorge Romero Herrera",
-      "followers": 105809,
+      "followers": 105564,
       "text": "Mis más sinceras condolencias a @XochitlGalvez y a su familia ante esta irreparable pérdida.\n\nLes acompañamos con profundo respeto y solidaridad en estos momentos, deseándoles fortaleza y consuelo.\n\nDescanse en paz. https://t.co/HsUZ7x5qtX",
       "original_en": "Mis más sinceras condolencias a @XochitlGalvez y a su familia ante esta irreparable pérdida.\n\nLes acompañamos con profundo respeto y solidaridad en estos momentos, deseándoles fortaleza y consuelo.\n\nDescanse en paz. https://t.co/HsUZ7x5qtX",
-      "views": 17767,
-      "views_label": "17,767",
-      "likes": 313,
-      "reposts": 112,
-      "replies": 14,
+      "views": 18613,
+      "views_label": "18,613",
+      "likes": 352,
+      "reposts": 123,
+      "replies": 19,
       "quotes": 0,
       "bookmarks": 2,
       "url": "https://x.com/JorgeRoHe/status/2129657717711355936",
@@ -507,54 +538,25 @@
       "category": "Otros"
     },
     {
-      "id": "2129590085595095455",
-      "handle": "@samuel_garcias",
-      "display_name": "Samuel García",
-      "name": "Samuel García",
-      "followers": 444082,
-      "text": "UNA CHULADA el NUEVO METRO. Viaducto terminado, todo arbolado, con carriles liberados y comenzamos a entregar estaciones terminadas como Churubusco. \n\nMuy pronto, cientos de miles de personas podrán ir desde San Pedro hasta el Aeropuerto, conectando aún más la ciudad. Gracias por tu paciencia, VALDRÁ LA PENA. 🦁👊🏻",
-      "original_en": "UNA CHULADA el NUEVO METRO. Viaducto terminado, todo arbolado, con carriles liberados y comenzamos a entregar estaciones terminadas como Churubusco. \n\nMuy pronto, cientos de miles de personas podrán ir desde San Pedro hasta el Aeropuerto, conectando aún más la ciudad. Gracias por tu paciencia, VALDRÁ LA PENA. 🦁👊🏻",
-      "views": 17430,
-      "views_label": "17,430",
-      "likes": 148,
-      "reposts": 17,
-      "replies": 56,
-      "quotes": 3,
-      "bookmarks": 8,
-      "url": "https://x.com/samuel_garcias/status/2129590085595095455",
-      "status_url": "https://x.com/samuel_garcias/status/2129590085595095455",
-      "created_local": "2026-12-06 08:53",
-      "created_at": "2026-12-06T14:53:36.000Z",
-      "posted_at": "2026-12-06T14:53:36.000Z",
-      "lang": "es",
-      "media": [
-        "video"
-      ],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "category": "Otros"
-    },
-    {
-      "id": "2129667128739651857",
+      "id": "2129781056895377860",
       "handle": "@JorgeRoHe",
       "display_name": "Jorge Romero Herrera",
       "name": "Jorge Romero Herrera",
-      "followers": 105809,
-      "text": "¡La democracia se defiende con participación y valentía! México necesita un @INEMexico autónomo e independiente. \n\nEl voto se respeta y la voluntad ciudadana se defiende: ¡INE ciudadano YA!\n\n#INEsinMorena #RepudioTotalAlFraudeElectoral https://t.co/N8jCf7HL58",
-      "original_en": "¡La democracia se defiende con participación y valentía! México necesita un @INEMexico autónomo e independiente. \n\nEl voto se respeta y la voluntad ciudadana se defiende: ¡INE ciudadano YA!\n\n#INEsinMorena #RepudioTotalAlFraudeElectoral https://t.co/N8jCf7HL58",
-      "views": 17428,
-      "views_label": "17,428",
-      "likes": 413,
-      "reposts": 163,
-      "replies": 47,
-      "quotes": 2,
-      "bookmarks": 0,
-      "url": "https://x.com/JorgeRoHe/status/2129667128739651857",
-      "status_url": "https://x.com/JorgeRoHe/status/2129667128739651857",
-      "created_local": "2026-12-06 13:59",
-      "created_at": "2026-12-06T19:59:45.000Z",
-      "posted_at": "2026-12-06T19:59:45.000Z",
+      "followers": 105564,
+      "text": "¡La ciudadanía habló y las calles fueron testigo!\n\nDesde @AccionNacional reiteramos nuestro compromiso con un @INEMexico autónomo, elecciones libres y el respeto a la voluntad ciudadana.\n\n#UnINELibre #INEsinMORENA https://t.co/PcOE4GV9vc",
+      "original_en": "¡La ciudadanía habló y las calles fueron testigo!\n\nDesde @AccionNacional reiteramos nuestro compromiso con un @INEMexico autónomo, elecciones libres y el respeto a la voluntad ciudadana.\n\n#UnINELibre #INEsinMORENA https://t.co/PcOE4GV9vc",
+      "views": 18221,
+      "views_label": "18,221",
+      "likes": 403,
+      "reposts": 146,
+      "replies": 39,
+      "quotes": 0,
+      "bookmarks": 1,
+      "url": "https://x.com/JorgeRoHe/status/2129781056895377860",
+      "status_url": "https://x.com/JorgeRoHe/status/2129781056895377860",
+      "created_local": "2026-12-06 21:32",
+      "created_at": "2026-12-07T03:32:28.000Z",
+      "posted_at": "2026-12-07T03:32:28.000Z",
       "lang": null,
       "media": [
         "video"
@@ -565,47 +567,18 @@
       "category": "Elecciones e INE"
     },
     {
-      "id": "2129447759174414344",
-      "handle": "@alitomorenoc",
-      "display_name": "Alejandro Moreno",
-      "name": "Alejandro Moreno",
-      "followers": 244006,
-      "text": "¡Miren nada más al cínico y corrupto gobernador @AlfonsoDurazo! Ya hasta tuvo que salir personalmente a respaldar a su candidata @LoreniaValles_. Saben que las familias de Sonora no van a volver a confiar jamás en MORENA, porque son una bola de corruptos e incompetentes. ¡Están https://t.co/reZaexyzZu",
-      "original_en": "¡Miren nada más al cínico y corrupto gobernador @AlfonsoDurazo! Ya hasta tuvo que salir personalmente a respaldar a su candidata @LoreniaValles_. Saben que las familias de Sonora no van a volver a confiar jamás en MORENA, porque son una bola de corruptos e incompetentes. ¡Están https://t.co/reZaexyzZu",
-      "views": 16837,
-      "views_label": "16,837",
-      "likes": 1248,
-      "reposts": 592,
-      "replies": 101,
-      "quotes": 4,
-      "bookmarks": 15,
-      "url": "https://x.com/alitomorenoc/status/2129447759174414344",
-      "status_url": "https://x.com/alitomorenoc/status/2129447759174414344",
-      "created_local": "2026-12-05 23:28",
-      "created_at": "2026-12-06T05:28:03.000Z",
-      "posted_at": "2026-12-06T05:28:03.000Z",
-      "lang": null,
-      "media": [
-        "video"
-      ],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "category": "Gobierno y políticas públicas"
-    },
-    {
       "id": "2129624380456222929",
       "handle": "@JorgeRoHe",
       "display_name": "Jorge Romero Herrera",
       "name": "Jorge Romero Herrera",
-      "followers": 105809,
+      "followers": 105564,
       "text": "¡Ya estamos en la marcha del INE Ciudadano YA! 🇲🇽\n\nSeguimos alzando la voz para defender la autonomía del @INEMexico y exigir elecciones libres, sin la intervención del régimen de Morena. \n\n#NoAlFraudeElectoral\n#INEsinMORENA https://t.co/w1HRElPCLs",
       "original_en": "¡Ya estamos en la marcha del INE Ciudadano YA! 🇲🇽\n\nSeguimos alzando la voz para defender la autonomía del @INEMexico y exigir elecciones libres, sin la intervención del régimen de Morena. \n\n#NoAlFraudeElectoral\n#INEsinMORENA https://t.co/w1HRElPCLs",
-      "views": 16106,
-      "views_label": "16,106",
-      "likes": 431,
-      "reposts": 163,
-      "replies": 76,
+      "views": 16593,
+      "views_label": "16,593",
+      "likes": 451,
+      "reposts": 173,
+      "replies": 139,
       "quotes": 3,
       "bookmarks": 1,
       "url": "https://x.com/JorgeRoHe/status/2129624380456222929",
@@ -626,46 +599,17 @@
       "category": "Elecciones e INE"
     },
     {
-      "id": "2129621943024545798",
-      "handle": "@m_ebrard",
-      "display_name": "Marcelo Ebrard C.",
-      "name": "Marcelo Ebrard C.",
-      "followers": 2709129,
-      "text": "La Directora Alondra de la Parra en la Musikverein de Viena, primera mexicana conduciendo en la Sala de Conciertos mas prestigiosa de Europa luego de 155 años de su fundación . Felicidades 👏👏👏🇲🇽🇲🇽🇲🇽 https://t.co/biRlIHfxAq",
-      "original_en": "La Directora Alondra de la Parra en la Musikverein de Viena, primera mexicana conduciendo en la Sala de Conciertos mas prestigiosa de Europa luego de 155 años de su fundación . Felicidades 👏👏👏🇲🇽🇲🇽🇲🇽 https://t.co/biRlIHfxAq",
-      "views": 15881,
-      "views_label": "15,881",
-      "likes": 701,
-      "reposts": 107,
-      "replies": 8,
-      "quotes": 0,
-      "bookmarks": 16,
-      "url": "https://x.com/m_ebrard/status/2129621943024545798",
-      "status_url": "https://x.com/m_ebrard/status/2129621943024545798",
-      "created_local": "2026-12-06 11:00",
-      "created_at": "2026-12-06T17:00:12.000Z",
-      "posted_at": "2026-12-06T17:00:12.000Z",
-      "lang": "es",
-      "media": [
-        "photo"
-      ],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "category": "Otros"
-    },
-    {
       "id": "2129579802923294936",
       "handle": "@JorgeRoHe",
       "display_name": "Jorge Romero Herrera",
       "name": "Jorge Romero Herrera",
-      "followers": 105809,
+      "followers": 105564,
       "text": "¡Que tu dinero rinda más! En el PAN propusimos soluciones para que puedas deducir todos tus gastos escolares y médicos con factura. \n\n#SolucionesParaMéxico https://t.co/4ERRnpwg4p",
       "original_en": "¡Que tu dinero rinda más! En el PAN propusimos soluciones para que puedas deducir todos tus gastos escolares y médicos con factura. \n\n#SolucionesParaMéxico https://t.co/4ERRnpwg4p",
-      "views": 15867,
-      "views_label": "15,867",
-      "likes": 311,
-      "reposts": 102,
+      "views": 16009,
+      "views_label": "16,009",
+      "likes": 316,
+      "reposts": 103,
       "replies": 24,
       "quotes": 0,
       "bookmarks": 0,
@@ -688,15 +632,15 @@
       "handle": "@JorgeRoHe",
       "display_name": "Jorge Romero Herrera",
       "name": "Jorge Romero Herrera",
-      "followers": 105809,
+      "followers": 105564,
       "text": "En @AccionNacional seguimos firmes en la defensa de la democracia.\n\nFuimos al @INEMexico a exigir diálogo, imparcialidad y un alto a la sobrerrepresentación.\n\n¡No vamos a dejar de dar la batalla por México! ¡INE CIUDADANO YA! \n\n#INEsinMORENA #UnINELibre https://t.co/Sgp7rEFWbE",
       "original_en": "En @AccionNacional seguimos firmes en la defensa de la democracia.\n\nFuimos al @INEMexico a exigir diálogo, imparcialidad y un alto a la sobrerrepresentación.\n\n¡No vamos a dejar de dar la batalla por México! ¡INE CIUDADANO YA! \n\n#INEsinMORENA #UnINELibre https://t.co/Sgp7rEFWbE",
-      "views": 11573,
-      "views_label": "11,573",
-      "likes": 261,
-      "reposts": 102,
-      "replies": 8,
-      "quotes": 0,
+      "views": 14902,
+      "views_label": "14,902",
+      "likes": 306,
+      "reposts": 123,
+      "replies": 21,
+      "quotes": 1,
       "bookmarks": 0,
       "url": "https://x.com/JorgeRoHe/status/2129700264907067706",
       "status_url": "https://x.com/JorgeRoHe/status/2129700264907067706",
@@ -713,47 +657,18 @@
       "category": "Elecciones e INE"
     },
     {
-      "id": "2129706661350682953",
-      "handle": "@Claudiashein",
-      "display_name": "Claudia Sheinbaum Pardo",
-      "name": "Claudia Sheinbaum Pardo",
-      "followers": 5263390,
-      "text": "Democracia es el poder del pueblo. Demos significa en griego pueblo y cratos poder, es decir, es el poder del pueblo.\n\nDemocracia ya no es la representación de las élites, no es la simulación del porfiriato o la falsa democracia del neoliberalismo, sino la de su significado más https://t.co/vI9YamTpa3",
-      "original_en": "Democracia es el poder del pueblo. Demos significa en griego pueblo y cratos poder, es decir, es el poder del pueblo.\n\nDemocracia ya no es la representación de las élites, no es la simulación del porfiriato o la falsa democracia del neoliberalismo, sino la de su significado más https://t.co/vI9YamTpa3",
-      "views": 10812,
-      "views_label": "10,812",
-      "likes": 300,
-      "reposts": 116,
-      "replies": 57,
-      "quotes": 5,
-      "bookmarks": 4,
-      "url": "https://x.com/Claudiashein/status/2129706661350682953",
-      "status_url": "https://x.com/Claudiashein/status/2129706661350682953",
-      "created_local": "2026-12-06 16:36",
-      "created_at": "2026-12-06T22:36:50.000Z",
-      "posted_at": "2026-12-06T22:36:50.000Z",
-      "lang": null,
-      "media": [
-        "video"
-      ],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "category": "Elecciones e INE"
-    },
-    {
       "id": "2129638299203666137",
       "handle": "@alitomorenoc",
       "display_name": "Alejandro Moreno",
       "name": "Alejandro Moreno",
-      "followers": 244006,
-      "text": "¡Ya estamos en la marcha “INE Ciudadano Ya”! Aquí, en las calles, levantando la voz para exigir un árbitro electoral que actúe con independencia, que respete la ley y que garantice elecciones libres y justas.\n\n¡Nuestra convicción es firme! Vamos a seguir defendiendo el derecho de https://t.co/4FdNALKBvC",
-      "original_en": "¡Ya estamos en la marcha “INE Ciudadano Ya”! Aquí, en las calles, levantando la voz para exigir un árbitro electoral que actúe con independencia, que respete la ley y que garantice elecciones libres y justas.\n\n¡Nuestra convicción es firme! Vamos a seguir defendiendo el derecho de https://t.co/4FdNALKBvC",
-      "views": 9771,
-      "views_label": "9,771",
-      "likes": 989,
-      "reposts": 363,
-      "replies": 81,
+      "followers": 242203,
+      "text": "¡Ya estamos en la marcha “INE Ciudadano Ya”! Aquí, en las calles, levantando la voz para exigir un árbitro electoral que actúe con independencia, que respete la ley y que garantice elecciones libres y justas.\n\n¡Nuestra convicción es firme! Vamos a seguir defendiendo el derecho de los mexicanos a decidir el futuro de nuestro país. ¡Que se respete la voluntad ciudadana y que nadie esté por encima de tu voto!",
+      "original_en": "¡Ya estamos en la marcha “INE Ciudadano Ya”! Aquí, en las calles, levantando la voz para exigir un árbitro electoral que actúe con independencia, que respete la ley y que garantice elecciones libres y justas.\n\n¡Nuestra convicción es firme! Vamos a seguir defendiendo el derecho de los mexicanos a decidir el futuro de nuestro país. ¡Que se respete la voluntad ciudadana y que nadie esté por encima de tu voto!",
+      "views": 12828,
+      "views_label": "12,828",
+      "likes": 1307,
+      "reposts": 487,
+      "replies": 119,
       "quotes": 6,
       "bookmarks": 7,
       "url": "https://x.com/alitomorenoc/status/2129638299203666137",
@@ -761,7 +676,160 @@
       "created_local": "2026-12-06 12:05",
       "created_at": "2026-12-06T18:05:11.000Z",
       "posted_at": "2026-12-06T18:05:11.000Z",
+      "lang": "es",
+      "media": [
+        "photo",
+        "photo",
+        "photo",
+        "photo"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "category": "Elecciones e INE"
+    },
+    {
+      "id": "2129708000692588923",
+      "handle": "@MaruCampos_G",
+      "display_name": "Maru Campos",
+      "name": "Maru Campos",
+      "followers": 79876,
+      "text": "Con profunda pena, lamento el fallecimiento de Rubén Sánchez Manzo, esposo de Xóchitl Gálvez.\n\nEn estos difíciles momentos me uno con respeto y solidaridad a su pena, deseándoles paz y consuelo.\n\nEn paz descanse. https://t.co/kGe0CO1mqA",
+      "original_en": "Con profunda pena, lamento el fallecimiento de Rubén Sánchez Manzo, esposo de Xóchitl Gálvez.\n\nEn estos difíciles momentos me uno con respeto y solidaridad a su pena, deseándoles paz y consuelo.\n\nEn paz descanse. https://t.co/kGe0CO1mqA",
+      "views": 10787,
+      "views_label": "10,787",
+      "likes": 270,
+      "reposts": 39,
+      "replies": 24,
+      "quotes": 1,
+      "bookmarks": 2,
+      "url": "https://x.com/MaruCampos_G/status/2129708000692588923",
+      "status_url": "https://x.com/MaruCampos_G/status/2129708000692588923",
+      "created_local": "2026-12-06 16:42",
+      "created_at": "2026-12-06T22:42:10.000Z",
+      "posted_at": "2026-12-06T22:42:10.000Z",
       "lang": null,
+      "media": [
+        "photo"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "category": "Otros"
+    },
+    {
+      "id": "2129780470866968869",
+      "handle": "@acostanaranjo",
+      "display_name": "Guadalupe Acosta Naranjo",
+      "name": "Guadalupe Acosta Naranjo",
+      "followers": 188857,
+      "text": "Orgulloso de estar, donde mis ideas, mi congruencia, mi familia me dicen que debemos de estar.\n\nCon las libertades, la democracia, la tolerancia, el voto libre, que cada persona valga lo mismo.\n\nOrgulloso de ir a escuchar a Pepe Woldenberg, y que me agredan los compañeros de https://t.co/LIvzslEB0v",
+      "original_en": "Orgulloso de estar, donde mis ideas, mi congruencia, mi familia me dicen que debemos de estar.\n\nCon las libertades, la democracia, la tolerancia, el voto libre, que cada persona valga lo mismo.\n\nOrgulloso de ir a escuchar a Pepe Woldenberg, y que me agredan los compañeros de https://t.co/LIvzslEB0v",
+      "views": 9393,
+      "views_label": "9,393",
+      "likes": 1200,
+      "reposts": 433,
+      "replies": 88,
+      "quotes": 16,
+      "bookmarks": 11,
+      "url": "https://x.com/acostanaranjo/status/2129780470866968869",
+      "status_url": "https://x.com/acostanaranjo/status/2129780470866968869",
+      "created_local": "2026-12-06 21:30",
+      "created_at": "2026-12-07T03:30:08.000Z",
+      "posted_at": "2026-12-07T03:30:08.000Z",
+      "lang": null,
+      "media": [
+        "video",
+        "video",
+        "photo",
+        "photo"
+      ],
+      "star": false,
+      "highlight": false,
+      "quote": false,
+      "category": "Elecciones e INE"
+    },
+    {
+      "id": "2129626899408158986",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 444209,
+      "text": "Ya llegamos a Guadalajara para la presentación de mi libro “Un Nuevo León” en la @FILGuadalajara y con mucho gusto le entregaré un ejemplar a mi compadre @PabloLemusN. Gracias por la hospitalidad de siempre, gobernador. \n\n¡Nos vemos a las 5:30 en la FIL! 🦁👊🏻 https://t.co/RiPuO8RgFV",
+      "original_en": "Ya llegamos a Guadalajara para la presentación de mi libro “Un Nuevo León” en la @FILGuadalajara y con mucho gusto le entregaré un ejemplar a mi compadre @PabloLemusN. Gracias por la hospitalidad de siempre, gobernador. \n\n¡Nos vemos a las 5:30 en la FIL! 🦁👊🏻 https://t.co/RiPuO8RgFV",
+      "views": 9348,
+      "views_label": "9,348",
+      "likes": 66,
+      "reposts": 5,
+      "replies": 104,
+      "quotes": 5,
+      "bookmarks": 5,
+      "url": "https://x.com/samuel_garcias/status/2129626899408158986",
+      "status_url": "https://x.com/samuel_garcias/status/2129626899408158986",
+      "created_local": "2026-12-06 11:19",
+      "created_at": "2026-12-06T17:19:54.000Z",
+      "posted_at": "2026-12-06T17:19:54.000Z",
+      "lang": "es",
+      "media": [
+        "video"
+      ],
+      "star": false,
+      "highlight": false,
+      "quote": false,
+      "category": "Gobierno y políticas públicas"
+    },
+    {
+      "id": "2129644717415514549",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 444209,
+      "text": "Ya le di a mi compadre @PabloLemusN su copia firmada de mi nuevo libro \"Un Nuevo León\". Ojalá lo disfrutes y ahí nos vemos a las 5:30 PM en la presentación en la @FILGuadalajara. ¡Ánimo! 🦁👊🏻 https://t.co/ehvq33rte3",
+      "original_en": "Ya le di a mi compadre @PabloLemusN su copia firmada de mi nuevo libro \"Un Nuevo León\". Ojalá lo disfrutes y ahí nos vemos a las 5:30 PM en la presentación en la @FILGuadalajara. ¡Ánimo! 🦁👊🏻 https://t.co/ehvq33rte3",
+      "views": 8646,
+      "views_label": "8,646",
+      "likes": 40,
+      "reposts": 1,
+      "replies": 36,
+      "quotes": 1,
+      "bookmarks": 1,
+      "url": "https://x.com/samuel_garcias/status/2129644717415514549",
+      "status_url": "https://x.com/samuel_garcias/status/2129644717415514549",
+      "created_local": "2026-12-06 12:30",
+      "created_at": "2026-12-06T18:30:42.000Z",
+      "posted_at": "2026-12-06T18:30:42.000Z",
+      "lang": "es",
+      "media": [
+        "photo",
+        "photo",
+        "photo"
+      ],
+      "star": false,
+      "highlight": false,
+      "quote": false,
+      "category": "Otros"
+    },
+    {
+      "id": "2129644767336153450",
+      "handle": "@alitomorenoc",
+      "display_name": "Alejandro Moreno",
+      "name": "Alejandro Moreno",
+      "followers": 242203,
+      "text": "Alzar la voz por la democracia es defender el derecho que tenemos los mexicanos a decidir quién nos gobierna, sin que quienes están en el poder puedan cambiar las reglas a su conveniencia.\n\nPor eso hoy marchamos por un INE ciudadano, que actúe con independencia, que mida a todos con la misma vara y que garantice que sea el pueblo de México, con su voto, quien decida el futuro del país.",
+      "original_en": "Alzar la voz por la democracia es defender el derecho que tenemos los mexicanos a decidir quién nos gobierna, sin que quienes están en el poder puedan cambiar las reglas a su conveniencia.\n\nPor eso hoy marchamos por un INE ciudadano, que actúe con independencia, que mida a todos con la misma vara y que garantice que sea el pueblo de México, con su voto, quien decida el futuro del país.",
+      "views": 7995,
+      "views_label": "7,995",
+      "likes": 1086,
+      "reposts": 472,
+      "replies": 87,
+      "quotes": 7,
+      "bookmarks": 3,
+      "url": "https://x.com/alitomorenoc/status/2129644767336153450",
+      "status_url": "https://x.com/alitomorenoc/status/2129644767336153450",
+      "created_local": "2026-12-06 12:30",
+      "created_at": "2026-12-06T18:30:54.000Z",
+      "posted_at": "2026-12-06T18:30:54.000Z",
+      "lang": "es",
       "media": [
         "photo",
         "photo",
@@ -774,50 +842,20 @@
       "category": "Elecciones e INE"
     },
     {
-      "id": "2129405288713261529",
-      "handle": "@alitomorenoc",
-      "display_name": "Alejandro Moreno",
-      "name": "Alejandro Moreno",
-      "followers": 244006,
-      "text": "¿Qué está esperando el gobierno de MORENA para que @rochamoya_ responda ante la justicia de Estados Unidos? ¿Por qué tanta resistencia a esclarecer las acusaciones en su contra? ¿Qué información podría revelar si declara ante las autoridades estadounidenses? ¿Por qué un https://t.co/GawCwIYHBv",
-      "original_en": "¿Qué está esperando el gobierno de MORENA para que @rochamoya_ responda ante la justicia de Estados Unidos? ¿Por qué tanta resistencia a esclarecer las acusaciones en su contra? ¿Qué información podría revelar si declara ante las autoridades estadounidenses? ¿Por qué un https://t.co/GawCwIYHBv",
-      "views": 7877,
-      "views_label": "7,877",
-      "likes": 711,
-      "reposts": 315,
-      "replies": 74,
-      "quotes": 4,
-      "bookmarks": 0,
-      "url": "https://x.com/alitomorenoc/status/2129405288713261529",
-      "status_url": "https://x.com/alitomorenoc/status/2129405288713261529",
-      "created_local": "2026-12-05 20:39",
-      "created_at": "2026-12-06T02:39:17.000Z",
-      "posted_at": "2026-12-06T02:39:17.000Z",
-      "lang": null,
-      "media": [
-        "photo",
-        "photo"
-      ],
-      "star": false,
-      "highlight": false,
-      "quote": false,
-      "category": "Internacional"
-    },
-    {
       "id": "2129619912867946900",
       "handle": "@m_ebrard",
       "display_name": "Marcelo Ebrard C.",
       "name": "Marcelo Ebrard C.",
-      "followers": 2709129,
+      "followers": 2709527,
       "text": "Todo listo para InnovaFest en Cuernavaca, Morelos, próximo 10 de diciembre . Conoceremos a quienes recibirán Premio Nacional de Innovación 2026 , te esperamos !! https://t.co/m7u92Q9bLw",
       "original_en": "Todo listo para InnovaFest en Cuernavaca, Morelos, próximo 10 de diciembre . Conoceremos a quienes recibirán Premio Nacional de Innovación 2026 , te esperamos !! https://t.co/m7u92Q9bLw",
-      "views": 5873,
-      "views_label": "5,873",
-      "likes": 93,
-      "reposts": 20,
-      "replies": 10,
+      "views": 7799,
+      "views_label": "7,799",
+      "likes": 169,
+      "reposts": 34,
+      "replies": 11,
       "quotes": 3,
-      "bookmarks": 1,
+      "bookmarks": 2,
       "url": "https://x.com/m_ebrard/status/2129619912867946900",
       "status_url": "https://x.com/m_ebrard/status/2129619912867946900",
       "created_local": "2026-12-06 10:52",
@@ -833,18 +871,47 @@
       "category": "Otros"
     },
     {
+      "id": "2129690991179526382",
+      "handle": "@alitomorenoc",
+      "display_name": "Alejandro Moreno",
+      "name": "Alejandro Moreno",
+      "followers": 242203,
+      "text": "Lamento mucho el fallecimiento de Rubén Sánchez Manzo, esposo de mi amiga @XochitlGalvez.\n\nMi más sentido pésame y toda mi solidaridad con Xóchitl y su familia en estos momentos difíciles. Les envío un fuerte abrazo. Descanse en paz. https://t.co/6tBs6K4fP0",
+      "original_en": "Lamento mucho el fallecimiento de Rubén Sánchez Manzo, esposo de mi amiga @XochitlGalvez.\n\nMi más sentido pésame y toda mi solidaridad con Xóchitl y su familia en estos momentos difíciles. Les envío un fuerte abrazo. Descanse en paz. https://t.co/6tBs6K4fP0",
+      "views": 7444,
+      "views_label": "7,444",
+      "likes": 544,
+      "reposts": 121,
+      "replies": 24,
+      "quotes": 1,
+      "bookmarks": 2,
+      "url": "https://x.com/alitomorenoc/status/2129690991179526382",
+      "status_url": "https://x.com/alitomorenoc/status/2129690991179526382",
+      "created_local": "2026-12-06 15:34",
+      "created_at": "2026-12-06T21:34:34.000Z",
+      "posted_at": "2026-12-06T21:34:34.000Z",
+      "lang": "es",
+      "media": [
+        "photo"
+      ],
+      "star": false,
+      "highlight": false,
+      "quote": false,
+      "category": "Otros"
+    },
+    {
       "id": "2129554654727934321",
       "handle": "@acostanaranjo",
       "display_name": "Guadalupe Acosta Naranjo",
       "name": "Guadalupe Acosta Naranjo",
-      "followers": 189029,
+      "followers": 188857,
       "text": "Buen día.\nAquí nos vemos en un ratito…\nEs día de estar, no de faltar. 👇 https://t.co/SXRF5vCDnJ",
       "original_en": "Buen día.\nAquí nos vemos en un ratito…\nEs día de estar, no de faltar. 👇 https://t.co/SXRF5vCDnJ",
-      "views": 5867,
-      "views_label": "5,867",
-      "likes": 556,
-      "reposts": 258,
-      "replies": 83,
+      "views": 6237,
+      "views_label": "6,237",
+      "likes": 564,
+      "reposts": 264,
+      "replies": 84,
       "quotes": 7,
       "bookmarks": 1,
       "url": "https://x.com/acostanaranjo/status/2129554654727934321",
@@ -860,99 +927,9 @@
       "highlight": false,
       "quote": false,
       "category": "Otros"
-    },
-    {
-      "id": "2129362826200285411",
-      "handle": "@alitomorenoc",
-      "display_name": "Alejandro Moreno",
-      "name": "Alejandro Moreno",
-      "followers": 244006,
-      "text": "¡Gran Encuentro Nacional de Alcaldes Priistas! El PRI cuenta con mujeres y hombres de gran talento, capacidad, experiencia y vocación de servicio, que son un orgullo para nuestro partido por los buenos gobiernos que encabezan.\n\nMi reconocimiento a todas las alcaldesas y alcaldes https://t.co/tcdEnMdKb1",
-      "original_en": "¡Gran Encuentro Nacional de Alcaldes Priistas! El PRI cuenta con mujeres y hombres de gran talento, capacidad, experiencia y vocación de servicio, que son un orgullo para nuestro partido por los buenos gobiernos que encabezan.\n\nMi reconocimiento a todas las alcaldesas y alcaldes https://t.co/tcdEnMdKb1",
-      "views": 5564,
-      "views_label": "5,564",
-      "likes": 279,
-      "reposts": 94,
-      "replies": 31,
-      "quotes": 4,
-      "bookmarks": 3,
-      "url": "https://x.com/alitomorenoc/status/2129362826200285411",
-      "status_url": "https://x.com/alitomorenoc/status/2129362826200285411",
-      "created_local": "2026-12-05 17:50",
-      "created_at": "2026-12-05T23:50:34.000Z",
-      "posted_at": "2026-12-05T23:50:34.000Z",
-      "lang": null,
-      "media": [
-        "photo"
-      ],
-      "star": false,
-      "highlight": false,
-      "quote": false,
-      "category": "Gobierno y políticas públicas"
-    },
-    {
-      "id": "2129644767336153450",
-      "handle": "@alitomorenoc",
-      "display_name": "Alejandro Moreno",
-      "name": "Alejandro Moreno",
-      "followers": 244006,
-      "text": "Alzar la voz por la democracia es defender el derecho que tenemos los mexicanos a decidir quién nos gobierna, sin que quienes están en el poder puedan cambiar las reglas a su conveniencia.\n\nPor eso hoy marchamos por un INE ciudadano, que actúe con independencia, que mida a todos https://t.co/dy6FkaSH7J",
-      "original_en": "Alzar la voz por la democracia es defender el derecho que tenemos los mexicanos a decidir quién nos gobierna, sin que quienes están en el poder puedan cambiar las reglas a su conveniencia.\n\nPor eso hoy marchamos por un INE ciudadano, que actúe con independencia, que mida a todos https://t.co/dy6FkaSH7J",
-      "views": 5495,
-      "views_label": "5,495",
-      "likes": 678,
-      "reposts": 283,
-      "replies": 53,
-      "quotes": 4,
-      "bookmarks": 3,
-      "url": "https://x.com/alitomorenoc/status/2129644767336153450",
-      "status_url": "https://x.com/alitomorenoc/status/2129644767336153450",
-      "created_local": "2026-12-06 12:30",
-      "created_at": "2026-12-06T18:30:54.000Z",
-      "posted_at": "2026-12-06T18:30:54.000Z",
-      "lang": null,
-      "media": [
-        "photo",
-        "photo",
-        "photo",
-        "photo"
-      ],
-      "star": false,
-      "highlight": false,
-      "quote": false,
-      "category": "Elecciones e INE"
-    },
-    {
-      "id": "2129626899408158986",
-      "handle": "@samuel_garcias",
-      "display_name": "Samuel García",
-      "name": "Samuel García",
-      "followers": 444082,
-      "text": "Ya llegamos a Guadalajara para la presentación de mi libro “Un Nuevo León” en la @FILGuadalajara y con mucho gusto le entregaré un ejemplar a mi compadre @PabloLemusN. Gracias por la hospitalidad de siempre, gobernador. \n\n¡Nos vemos a las 5:30 en la FIL! 🦁👊🏻 https://t.co/RiPuO8RgFV",
-      "original_en": "Ya llegamos a Guadalajara para la presentación de mi libro “Un Nuevo León” en la @FILGuadalajara y con mucho gusto le entregaré un ejemplar a mi compadre @PabloLemusN. Gracias por la hospitalidad de siempre, gobernador. \n\n¡Nos vemos a las 5:30 en la FIL! 🦁👊🏻 https://t.co/RiPuO8RgFV",
-      "views": 5413,
-      "views_label": "5,413",
-      "likes": 42,
-      "reposts": 4,
-      "replies": 75,
-      "quotes": 4,
-      "bookmarks": 2,
-      "url": "https://x.com/samuel_garcias/status/2129626899408158986",
-      "status_url": "https://x.com/samuel_garcias/status/2129626899408158986",
-      "created_local": "2026-12-06 11:19",
-      "created_at": "2026-12-06T17:19:54.000Z",
-      "posted_at": "2026-12-06T17:19:54.000Z",
-      "lang": "es",
-      "media": [
-        "video"
-      ],
-      "star": false,
-      "highlight": false,
-      "quote": false,
-      "category": "Gobierno y políticas públicas"
     }
   ],
-  "hits_count": 30,
+  "hits_count": 29,
   "virals": [],
   "outsiders": [],
   "outsiders_count": 0,
@@ -962,59 +939,59 @@
       "name": "Don Ricardo Salinas Pliego",
       "display_name": "Don Ricardo Salinas Pliego",
       "hits": 6,
-      "total": 314900,
-      "views": 314900,
-      "best": 138149,
-      "best_url": "https://x.com/RicardoBSalinas/status/2129442263067754798",
+      "total": 462501,
+      "views": 462501,
+      "best": 153636,
+      "best_url": "https://x.com/RicardoBSalinas/status/2129734190472302901",
       "posts": 6,
       "rank": 1
-    },
-    {
-      "handle": "@JorgeRoHe",
-      "name": "Jorge Romero Herrera",
-      "display_name": "Jorge Romero Herrera",
-      "hits": 8,
-      "total": 138172,
-      "views": 138172,
-      "best": 21191,
-      "best_url": "https://x.com/JorgeRoHe/status/2129361218271883486",
-      "posts": 8,
-      "rank": 2
-    },
-    {
-      "handle": "@LillyTellez",
-      "name": "Lilly Téllez",
-      "display_name": "Lilly Téllez",
-      "hits": 1,
-      "total": 102527,
-      "views": 102527,
-      "best": 102527,
-      "best_url": "https://x.com/LillyTellez/status/2129356749803241619",
-      "posts": 1,
-      "rank": 3
     },
     {
       "handle": "@Claudiashein",
       "name": "Claudia Sheinbaum Pardo",
       "display_name": "Claudia Sheinbaum Pardo",
-      "hits": 3,
-      "total": 94383,
-      "views": 94383,
-      "best": 54780,
-      "best_url": "https://x.com/Claudiashein/status/2129370395484794985",
-      "posts": 3,
-      "rank": 4
+      "hits": 2,
+      "total": 168606,
+      "views": 168606,
+      "best": 114234,
+      "best_url": "https://x.com/Claudiashein/status/2129706661350682953",
+      "posts": 2,
+      "rank": 2
+    },
+    {
+      "handle": "@JorgeRoHe",
+      "name": "Jorge Romero Herrera",
+      "display_name": "Jorge Romero Herrera",
+      "hits": 9,
+      "total": 164348,
+      "views": 164348,
+      "best": 21993,
+      "best_url": "https://x.com/JorgeRoHe/status/2129653145441562662",
+      "posts": 9,
+      "rank": 3
     },
     {
       "handle": "@alitomorenoc",
       "name": "Alejandro Moreno",
       "display_name": "Alejandro Moreno",
-      "hits": 6,
-      "total": 72685,
-      "views": 72685,
-      "best": 27141,
+      "hits": 4,
+      "total": 94051,
+      "views": 94051,
+      "best": 65784,
       "best_url": "https://x.com/alitomorenoc/status/2129652828872298659",
-      "posts": 6,
+      "posts": 4,
+      "rank": 4
+    },
+    {
+      "handle": "@m_ebrard",
+      "name": "Marcelo Ebrard C.",
+      "display_name": "Marcelo Ebrard C.",
+      "hits": 2,
+      "total": 61275,
+      "views": 61275,
+      "best": 53476,
+      "best_url": "https://x.com/m_ebrard/status/2129621943024545798",
+      "posts": 2,
       "rank": 5
     },
     {
@@ -1022,34 +999,34 @@
       "name": "Samuel García",
       "display_name": "Samuel García",
       "hits": 3,
-      "total": 44758,
-      "views": 44758,
-      "best": 21915,
-      "best_url": "https://x.com/samuel_garcias/status/2129365642721558564",
+      "total": 58715,
+      "views": 58715,
+      "best": 40721,
+      "best_url": "https://x.com/samuel_garcias/status/2129590085595095455",
       "posts": 3,
       "rank": 6
-    },
-    {
-      "handle": "@m_ebrard",
-      "name": "Marcelo Ebrard C.",
-      "display_name": "Marcelo Ebrard C.",
-      "hits": 2,
-      "total": 21754,
-      "views": 21754,
-      "best": 15881,
-      "best_url": "https://x.com/m_ebrard/status/2129621943024545798",
-      "posts": 2,
-      "rank": 7
     },
     {
       "handle": "@acostanaranjo",
       "name": "Guadalupe Acosta Naranjo",
       "display_name": "Guadalupe Acosta Naranjo",
+      "hits": 2,
+      "total": 15630,
+      "views": 15630,
+      "best": 9393,
+      "best_url": "https://x.com/acostanaranjo/status/2129780470866968869",
+      "posts": 2,
+      "rank": 7
+    },
+    {
+      "handle": "@MaruCampos_G",
+      "name": "Maru Campos",
+      "display_name": "Maru Campos",
       "hits": 1,
-      "total": 5867,
-      "views": 5867,
-      "best": 5867,
-      "best_url": "https://x.com/acostanaranjo/status/2129554654727934321",
+      "total": 10787,
+      "views": 10787,
+      "best": 10787,
+      "best_url": "https://x.com/MaruCampos_G/status/2129708000692588923",
       "posts": 1,
       "rank": 8
     }
@@ -1059,11 +1036,11 @@
     "of": 8,
     "handle": "@RicardoBSalinas",
     "hits": 6,
-    "total": 314900,
-    "best": 138149,
-    "best_url": "https://x.com/RicardoBSalinas/status/2129442263067754798",
-    "best_views": 138149,
-    "total_views": 314900,
+    "total": 462501,
+    "best": 153636,
+    "best_url": "https://x.com/RicardoBSalinas/status/2129734190472302901",
+    "best_views": 153636,
+    "total_views": 462501,
     "rank_among_watchlist": 1,
     "total_accounts": 8,
     "vs_5k": "done",
@@ -1071,9 +1048,9 @@
   },
   "no_hits": [
     {
-      "handle": "@MaruCampos_G",
-      "reason": "2 post(s) original(es) en 24 h; máximo 575 vistas.",
-      "max_views": 575
+      "handle": "@LillyTellez",
+      "reason": "Sin posts originales en las últimas 24 h.",
+      "max_views": 0
     },
     {
       "handle": "@OHarfuch",
@@ -1082,139 +1059,137 @@
     }
   ],
   "previous_day": {
-    "date": "2026-12-06 (corte 06:00)",
-    "hits_count": 24,
-    "total_views": 1635304
+    "date": "2026-12-06 (corte 17:00)",
+    "hits_count": 30,
+    "total_views": 795046
   },
   "trend_input_only_posts": [],
   "trend_input_only": [],
   "drafts_top10": [
     {
-      "rank": 2,
-      "handle": "@LillyTellez",
-      "url": "https://x.com/LillyTellez/status/2129356749803241619",
-      "draft_en": "Diciembre nos recuerda lo que vale un año de esfuerzo. Que lo ganado llegue completo a quien lo trabajó es una forma de respeto. Un país que premia a quien produce es un país que prospera. 🎁💼🇲🇽",
-      "video_tip": "Video vertical de 15 s: una trabajadora cierra su turno, recibe su aguinaldo en un sobre (sin cifras a la vista), compra en un tianguis local y llega a cenar con su familia. Rótulos \"Esfuerzo\" · \"Respeto\" · \"Prosperidad\". Sin nombres, partidos ni cifras.",
+      "rank": 1,
+      "handle": "@RicardoBSalinas",
+      "url": "https://x.com/RicardoBSalinas/status/2129734190472302901",
+      "draft_en": "Haz la cuenta de tu recibo de nómina: lo que ganas y lo que te llega. Un país que premia el trabajo deja más dinero en el bolsillo de quien lo produce. Esa es la verdadera libertad económica. 💪🇲🇽",
+      "video_tip": "Video vertical de 20 s: manos que despliegan un recibo de nómina sobre una mesa de cocina; rótulos animados \"Lo que ganas\" → \"Lo que te llega\". Corte a un taller que abre y a una familia en el mercado. Cierre a cámara, tono sereno; sin nombres, partidos ni cifras.",
       "keywords": [
-        "aguinaldo",
-        "esfuerzo",
+        "impuestos",
+        "salario",
         "trabajo",
-        "diciembre",
-        "prosperidad"
+        "libertad",
+        "bolsillo"
       ]
     },
     {
-      "rank": 6,
-      "handle": "@RicardoBSalinas",
-      "url": "https://x.com/RicardoBSalinas/status/2129660914358206956",
-      "draft_en": "La verdadera fortaleza de México no está en los discursos: está en la maestra que no se rinde, en el joven que emprende y en las familias que trabajan todos los días. Cuando la gente alza la voz con respeto, el país avanza. 🇲🇽💪",
-      "video_tip": "Video vertical de 20 s: rostros de ciudadanos de distintas edades en una plaza (una maestra, un joven con su negocio, un abuelo, una niña); cada uno dice una palabra: \"Trabajo\" · \"Respeto\" · \"Libertad\" · \"Futuro\". Cierre con rótulo \"#FortalezaMexicana\". Sin pancartas, partidos, nombres ni cifras.",
+      "rank": 2,
+      "handle": "@Claudiashein",
+      "url": "https://x.com/Claudiashein/status/2129706661350682953",
+      "draft_en": "La democracia no es de un partido ni de un gobierno: es de cada ciudadano que se informa, opina y participa. Cuando la gente alza la voz con respeto, México se fortalece. La libertad se ejerce todos los días. 🇲🇽",
+      "video_tip": "Video de 15 s: tomas amplias de gente diversa caminando en una avenida con banderas de México, sin logotipos ni pancartas partidistas; corte a una mano que levanta una credencial y a un joven que habla con su abuela. Rótulos \"Voz\" · \"Respeto\" · \"Libertad\".",
       "keywords": [
-        "fortaleza",
+        "democracia",
         "ciudadanos",
-        "maestros",
-        "familias",
+        "libertad",
+        "voz",
         "México"
       ]
     },
     {
-      "rank": 10,
-      "handle": "@samuel_garcias",
-      "url": "https://x.com/samuel_garcias/status/2129365642721558564",
-      "draft_en": "Cuando un joven ve de cerca lo que es capaz de construir, ya nadie le quita el sueño. Invertir en el talento de nuestros niños es la mejor empresa de un país. El talento mexicano no tiene techo. 🤖🇲🇽",
-      "video_tip": "Video vertical de 20 s: estudiantes armando un robot en un aula; primer plano de sus manos, la niña que lo enciende y sonríe, y el grupo que celebra. Rótulo final \"El talento mexicano no tiene techo\". Sin marcas, nombres ni cifras.",
+      "rank": 8,
+      "handle": "@m_ebrard",
+      "url": "https://x.com/m_ebrard/status/2129621943024545798",
+      "draft_en": "Cuando un mexicano llega a la cima del mundo, nos recuerda que el talento sobra: lo que hace la diferencia es la disciplina y la libertad para crecer. El esfuerzo de hoy es el orgullo de mañana. 🎼🇲🇽",
+      "video_tip": "Video de 15 s: ensayo de una orquesta juvenil, primer plano de una batuta y de manos en un violín; corte a una sala de conciertos llena que aplaude. Rótulos \"Talento\" · \"Disciplina\" · \"Orgullo\". Música instrumental, sin nombres.",
       "keywords": [
         "talento",
-        "jóvenes",
-        "educación",
-        "innovación",
-        "México"
+        "excelencia",
+        "orgullo",
+        "México",
+        "esfuerzo"
       ]
     }
   ],
   "last24h": {
-    "start": "2026-12-05T22:47:00Z",
-    "end": "2026-12-06T22:47:00Z"
+    "start": "2026-12-06T11:50:00Z",
+    "end": "2026-12-07T11:50:00Z"
   },
-  "virals_narrative": "Ventana: del 5 dic, 4:47 p.m. al 6 dic, 4:47 p.m. (hora del centro de México; recolección a las 4:47-4:50 p.m.). 35 posts originales revisados (sin respuestas ni reposts) de 10 cuentas; 30 superaron 5,000 vistas y 23 pasaron de 10,000. Sin publicación arriba de 5,000: @MaruCampos_G (2 post(s) original(es) en 24 h; máximo 575 vistas.), @OHarfuch (Sin posts originales en las últimas 24 h.). Sin sección Rivales nueva (corrida de la tarde; se conserva la de la mañana).",
+  "virals_narrative": "Ventana: del 6 dic, 5:50 a.m. al 7 dic, 5:50 a.m. (hora del centro de México). 31 posts originales revisados (sin respuestas ni reposts) de las 10 cuentas; 29 superaron 5,000 vistas y 22 pasaron de 10,000; 20 ya estaban en el corte de ayer 5:00 p.m. (no se cuentan doble en semana/mes). Sin publicación arriba de 5,000: @LillyTellez (Sin posts originales en las últimas 24 h.), @OHarfuch (Sin posts originales en las últimas 24 h.).",
   "patterns": [
-    "Amplificar propuesta de bolsillo: @LillyTellez \"Que tu sueldo suba 66%\" 102,527",
-    "Insulto personal con foto: @RicardoBSalinas \"changoleón\" 138,149",
-    "Acusación directa al gobierno: @RicardoBSalinas \"narcopolíticos\" 56,092 y certeza jurídica 43,823",
-    "Testimonio humano de la marcha: @RicardoBSalinas #FortalezaMexicana 29,628 (2,916 likes)",
-    "Video corto con consigna: @alitomorenoc \"Si no es ahora, ¿cuándo?\" 27,141",
-    "Logro que inspira: @samuel_garcias club de robótica en LEGO 21,915 y @m_ebrard Alondra de la Parra 15,881",
-    "Volumen sin conexión: @JorgeRoHe 8 posts de la marcha y del PAN, ninguno arriba de 431 likes"
+    "Impuestos explicados en una línea con video: @RicardoBSalinas \"saque cuentas\" 153,636",
+    "Marcha transmitida en vivo, varios posts: @JorgeRoHe 9 posts arriba de 14,900",
+    "Frase corta con video: @alitomorenoc \"Si no es ahora, ¿cuándo?\" 65,784",
+    "Discurso con definición sencilla: @Claudiashein \"Democracia es el poder del pueblo\" 114,234",
+    "Orgullo por talento mexicano: @m_ebrard Alondra de la Parra 53,476"
   ],
-  "narrative_synthesis": "Domingo dominado por la marcha \"INE Ciudadano Ya\" de Marea Mexicana: Woldenberg fue el orador principal y asistieron Córdova, Claudio X. González y las dirigencias del PAN y el PRI. Ricardo la promovió desde el 1 de diciembre y la acompañó en X con citas y un video sobre la credencial del INE. Sheinbaum respondió con un mensaje sobre la democracia como \"poder del pueblo\". La noche anterior, Ricardo contestó con insultos el nuevo reto a debate de Noroña, y su propuesta del salario siguió creciendo hasta 873,275 vistas. Varias cuentas de la lista dieron el pésame a Xóchitl Gálvez por la muerte de su esposo.",
+  "narrative_synthesis": "Domingo 6 de diciembre: la marcha \"INE Ciudadano Ya\" (Marea Mexicana) recorrió Reforma; los organizadores hablaron de más de 100 mil asistentes y las autoridades capitalinas de 16 a 17 mil (Infobae). Marcharon Jorge Romero, Alito Moreno y Guadalupe Acosta Naranjo. La Presidenta respondió desde Cuautla con un discurso sobre la democracia como \"poder del pueblo\". Ricardo Salinas insistió en el tema de impuestos y retenciones al salario y respondió al IECM por un procedimiento contra un conductor de TV Azteca. Varias cuentas dieron el pésame a Xóchitl Gálvez por la muerte de su esposo.",
   "trend_keywords": [
+    "impuestos",
+    "ISR",
+    "IVA",
+    "salario",
+    "trabajadores",
+    "INE",
     "marcha",
     "INE Ciudadano",
     "democracia",
-    "Marea Mexicana",
-    "#FortalezaMexicana",
     "credencial",
-    "narcopolíticos",
-    "salario",
-    "66%",
-    "ISR",
-    "aguinaldo",
-    "Noroña",
-    "becas",
-    "LEGO",
+    "pueblo",
+    "censura",
     "metro",
-    "Alondra de la Parra"
+    "libro",
+    "Alondra de la Parra",
+    "Viena"
   ],
   "trend_radar": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "title": "Trends and post ideas",
     "window": {
-      "end": "2026-12-06T22:47:00+00:00",
-      "label24": "05.12 22:47 - 06.12 22:47 UTC",
-      "label48": "04.12 22:47 - 06.12 22:47 UTC"
+      "end": "2026-12-07T11:50:00+00:00",
+      "label24": "06.12 11:50 - 07.12 11:50 UTC",
+      "label48": "05.12 11:50 - 07.12 11:50 UTC"
     },
     "corpus": {
-      "posts": 30,
+      "posts": 29,
       "min_views": 5000,
       "lanes": {
-        "watchlist": 30,
+        "watchlist": 29,
         "outsider": 0,
         "24h": 0,
         "trend_input": 0
       }
     },
     "summary": {
-      "top10_line": "1) @RicardoBSalinas \"El changoleon siendo el payaso miserable y espantapendejos q\" 138,149; 2) @LillyTellez \"Esta propuesta SÍ es posible:\" 102,527; 3) @RicardoBSalinas \"😂 Los narcopolíticos del @PartidoMorenaMx se quieren robar 4\" 56,092; 4) @Claudiashein \"Hoy entregamos becas Rita Cetina a estudiantes de primaria y\" 54,780; 5) @RicardoBSalinas \"¿Cuál seguridad y cual certeza jurídica tenemos hoy que nos\" 43,823; 6) @RicardoBSalinas \"Está es la verdadera #FortalezaMexicana https://t.co/1FkRZM0\" 29,628; 7) @Claudiashein \"Cuautla, Morelos: paz, seguridad, democracia y justicia soci\" 28,791; 8) @alitomorenoc \"Si no es ahora, ¿cuándo? 🇲🇽 https://t.co/SVI6xgxJUP\" 27,141; 9) @RicardoBSalinas \"A los políticos corruptos y vividores del @PartidoMorenaMx l\" 26,298; 10) @samuel_garcias \"En mi última donación de sueldo, les prometí al Club de Robó\" 21,915.",
-      "headline": "Tarde del 6 de diciembre: @RicardoBSalinas queda 1.º de 8 con 314,900 vistas en 6 originales (insulto a Noroña 138,149; \"narcopolíticos\" 56,092; #FortalezaMexicana 29,628); @JorgeRoHe 2.º con 138,172 en 8 (marcha \"INE Ciudadano Ya\"); @LillyTellez 3.ª con 102,527 en 1 (cita de la propuesta del salario de Ricardo). @MaruCampos_G sin publicación arriba de 5,000; @OHarfuch sin originales.",
-      "takeaway": "Lo que jala: (1) amplificar una propuesta de bolsillo (@LillyTellez cita el salario de Ricardo, 102,527; el original ya va en 873,275); (2) el pleito personal, que da alcance pero desgasta (@RicardoBSalinas \"changoleón\", 138,149); (3) el testimonio humano de la marcha (#FortalezaMexicana, 29,628 con 2,916 likes); (4) logros que inspiran (@samuel_garcias, club de robótica en LEGO, 21,915; @m_ebrard, Alondra de la Parra en Viena, 15,881). Lo que no jala: la crónica en serie de la marcha (@JorgeRoHe, 8 posts de 11,573 a 21,191 con menos de 450 likes cada uno), la promoción del libro de @samuel_garcias (3,813 a 5,413) y los avisos de @MaruCampos_G (máximo 575).",
+      "top10_line": "1) @RicardoBSalinas \"ISR\" 153,636; 2) @Claudiashein \"Democracia es el poder del pueblo. Demos significa en griego\" 114,234; 3) @RicardoBSalinas \"Mis trabajadores no son explotados por mí ni por nadie, ello\" 105,668; 4) @RicardoBSalinas \"A los políticos corruptos y vividores del @PartidoMorenaMx l\" 83,034; 5) @alitomorenoc \"Si no es ahora, ¿cuándo? 🇲🇽 https://t.co/SVI6xgxJUP\" 65,784; 6) @Claudiashein \"Cuautla, Morelos: paz, seguridad, democracia y justicia soci\" 54,372; 7) @RicardoBSalinas \"Está es la verdadera #FortalezaMexicana https://t.co/1FkRZM0\" 53,487; 8) @m_ebrard \"La Directora Alondra de la Parra en la Musikverein de Viena,\" 53,476; 9) @samuel_garcias \"UNA CHULADA el NUEVO METRO. Viaducto terminado, todo arbolad\" 40,721; 10) @RicardoBSalinas \"Y no vamos a ceder ni un centímetro. https://t.co/Fx2OZI4Kea\" 39,891.",
+      "headline": "Mañana del 7 de diciembre: @RicardoBSalinas queda 1.º con 462,501 vistas en 6 originales; su video \"ISR, IMSS, Infonavit, IEPS, IVA: saque cuentas\" llegó a 153,636, el post más visto de la lista. @Claudiashein 2.ª (168,606; \"Democracia es el poder del pueblo\" 114,234) y @JorgeRoHe 3.º (164,348 en 9 posts de la marcha \"INE Ciudadano Ya\").",
+      "takeaway": "Lo que jala: (1) bolsillo e impuestos explicados de forma simple (@RicardoBSalinas, 153,636 y 105,668); (2) la marcha por el INE en vivo con fotos y video (@JorgeRoHe 9 posts de 14,902 a 21,993; @alitomorenoc \"Si no es ahora, ¿cuándo?\" 65,784; @RicardoBSalinas credencial del INE 83,034); (3) discurso de democracia con video (@Claudiashein 114,234); (4) orgullo por talento mexicano (@m_ebrard, Alondra de la Parra en Viena, 53,476) y obra visible (@samuel_garcias, metro de Monterrey, 40,721). Lo que no jala: agenda y avisos (@m_ebrard InnovaFest 7,799; @samuel_garcias FIL 4,122 a 9,348) y avisos de clima (@MaruCampos_G 971).",
       "stats": {
         "all": {
-          "n": 30,
-          "trend_n": 0,
-          "trend_pct": 0,
-          "avg_trend": null,
-          "avg_other": 26502,
-          "median_trend": null,
-          "median_other": 17598,
+          "n": 29,
+          "trend_n": 1,
+          "trend_pct": 3,
+          "avg_trend": 7995,
+          "avg_other": 36711,
+          "median_trend": 7995,
+          "median_other": 19083,
           "verdicts": {
-            "tendencia": 0,
-            "visual": 24,
-            "autor/audiencia": 6,
+            "tendencia": 1,
+            "visual": 23,
+            "autor/audiencia": 5,
             "coincidencia/otro": 0
           }
         },
         "watchlist": {
-          "n": 30,
-          "trend_n": 0,
-          "trend_pct": 0,
-          "avg_trend": null,
-          "avg_other": 26502,
-          "median_trend": null,
-          "median_other": 17598,
+          "n": 29,
+          "trend_n": 1,
+          "trend_pct": 3,
+          "avg_trend": 7995,
+          "avg_other": 36711,
+          "median_trend": 7995,
+          "median_other": 19083,
           "verdicts": {
-            "tendencia": 0,
-            "visual": 24,
-            "autor/audiencia": 6,
+            "tendencia": 1,
+            "visual": 23,
+            "autor/audiencia": 5,
             "coincidencia/otro": 0
           }
         },
@@ -1238,178 +1213,202 @@
           "trend_n": 0,
           "trend_pct": 0,
           "avg_trend": null,
-          "avg_other": 52914,
+          "avg_other": 76430,
           "median_trend": null,
-          "median_other": 36725,
+          "median_other": 60078,
           "verdicts": {
             "tendencia": 0,
-            "visual": 5,
-            "autor/audiencia": 5,
+            "visual": 6,
+            "autor/audiencia": 4,
             "coincidencia/otro": 0
           }
         },
         "media": {
           "video_n": 11,
-          "median_video": 17430,
-          "other_n": 19,
-          "median_other": 17767
+          "median_video": 19851,
+          "other_n": 18,
+          "median_other": 17603
         }
       }
     },
     "topics": [
       {
-        "name": "Marcha \"INE Ciudadano Ya\" (@JorgeRoHe, @alitomorenoc, @RicardoBSalinas)",
+        "name": "Marcha INE Ciudadano Ya (@JorgeRoHe, @alitomorenoc, @RicardoBSalinas, @acostanaranjo)",
         "keywords": [
+          "INE",
           "marcha",
           "INE Ciudadano",
-          "democracia",
-          "#FortalezaMexicana"
+          "democracia"
         ],
         "posts_24h": 14,
-        "views_24h": 263384,
+        "views_24h": 375418,
         "momentum": "nuevo",
         "evidence": [
-          "https://x.com/RicardoBSalinas/status/2129660914358206956",
-          "https://x.com/Claudiashein/status/2129668323528884695",
-          "https://x.com/alitomorenoc/status/2129652828872298659",
-          "https://x.com/RicardoBSalinas/status/2129637561740177605",
-          "https://x.com/JorgeRoHe/status/2129361218271883486",
-          "https://x.com/RicardoBSalinas/status/2129662772539723996",
+          "https://x.com/JorgeRoHe/status/2129781056895377860",
+          "https://x.com/JorgeRoHe/status/2129700264907067706",
+          "https://x.com/JorgeRoHe/status/2129667128739651857",
           "https://x.com/JorgeRoHe/status/2129653145441562662",
           "https://x.com/JorgeRoHe/status/2129631389775798782",
-          "https://x.com/JorgeRoHe/status/2129667128739651857",
           "https://x.com/JorgeRoHe/status/2129624380456222929",
-          "https://x.com/JorgeRoHe/status/2129700264907067706",
-          "https://x.com/Claudiashein/status/2129706661350682953",
+          "https://x.com/alitomorenoc/status/2129652828872298659",
+          "https://x.com/alitomorenoc/status/2129644767336153450",
           "https://x.com/alitomorenoc/status/2129638299203666137",
-          "https://x.com/alitomorenoc/status/2129644767336153450"
+          "https://x.com/acostanaranjo/status/2129780470866968869",
+          "https://x.com/acostanaranjo/status/2129554654727934321",
+          "https://x.com/RicardoBSalinas/status/2129660914358206956",
+          "https://x.com/RicardoBSalinas/status/2129662772539723996",
+          "https://x.com/RicardoBSalinas/status/2129637561740177605"
         ]
       },
       {
-        "name": "Salario e impuestos al trabajo (propuesta de @RicardoBSalinas)",
+        "name": "Impuestos y salario (@RicardoBSalinas, @JorgeRoHe)",
         "keywords": [
-          "salario",
-          "66%",
           "ISR",
-          "certeza jurídica"
+          "IVA",
+          "impuestos",
+          "salario"
         ],
         "posts_24h": 3,
-        "views_24h": 162217,
+        "views_24h": 275313,
         "momentum": "sigue",
         "evidence": [
-          "https://x.com/LillyTellez/status/2129356749803241619",
-          "https://x.com/RicardoBSalinas/status/2129386003001717105",
+          "https://x.com/RicardoBSalinas/status/2129734190472302901",
+          "https://x.com/RicardoBSalinas/status/2129755429043622330",
           "https://x.com/JorgeRoHe/status/2129579802923294936"
         ]
       },
       {
-        "name": "Pleito con Noroña y acusaciones (@RicardoBSalinas)",
+        "name": "Democracia según la Presidenta (@Claudiashein)",
         "keywords": [
-          "Noroña",
-          "narcopolíticos",
-          "credencial"
+          "democracia",
+          "pueblo",
+          "Cuautla"
         ],
         "posts_24h": 2,
-        "views_24h": 194241,
-        "momentum": "sigue",
-        "evidence": [
-          "https://x.com/RicardoBSalinas/status/2129442263067754798",
-          "https://x.com/RicardoBSalinas/status/2129455307441258827"
-        ]
-      },
-      {
-        "name": "Programas y democracia (@Claudiashein)",
-        "keywords": [
-          "becas",
-          "Bienestar",
-          "democracia"
-        ],
-        "posts_24h": 3,
-        "views_24h": 94383,
-        "momentum": "sigue",
-        "evidence": [
-          "https://x.com/Claudiashein/status/2129370395484794985",
-          "https://x.com/Claudiashein/status/2129668323528884695",
-          "https://x.com/Claudiashein/status/2129706661350682953"
-        ]
-      },
-      {
-        "name": "Logros que inspiran (@samuel_garcias, @m_ebrard)",
-        "keywords": [
-          "LEGO",
-          "metro",
-          "Alondra de la Parra",
-          "InnovaFest"
-        ],
-        "posts_24h": 5,
-        "views_24h": 66512,
+        "views_24h": 168606,
         "momentum": "nuevo",
         "evidence": [
-          "https://x.com/samuel_garcias/status/2129365642721558564",
-          "https://x.com/samuel_garcias/status/2129590085595095455",
+          "https://x.com/Claudiashein/status/2129706661350682953",
+          "https://x.com/Claudiashein/status/2129668323528884695"
+        ]
+      },
+      {
+        "name": "Pésame a Xóchitl Gálvez (@JorgeRoHe, @MaruCampos_G, @alitomorenoc)",
+        "keywords": [
+          "condolencias"
+        ],
+        "posts_24h": 3,
+        "views_24h": 36844,
+        "momentum": "nuevo",
+        "evidence": [
+          "https://x.com/JorgeRoHe/status/2129657717711355936",
+          "https://x.com/MaruCampos_G/status/2129708000692588923",
+          "https://x.com/alitomorenoc/status/2129690991179526382"
+        ]
+      },
+      {
+        "name": "Orgullo y obra (@m_ebrard, @samuel_garcias)",
+        "keywords": [
+          "Alondra de la Parra",
+          "Viena",
+          "metro",
+          "libro"
+        ],
+        "posts_24h": 5,
+        "views_24h": 119990,
+        "momentum": "nuevo",
+        "evidence": [
           "https://x.com/m_ebrard/status/2129621943024545798",
           "https://x.com/m_ebrard/status/2129619912867946900",
-          "https://x.com/samuel_garcias/status/2129626899408158986"
+          "https://x.com/samuel_garcias/status/2129590085595095455",
+          "https://x.com/samuel_garcias/status/2129626899408158986",
+          "https://x.com/samuel_garcias/status/2129644717415514549"
+        ]
+      },
+      {
+        "name": "PAN: Consejo Nacional (@JorgeRoHe)",
+        "keywords": [
+          "Consejo Nacional",
+          "PAN"
+        ],
+        "posts_24h": 1,
+        "views_24h": 19851,
+        "momentum": "sigue",
+        "evidence": [
+          "https://x.com/JorgeRoHe/status/2129738503298732186"
+        ]
+      },
+      {
+        "name": "Libertad de expresión e IECM (@RicardoBSalinas)",
+        "keywords": [
+          "censura",
+          "IECM"
+        ],
+        "posts_24h": 1,
+        "views_24h": 39891,
+        "momentum": "nuevo",
+        "evidence": [
+          "https://x.com/RicardoBSalinas/status/2129767676109348969"
         ]
       }
     ],
     "ideas": [
       {
-        "title": "La verdadera fortaleza de México",
-        "topic": "Ciudadanía y valores",
+        "title": "Lo que ganas y lo que te llega",
+        "topic": "Trabajo y bolsillo",
         "keywords": [
-          "fortaleza",
+          "impuestos",
+          "salario",
+          "trabajo",
+          "libertad",
+          "bolsillo"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "Recibo de nómina sobre la mesa; taller que abre; familia en el mercado",
+        "angle": "Premiar el trabajo sin pleito",
+        "hook_en": "Haz la cuenta de tu recibo de nómina.",
+        "why": "Su video de impuestos llegó a 153,636 vistas, el post más visto de la lista.",
+        "x_keywords": [],
+        "x_rank": null,
+        "source": "watchlist"
+      },
+      {
+        "title": "La democracia es de cada ciudadano",
+        "topic": "Participación ciudadana",
+        "keywords": [
+          "democracia",
           "ciudadanos",
-          "maestros",
-          "familias",
+          "libertad",
+          "voz",
           "México"
         ],
         "format": "video",
         "visual_type": "video",
-        "visual": "Rostros de ciudadanos de distintas edades; rótulos Trabajo · Respeto · Libertad · Futuro",
-        "angle": "Hablar de la gente, no de los adversarios",
-        "hook_en": "La verdadera fortaleza de México no está en los discursos.",
-        "why": "Su cita del testimonio de la maestra (29,628 y 2,916 likes) fue su post más sereno y el de mejor tasa de likes.",
+        "visual": "Avenida con banderas de México, sin logos; joven y abuela platicando",
+        "angle": "Voz ciudadana con respeto",
+        "hook_en": "La democracia no es de un partido ni de un gobierno.",
+        "why": "El tema democracia dominó el día: @Claudiashein 114,234 y la marcha del INE con decenas de posts.",
         "x_keywords": [],
         "x_rank": null,
         "source": "watchlist"
       },
       {
-        "title": "Que lo ganado llegue completo",
-        "topic": "Trabajo y aguinaldo",
-        "keywords": [
-          "aguinaldo",
-          "esfuerzo",
-          "trabajo",
-          "diciembre",
-          "prosperidad"
-        ],
-        "format": "video",
-        "visual_type": "video",
-        "visual": "Trabajadora con su aguinaldo (sin cifras), tianguis y cena familiar",
-        "angle": "Propuesta económica en positivo, sin pleito",
-        "hook_en": "Diciembre nos recuerda lo que vale un año de esfuerzo.",
-        "why": "La cita de @LillyTellez a su propuesta llegó a 102,527; el bolsillo conecta.",
-        "x_keywords": [],
-        "x_rank": null,
-        "source": "watchlist"
-      },
-      {
-        "title": "El talento mexicano no tiene techo",
-        "topic": "Educación e innovación",
+        "title": "El talento mexicano en la cima",
+        "topic": "Orgullo y excelencia",
         "keywords": [
           "talento",
-          "jóvenes",
-          "educación",
-          "innovación",
-          "México"
+          "excelencia",
+          "orgullo",
+          "México",
+          "esfuerzo"
         ],
         "format": "video",
         "visual_type": "video",
-        "visual": "Estudiantes armando un robot; la niña que lo enciende",
-        "angle": "Logro que inspira, motivación para jóvenes",
-        "hook_en": "Cuando un joven ve de cerca lo que es capaz de construir…",
-        "why": "El club de robótica de @samuel_garcias (21,915) y Alondra de la Parra de @m_ebrard (15,881) muestran que el orgullo por el talento jala.",
+        "visual": "Orquesta juvenil, batuta, sala que aplaude",
+        "angle": "Orgullo sin política",
+        "hook_en": "Cuando un mexicano llega a la cima del mundo...",
+        "why": "La felicitación de @m_ebrard a Alondra de la Parra juntó 53,476: el orgullo por el talento conecta.",
         "x_keywords": [],
         "x_rank": null,
         "source": "watchlist"
@@ -1418,347 +1417,18 @@
     "articles": [],
     "why_hit": [
       {
-        "id": "2129442263067754798",
+        "id": "2129734190472302901",
         "handle": "@RicardoBSalinas",
         "lane": "watchlist",
-        "views": 138149,
-        "trend_match": 0,
-        "verdict": "visual",
-        "matched_keywords": [],
-        "media": "photo",
-        "followers": 2238240,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129356749803241619",
-        "handle": "@LillyTellez",
-        "lane": "watchlist",
-        "views": 102527,
-        "trend_match": 20,
-        "verdict": "autor/audiencia",
-        "matched_keywords": [
-          "66%"
-        ],
-        "media": "sin datos",
-        "followers": 1129611,
-        "topic": null,
-        "self_quote": false,
-        "note": "media: sin datos"
-      },
-      {
-        "id": "2129455307441258827",
-        "handle": "@RicardoBSalinas",
-        "lane": "watchlist",
-        "views": 56092,
-        "trend_match": 36,
-        "verdict": "autor/audiencia",
-        "matched_keywords": [
-          "credencial",
-          "narcopolíticos"
-        ],
-        "media": "sin datos",
-        "followers": 2238240,
-        "topic": null,
-        "self_quote": false,
-        "note": "media: sin datos"
-      },
-      {
-        "id": "2129370395484794985",
-        "handle": "@Claudiashein",
-        "lane": "watchlist",
-        "views": 54780,
-        "trend_match": 20,
-        "verdict": "visual",
-        "matched_keywords": [
-          "becas"
-        ],
-        "media": "video",
-        "followers": 5263390,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129386003001717105",
-        "handle": "@RicardoBSalinas",
-        "lane": "watchlist",
-        "views": 43823,
-        "trend_match": 0,
-        "verdict": "autor/audiencia",
-        "matched_keywords": [],
-        "media": "sin datos",
-        "followers": 2238240,
-        "topic": null,
-        "self_quote": false,
-        "note": "media: sin datos"
-      },
-      {
-        "id": "2129660914358206956",
-        "handle": "@RicardoBSalinas",
-        "lane": "watchlist",
-        "views": 29628,
-        "trend_match": 20,
-        "verdict": "autor/audiencia",
-        "matched_keywords": [
-          "#FortalezaMexicana"
-        ],
-        "media": "sin datos",
-        "followers": 2238240,
-        "topic": null,
-        "self_quote": false,
-        "note": "media: sin datos"
-      },
-      {
-        "id": "2129668323528884695",
-        "handle": "@Claudiashein",
-        "lane": "watchlist",
-        "views": 28791,
-        "trend_match": 20,
-        "verdict": "autor/audiencia",
-        "matched_keywords": [
-          "democracia"
-        ],
-        "media": "sin datos",
-        "followers": 5263390,
-        "topic": null,
-        "self_quote": false,
-        "note": "media: sin datos"
-      },
-      {
-        "id": "2129652828872298659",
-        "handle": "@alitomorenoc",
-        "lane": "watchlist",
-        "views": 27141,
-        "trend_match": 0,
-        "verdict": "visual",
-        "matched_keywords": [],
-        "media": "video",
-        "followers": 244006,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129637561740177605",
-        "handle": "@RicardoBSalinas",
-        "lane": "watchlist",
-        "views": 26298,
-        "trend_match": 20,
-        "verdict": "visual",
-        "matched_keywords": [
-          "credencial"
-        ],
-        "media": "video",
-        "followers": 2238240,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129365642721558564",
-        "handle": "@samuel_garcias",
-        "lane": "watchlist",
-        "views": 21915,
-        "trend_match": 20,
-        "verdict": "visual",
-        "matched_keywords": [
-          "LEGO"
-        ],
-        "media": "video",
-        "followers": 444082,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129361218271883486",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 21191,
-        "trend_match": 20,
-        "verdict": "visual",
-        "matched_keywords": [
-          "democracia"
-        ],
-        "media": "video",
-        "followers": 105809,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129662772539723996",
-        "handle": "@RicardoBSalinas",
-        "lane": "watchlist",
-        "views": 20910,
-        "trend_match": 36,
-        "verdict": "autor/audiencia",
-        "matched_keywords": [
-          "marcha",
-          "narcopolíticos"
-        ],
-        "media": "sin datos",
-        "followers": 2238240,
-        "topic": null,
-        "self_quote": false,
-        "note": "media: sin datos"
-      },
-      {
-        "id": "2129653145441562662",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 19743,
+        "views": 153636,
         "trend_match": 36,
         "verdict": "visual",
         "matched_keywords": [
-          "marcha",
-          "democracia"
-        ],
-        "media": "photo",
-        "followers": 105809,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129631389775798782",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 18497,
-        "trend_match": 20,
-        "verdict": "visual",
-        "matched_keywords": [
-          "marcha"
-        ],
-        "media": "photo",
-        "followers": 105809,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129657717711355936",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 17767,
-        "trend_match": 0,
-        "verdict": "visual",
-        "matched_keywords": [],
-        "media": "photo",
-        "followers": 105809,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129590085595095455",
-        "handle": "@samuel_garcias",
-        "lane": "watchlist",
-        "views": 17430,
-        "trend_match": 20,
-        "verdict": "visual",
-        "matched_keywords": [
-          "metro"
+          "ISR",
+          "IVA"
         ],
         "media": "video",
-        "followers": 444082,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129667128739651857",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 17428,
-        "trend_match": 36,
-        "verdict": "visual",
-        "matched_keywords": [
-          "INE Ciudadano",
-          "democracia"
-        ],
-        "media": "video",
-        "followers": 105809,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129447759174414344",
-        "handle": "@alitomorenoc",
-        "lane": "watchlist",
-        "views": 16837,
-        "trend_match": 0,
-        "verdict": "visual",
-        "matched_keywords": [],
-        "media": "video",
-        "followers": 244006,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129624380456222929",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 16106,
-        "trend_match": 36,
-        "verdict": "visual",
-        "matched_keywords": [
-          "marcha",
-          "INE Ciudadano"
-        ],
-        "media": "photo",
-        "followers": 105809,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129621943024545798",
-        "handle": "@m_ebrard",
-        "lane": "watchlist",
-        "views": 15881,
-        "trend_match": 20,
-        "verdict": "visual",
-        "matched_keywords": [
-          "Alondra de la Parra"
-        ],
-        "media": "photo",
-        "followers": 2709129,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129579802923294936",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 15867,
-        "trend_match": 0,
-        "verdict": "visual",
-        "matched_keywords": [],
-        "media": "photo",
-        "followers": 105809,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129700264907067706",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 11573,
-        "trend_match": 36,
-        "verdict": "visual",
-        "matched_keywords": [
-          "INE Ciudadano",
-          "democracia"
-        ],
-        "media": "video",
-        "followers": 105809,
+        "followers": 2238473,
         "topic": null,
         "self_quote": false,
         "note": ""
@@ -1767,14 +1437,309 @@
         "id": "2129706661350682953",
         "handle": "@Claudiashein",
         "lane": "watchlist",
-        "views": 10812,
+        "views": 114234,
+        "trend_match": 36,
+        "verdict": "visual",
+        "matched_keywords": [
+          "democracia",
+          "pueblo"
+        ],
+        "media": "video",
+        "followers": 5265950,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129755429043622330",
+        "handle": "@RicardoBSalinas",
+        "lane": "watchlist",
+        "views": 105668,
+        "trend_match": 20,
+        "verdict": "autor/audiencia",
+        "matched_keywords": [
+          "trabajadores"
+        ],
+        "media": "sin datos",
+        "followers": 2238473,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: sin datos"
+      },
+      {
+        "id": "2129637561740177605",
+        "handle": "@RicardoBSalinas",
+        "lane": "watchlist",
+        "views": 83034,
+        "trend_match": 49,
+        "verdict": "visual",
+        "matched_keywords": [
+          "INE",
+          "credencial",
+          "pueblo"
+        ],
+        "media": "video",
+        "followers": 2238473,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129652828872298659",
+        "handle": "@alitomorenoc",
+        "lane": "watchlist",
+        "views": 65784,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 242203,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129668323528884695",
+        "handle": "@Claudiashein",
+        "lane": "watchlist",
+        "views": 54372,
+        "trend_match": 20,
+        "verdict": "autor/audiencia",
+        "matched_keywords": [
+          "democracia"
+        ],
+        "media": "sin datos",
+        "followers": 5265950,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: sin datos"
+      },
+      {
+        "id": "2129660914358206956",
+        "handle": "@RicardoBSalinas",
+        "lane": "watchlist",
+        "views": 53487,
+        "trend_match": 0,
+        "verdict": "autor/audiencia",
+        "matched_keywords": [],
+        "media": "sin datos",
+        "followers": 2238473,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: sin datos"
+      },
+      {
+        "id": "2129621943024545798",
+        "handle": "@m_ebrard",
+        "lane": "watchlist",
+        "views": 53476,
+        "trend_match": 36,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Alondra de la Parra",
+          "Viena"
+        ],
+        "media": "photo",
+        "followers": 2709527,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129590085595095455",
+        "handle": "@samuel_garcias",
+        "lane": "watchlist",
+        "views": 40721,
+        "trend_match": 20,
+        "verdict": "visual",
+        "matched_keywords": [
+          "metro"
+        ],
+        "media": "video",
+        "followers": 444209,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129767676109348969",
+        "handle": "@RicardoBSalinas",
+        "lane": "watchlist",
+        "views": 39891,
+        "trend_match": 20,
+        "verdict": "autor/audiencia",
+        "matched_keywords": [
+          "metro"
+        ],
+        "media": "sin datos",
+        "followers": 2238473,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: sin datos"
+      },
+      {
+        "id": "2129662772539723996",
+        "handle": "@RicardoBSalinas",
+        "lane": "watchlist",
+        "views": 26785,
+        "trend_match": 20,
+        "verdict": "autor/audiencia",
+        "matched_keywords": [
+          "marcha"
+        ],
+        "media": "sin datos",
+        "followers": 2238473,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: sin datos"
+      },
+      {
+        "id": "2129653145441562662",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 21993,
+        "trend_match": 49,
+        "verdict": "visual",
+        "matched_keywords": [
+          "INE",
+          "marcha",
+          "democracia"
+        ],
+        "media": "photo",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129738503298732186",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 19851,
         "trend_match": 20,
         "verdict": "visual",
         "matched_keywords": [
           "democracia"
         ],
         "media": "video",
-        "followers": 5263390,
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129667128739651857",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 19123,
+        "trend_match": 49,
+        "verdict": "visual",
+        "matched_keywords": [
+          "INE",
+          "INE Ciudadano",
+          "democracia"
+        ],
+        "media": "video",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129631389775798782",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 19043,
+        "trend_match": 36,
+        "verdict": "visual",
+        "matched_keywords": [
+          "INE",
+          "marcha"
+        ],
+        "media": "photo",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129657717711355936",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 18613,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "photo",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129781056895377860",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 18221,
+        "trend_match": 20,
+        "verdict": "visual",
+        "matched_keywords": [
+          "INE"
+        ],
+        "media": "video",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129624380456222929",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 16593,
+        "trend_match": 49,
+        "verdict": "visual",
+        "matched_keywords": [
+          "INE",
+          "marcha",
+          "INE Ciudadano"
+        ],
+        "media": "photo",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129579802923294936",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 16009,
+        "trend_match": 20,
+        "verdict": "visual",
+        "matched_keywords": [
+          "INE"
+        ],
+        "media": "photo",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129700264907067706",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 14902,
+        "trend_match": 49,
+        "verdict": "visual",
+        "matched_keywords": [
+          "INE",
+          "INE Ciudadano",
+          "democracia"
+        ],
+        "media": "video",
+        "followers": 105564,
         "topic": null,
         "self_quote": false,
         "note": ""
@@ -1783,89 +1748,46 @@
         "id": "2129638299203666137",
         "handle": "@alitomorenoc",
         "lane": "watchlist",
-        "views": 9771,
-        "trend_match": 36,
+        "views": 12828,
+        "trend_match": 49,
         "verdict": "visual",
         "matched_keywords": [
+          "INE",
           "marcha",
           "INE Ciudadano"
         ],
         "media": "photo",
-        "followers": 244006,
+        "followers": 242203,
         "topic": null,
         "self_quote": false,
         "note": ""
       },
       {
-        "id": "2129405288713261529",
-        "handle": "@alitomorenoc",
+        "id": "2129708000692588923",
+        "handle": "@MaruCampos_G",
         "lane": "watchlist",
-        "views": 7877,
+        "views": 10787,
         "trend_match": 0,
         "verdict": "visual",
         "matched_keywords": [],
         "media": "photo",
-        "followers": 244006,
+        "followers": 79876,
         "topic": null,
         "self_quote": false,
         "note": ""
       },
       {
-        "id": "2129619912867946900",
-        "handle": "@m_ebrard",
-        "lane": "watchlist",
-        "views": 5873,
-        "trend_match": 0,
-        "verdict": "visual",
-        "matched_keywords": [],
-        "media": "photo",
-        "followers": 2709129,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129554654727934321",
+        "id": "2129780470866968869",
         "handle": "@acostanaranjo",
         "lane": "watchlist",
-        "views": 5867,
-        "trend_match": 0,
-        "verdict": "visual",
-        "matched_keywords": [],
-        "media": "photo",
-        "followers": 189029,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129362826200285411",
-        "handle": "@alitomorenoc",
-        "lane": "watchlist",
-        "views": 5564,
-        "trend_match": 0,
-        "verdict": "visual",
-        "matched_keywords": [],
-        "media": "photo",
-        "followers": 244006,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2129644767336153450",
-        "handle": "@alitomorenoc",
-        "lane": "watchlist",
-        "views": 5495,
-        "trend_match": 49,
+        "views": 9393,
+        "trend_match": 20,
         "verdict": "visual",
         "matched_keywords": [
-          "marcha",
-          "INE Ciudadano",
           "democracia"
         ],
-        "media": "photo",
-        "followers": 244006,
+        "media": "video",
+        "followers": 188857,
         "topic": null,
         "self_quote": false,
         "note": ""
@@ -1874,12 +1796,92 @@
         "id": "2129626899408158986",
         "handle": "@samuel_garcias",
         "lane": "watchlist",
-        "views": 5413,
+        "views": 9348,
+        "trend_match": 20,
+        "verdict": "visual",
+        "matched_keywords": [
+          "libro"
+        ],
+        "media": "video",
+        "followers": 444209,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129644717415514549",
+        "handle": "@samuel_garcias",
+        "lane": "watchlist",
+        "views": 8646,
+        "trend_match": 20,
+        "verdict": "visual",
+        "matched_keywords": [
+          "libro"
+        ],
+        "media": "photo",
+        "followers": 444209,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129644767336153450",
+        "handle": "@alitomorenoc",
+        "lane": "watchlist",
+        "views": 7995,
+        "trend_match": 67,
+        "verdict": "tendencia",
+        "matched_keywords": [
+          "INE",
+          "marcha",
+          "INE Ciudadano",
+          "democracia",
+          "pueblo"
+        ],
+        "media": "photo",
+        "followers": 242203,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129619912867946900",
+        "handle": "@m_ebrard",
+        "lane": "watchlist",
+        "views": 7799,
         "trend_match": 0,
         "verdict": "visual",
         "matched_keywords": [],
-        "media": "video",
-        "followers": 444082,
+        "media": "photo",
+        "followers": 2709527,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129690991179526382",
+        "handle": "@alitomorenoc",
+        "lane": "watchlist",
+        "views": 7444,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "photo",
+        "followers": 242203,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129554654727934321",
+        "handle": "@acostanaranjo",
+        "lane": "watchlist",
+        "views": 6237,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "photo",
+        "followers": 188857,
         "topic": null,
         "self_quote": false,
         "note": ""
@@ -1898,426 +1900,338 @@
     "legend": "Trend match 0-100% = 1 - prod(1 - w) over matched 24 h keywords that another author also used in the 48 h window (w: rank 1-10 0.35, 11-25 0.22, 26-40 0.12, curated 0.20). Verdict: >= 50% -> tendencia; else video/image in the post data -> visual; else >= 100K followers (outsiders without follower data: >= 500K views, estimate) -> autor/audiencia; else coincidencia/otro. Missing data shows as 'sin datos'. Heat = sum log10(views) of topic posts (24 h x1, 24-48 h x0.5), scaled to 100. Momentum = log-views last 24 h / previous 24 h. Trend-input-only accounts feed the corpus but are never shown as hits."
   },
   "imagen_rsp": {
-    "fecha": "2026-12-06 (17:00)",
+    "fecha": "2026-12-07 (06:00)",
     "parcial": false,
-    "ventana": "2026-12-05T22:47Z a 2026-12-06T22:47Z (5 dic 4:47 p.m. a 6 dic 4:47 p.m., hora del centro de México)",
+    "ventana": "2026-12-06T11:50Z a 2026-12-07T11:50Z (6 dic 5:50 a.m. a 7 dic 5:50 a.m., hora del centro de México)",
     "posts_propios": {
+      "originales": 6,
+      "vistas": 462501,
+      "likes": 17175,
+      "reposts": 5026,
+      "respuestas": 687,
+      "citas": 54,
+      "guardados": 333,
+      "top": "https://x.com/RicardoBSalinas/status/2129734190472302901",
+      "detalle": [
+        {
+          "url": "https://x.com/RicardoBSalinas/status/2129734190472302901",
+          "vistas": 153636,
+          "likes": 3641,
+          "reposts": 1045,
+          "respuestas": 105,
+          "citas": 8,
+          "guardados": 191,
+          "vistas_17h": null,
+          "nota": "6 dic 12:26 p.m., video (cita a un usuario que cuestionó el 60%): \"ISR IMSS INVOFAVIT IEPS IVA. SAQUE CUENTAS CUÁNTO LE ROBAN Y QUÉ LE DAN A CAMBIO.\" Su post más visto de la lista. Nuevo desde el corte de ayer 5:00 p.m. Positivo en el fondo (bolsillo); conviene explicar la suma con fuente y cuidar la ortografía."
+        },
+        {
+          "url": "https://x.com/RicardoBSalinas/status/2129755429043622330",
+          "vistas": 105668,
+          "likes": 2495,
+          "reposts": 438,
+          "respuestas": 165,
+          "citas": 6,
+          "guardados": 27,
+          "vistas_17h": null,
+          "nota": "6 dic 1:50 p.m., cita a \"¿cuánto se queda Salinas Pliego por explotar a sus trabajadores?\": \"Mis trabajadores no son explotados… no son libres de escoger si quieren darle al NarcoGobierno la mitad de su paga\". Nuevo desde el corte de ayer 5:00 p.m. Riesgo: amplifica la crítica y usa \"NarcoGobierno\"."
+        },
+        {
+          "url": "https://x.com/RicardoBSalinas/status/2129637561740177605",
+          "vistas": 83034,
+          "likes": 1965,
+          "reposts": 801,
+          "respuestas": 85,
+          "citas": 12,
+          "guardados": 29,
+          "vistas_17h": 26298,
+          "nota": "6 dic 6:02 a.m., video: \"Si tu credencial del INE dice 2026, VENCE el 31 de diciembre… #RenuevaTuINE\", con ataque a \"los políticos corruptos y vividores\" de Morena. Contra 26,298 a las 5:00 p.m. de ayer: +215.7%. Positivo el llamado cívico; riesgo medio por el ataque partidista."
+        },
+        {
+          "url": "https://x.com/RicardoBSalinas/status/2129660914358206956",
+          "vistas": 53487,
+          "likes": 5987,
+          "reposts": 1906,
+          "respuestas": 146,
+          "citas": 16,
+          "guardados": 58,
+          "vistas_17h": 29628,
+          "nota": "6 dic 7:35 a.m., cita el testimonio de una maestra en la marcha del INE: \"Esta es la verdadera #FortalezaMexicana\". Contra 29,628 a las 5:00 p.m. de ayer: +80.5%. Positivo: respalda a una ciudadana sin insultos."
+        },
+        {
+          "url": "https://x.com/RicardoBSalinas/status/2129767676109348969",
+          "vistas": 39891,
+          "likes": 2206,
+          "reposts": 620,
+          "respuestas": 77,
+          "citas": 4,
+          "guardados": 18,
+          "vistas_17h": null,
+          "nota": "6 dic 2:39 p.m., cita al conductor de TV Azteca sobre el procedimiento del IECM: \"Y no vamos a ceder ni un centímetro.\" Nuevo desde el corte de ayer 5:00 p.m. Riesgo medio: pleito con autoridad electoral; enmarcarlo como libertad de expresión."
+        },
+        {
+          "url": "https://x.com/RicardoBSalinas/status/2129662772539723996",
+          "vistas": 26785,
+          "likes": 881,
+          "reposts": 216,
+          "respuestas": 109,
+          "citas": 8,
+          "guardados": 10,
+          "vistas_17h": 20910,
+          "nota": "6 dic 7:42 a.m., cita sobre la marcha: \"Mañana los NarcoPolíticos más corruptos y aliados con los carteles van a salir a decir que fue una marcha pequeña\". Contra 20,910 a las 5:00 p.m. de ayer: +28.1%. Riesgo alto: acusación sin prueba; la autoridad estimó 16 a 17 mil asistentes."
+        }
+      ],
+      "nota": "6 originales (5 citas, una con video, y 1 video), 3 respuestas: 462,501 vistas, 17,175 likes, 5,026 reposts y 687 respuestas. Contra ayer 5:00 p.m. (6 originales, 314,900, 1.º) +46.9%; contra ayer 6:00 a.m. (6 originales, 1,110,529, 1.º de 8) -58.4%. Son ventanas distintas. Queda 1.º de 8."
+    },
+    "dia_previo_referencia": {
+      "fecha": "2026-12-06 (17:00)",
       "originales": 6,
       "vistas": 314900,
       "likes": 16271,
       "reposts": 4230,
       "respuestas": 726,
-      "citas": 71,
-      "guardados": 185,
-      "top": "https://x.com/RicardoBSalinas/status/2129442263067754798",
-      "detalle": [
-        {
-          "url": "https://x.com/RicardoBSalinas/status/2129442263067754798",
-          "vistas": 138149,
-          "likes": 7939,
-          "reposts": 1474,
-          "respuestas": 368,
-          "citas": 39,
-          "guardados": 65,
-          "vistas_6h": 46736,
-          "nota": "5 dic 11:06 p.m. (hora del centro), foto: \"El changoleon siendo el payaso miserable y espantapendejos que es… me “reta” pero me tiene bloqueado jajaja.\" Responde al nuevo reto a debate de Noroña. Su post más visto de la ventana. Riesgo alto: insulto directo y engancha el pleito. En el corte de las 6:00 a.m. llevaba 46,736."
-        },
-        {
-          "url": "https://x.com/RicardoBSalinas/status/2129455307441258827",
-          "vistas": 56092,
-          "likes": 2488,
-          "reposts": 1018,
-          "respuestas": 84,
-          "citas": 4,
-          "guardados": 49,
-          "vistas_6h": 20407,
-          "nota": "5 dic 11:58 p.m., cita sobre las 4.8 millones de credenciales del INE que dicen 2026: \"Los narcopolíticos del @PartidoMorenaMx se quieren robar 4.8 millones de credenciales.\" Riesgo: acusación sin pruebas. En el corte de las 6:00 a.m. llevaba 20,407."
-        },
-        {
-          "url": "https://x.com/RicardoBSalinas/status/2129386003001717105",
-          "vistas": 43823,
-          "likes": 994,
-          "reposts": 175,
-          "respuestas": 37,
-          "citas": 2,
-          "guardados": 4,
-          "vistas_6h": 31216,
-          "nota": "5 dic 7:22 p.m., cita a un seguidor: \"¿Cuál seguridad y cual certeza jurídica tenemos hoy que nos roba tanto el gobierno?\" Sigue la línea de impuestos al trabajo. En el corte de las 6:00 a.m. llevaba 31,216."
-        },
-        {
-          "url": "https://x.com/RicardoBSalinas/status/2129660914358206956",
-          "vistas": 29628,
-          "likes": 2916,
-          "reposts": 873,
-          "respuestas": 85,
-          "citas": 11,
-          "guardados": 36,
-          "vistas_6h": null,
-          "nota": "6 dic 1:35 p.m., cita el testimonio de una maestra de 60 años de militancia en la marcha #INECiudadano: \"Está es la verdadera #FortalezaMexicana\". Tono sereno; 2,916 likes, la mejor tasa de likes de su día. No estaba en el corte de las 6:00 a.m."
-        },
-        {
-          "url": "https://x.com/RicardoBSalinas/status/2129637561740177605",
-          "vistas": 26298,
-          "likes": 1132,
-          "reposts": 486,
-          "respuestas": 63,
-          "citas": 10,
-          "guardados": 24,
-          "vistas_6h": null,
-          "nota": "6 dic 12:02 p.m., video sobre la credencial del INE: \"A los políticos corruptos y vividores del @PartidoMorenaMx les conviene que no sepas esto!!! Si tu credencial del INE dice 2026, VENCE el 31 de diciembre.\" Útil como servicio, pero abre con insulto; conviene confirmar la fecha con el INE. No estaba en el corte de las 6:00 a.m."
-        },
-        {
-          "url": "https://x.com/RicardoBSalinas/status/2129662772539723996",
-          "vistas": 20910,
-          "likes": 802,
-          "reposts": 204,
-          "respuestas": 89,
-          "citas": 5,
-          "guardados": 7,
-          "vistas_6h": null,
-          "nota": "6 dic 1:42 p.m., cita sobre la marcha: \"Mañana los NarcoPolíticos mas corruptos y aliados con los carteles van a salir a decir que fue una marcha pequeña…\". Riesgo: acusación de vínculos con cárteles sin pruebas. No estaba en el corte de las 6:00 a.m."
-        }
-      ],
-      "nota": "6 originales (4 citas, 1 foto y 1 video), sin contar 2 respuestas ni 5 reposts: 314,900 vistas, 16,271 likes, 4,230 reposts y 726 respuestas. Contra el corte de hoy 6:00 a.m. (6 originales, 1,110,529, 1.º de 8; otra ventana) -71.6%; contra ayer 5:00 p.m. (3 originales, 187,327, 1.º de 6) +68.1%. Queda 1.º de 8 en la tarde. 3 de los 6 ya salían en el corte de las 6:00 a.m."
-    },
-    "dia_previo_referencia": {
-      "fecha": "2026-12-06 (06:00)",
-      "originales": 6,
-      "vistas": 1110529,
-      "likes": 25647,
-      "reposts": 6956,
-      "respuestas": 1762,
       "rank": "1 de 8",
-      "ayer_17h": {
-        "fecha": "2026-12-05 (17:00)",
-        "originales": 3,
-        "vistas": 187327,
-        "likes": 7842,
-        "reposts": 1909,
-        "respuestas": 386,
-        "rank": "1 de 6"
+      "ayer_06h": {
+        "fecha": "2026-12-06 (06:00)",
+        "originales": 6,
+        "vistas": 1110529,
+        "rank": "1 de 8"
       }
     },
     "posts_previos_actualizados": [
       {
-        "url": "https://x.com/RicardoBSalinas/status/2129345974028107904",
-        "vistas": 873275,
-        "likes": 11521,
-        "reposts": 3917,
-        "respuestas": 1477,
-        "vistas_6h": 722456,
-        "cambio_pct": 20.9,
-        "nota": "Propuesta del salario (video, 5 dic 4:43 p.m.): +20.9% contra 722,456 de hoy 6:00 a.m. (fuera de la ventana de la tarde; no suma de nuevo a la semana ni al mes)."
+        "url": "https://x.com/RicardoBSalinas/status/2129442263067754798",
+        "vistas": 194290,
+        "likes": 10303,
+        "reposts": 2018,
+        "respuestas": 450,
+        "vistas_17h": 138149,
+        "cambio_pct": 40.6,
+        "nota": "Respuesta a Noroña \"changoleón\" (5 dic): +40.6% contra 138,149 de ayer 5:00 p.m. (fuera de la ventana de hoy)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2129455307441258827",
+        "vistas": 71098,
+        "likes": 3133,
+        "reposts": 1328,
+        "respuestas": 109,
+        "vistas_17h": 56092,
+        "cambio_pct": 26.8,
+        "nota": "\"Narcopolíticos… credenciales\" (5 dic): +26.8% contra 56,092 de ayer 5:00 p.m. (fuera de la ventana de hoy)."
       },
       {
         "url": "https://x.com/RicardoBSalinas/status/2129225661219000816",
-        "vistas": 136440,
-        "likes": 6852,
-        "reposts": 1638,
-        "respuestas": 94,
-        "vistas_6h": 116248,
-        "cambio_pct": 17.4,
-        "nota": "\"Bola de corruptos ineptos\" (5 dic 8:45 a.m.): +17.4% contra 116,248 de hoy 6:00 a.m. (fuera de la ventana de la tarde; no suma de nuevo a la semana ni al mes)."
+        "vistas": 149963,
+        "likes": 7767,
+        "reposts": 1900,
+        "respuestas": 98,
+        "vistas_17h": 136440,
+        "cambio_pct": 9.9,
+        "nota": "\"Bola de corruptos ineptos\" (5 dic): +9.9% contra 136,440 de ayer 5:00 p.m. (fuera de la ventana de hoy)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2129386003001717105",
+        "vistas": 47241,
+        "likes": 1063,
+        "reposts": 185,
+        "respuestas": 38,
+        "vistas_17h": 43823,
+        "cambio_pct": 7.8,
+        "nota": "\"¿Cuál certeza jurídica?\" (5 dic): +7.8% contra 43,823 de ayer 5:00 p.m. (fuera de la ventana de hoy)."
+      },
+      {
+        "url": "https://x.com/RicardoBSalinas/status/2129345974028107904",
+        "vistas": 934635,
+        "likes": 12643,
+        "reposts": 4381,
+        "respuestas": 1603,
+        "vistas_17h": 873275,
+        "cambio_pct": 7.0,
+        "nota": "Propuesta de salario (5 dic): +7.0% contra 873,275 de ayer 5:00 p.m. (fuera de la ventana de hoy)."
       },
       {
         "url": "https://x.com/RicardoBSalinas/status/2129251978140328268",
-        "vistas": 195283,
-        "likes": 8456,
-        "reposts": 2500,
-        "respuestas": 434,
-        "vistas_6h": 173466,
-        "cambio_pct": 12.6,
-        "nota": "Cita sobre justicia (5 dic 10:30 a.m.): +12.6% contra 173,466 de hoy 6:00 a.m. (fuera de la ventana de la tarde; no suma de nuevo a la semana ni al mes)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2128952772485943504",
-        "vistas": 475012,
-        "likes": 7689,
-        "reposts": 966,
-        "respuestas": 291,
-        "vistas_6h": 451576,
-        "cambio_pct": 5.2,
-        "nota": "Desmentido de la nota falsa (video, 4 dic): +5.2% contra 451,576 de hoy 6:00 a.m. (fuera de la ventana de la tarde; no suma de nuevo a la semana ni al mes)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2128678530414432458",
-        "vistas": 60929,
-        "likes": 1562,
-        "reposts": 284,
-        "respuestas": 60,
-        "vistas_6h": 60035,
-        "cambio_pct": 1.5,
-        "nota": "Crónica de Núremberg (3 dic): +1.5% contra 60,035 de hoy 6:00 a.m. (fuera de la ventana de la tarde; no suma de nuevo a la semana ni al mes)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2128366304440528939",
-        "vistas": 110632,
-        "likes": 1305,
-        "reposts": 361,
-        "respuestas": 139,
-        "vistas_6h": 109450,
-        "cambio_pct": 1.1,
-        "nota": "\"ESO ES LA BATALLA CULTURAL\": +1.1% contra 109,450 de hoy 6:00 a.m. (fuera de la ventana de la tarde; no suma de nuevo a la semana ni al mes)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2127931361239404698",
-        "vistas": 355408,
-        "likes": 8462,
-        "reposts": 2674,
-        "respuestas": 861,
-        "vistas_6h": 352717,
-        "cambio_pct": 0.8,
-        "nota": "\"Decrépito de cara y espíritu\" (1 dic): +0.8% contra 352,717 de hoy 6:00 a.m. (fuera de la ventana de la tarde; no suma de nuevo a la semana ni al mes)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2128364995910177206",
-        "vistas": 161020,
-        "likes": 9047,
-        "reposts": 2494,
-        "respuestas": 136,
-        "vistas_6h": 160011,
-        "cambio_pct": 0.6,
-        "nota": "\"Qué cagada de la justicia mexicana\" (Valle de Bravo): +0.6% contra 160,011 de hoy 6:00 a.m. (fuera de la ventana de la tarde; no suma de nuevo a la semana ni al mes)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2128262404962467942",
-        "vistas": 155319,
-        "likes": 8273,
-        "reposts": 1871,
-        "respuestas": 2059,
-        "vistas_6h": 154506,
-        "cambio_pct": 0.5,
-        "nota": "\"Somos los buenos contra los malos\" (2 dic): +0.5% contra 154,506 de hoy 6:00 a.m. (fuera de la ventana de la tarde; no suma de nuevo a la semana ni al mes)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2128147288920916427",
-        "vistas": 129758,
-        "likes": 5874,
-        "reposts": 2232,
-        "respuestas": 445,
-        "vistas_6h": 129091,
-        "cambio_pct": 0.5,
-        "nota": "Cita sobre \"regentear\": +0.5% contra 129,091 de hoy 6:00 a.m. (fuera de la ventana de la tarde; no suma de nuevo a la semana ni al mes)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2127842294674116908",
-        "vistas": 131209,
-        "likes": 9134,
-        "reposts": 3695,
-        "respuestas": 712,
-        "vistas_6h": 130557,
-        "cambio_pct": 0.5,
-        "nota": "Invitación a la marcha del 6 de diciembre (1 dic): +0.5% contra 130,557 de hoy 6:00 a.m. (fuera de la ventana de la tarde; no suma de nuevo a la semana ni al mes)."
-      },
-      {
-        "url": "https://x.com/RicardoBSalinas/status/2128224504270995934",
-        "vistas": 172181,
-        "likes": 3045,
-        "reposts": 368,
-        "respuestas": 164,
-        "vistas_6h": 171580,
-        "cambio_pct": 0.4,
-        "nota": "Comida con la gente que defiende la libertad (video): +0.4% contra 171,580 de hoy 6:00 a.m. (fuera de la ventana de la tarde; no suma de nuevo a la semana ni al mes)."
+        "vistas": 207336,
+        "likes": 9303,
+        "reposts": 2865,
+        "respuestas": 456,
+        "vistas_17h": 195283,
+        "cambio_pct": 6.2,
+        "nota": "\"Cómplices de ambos bandos\" (5 dic): +6.2% contra 195,283 de ayer 5:00 p.m. (fuera de la ventana de hoy)."
       }
     ],
     "respuestas_destacadas": [],
     "menciones": {
-      "volumen_24h": 6767,
-      "volumen_24h_previas": 2717,
-      "nota_volumen": "Conteo de X por hora para @RicardoBSalinas, \"Salinas Pliego\" o \"Ricardo Salinas\", sin reposts ni posts propios, del 5 dic 22:47Z al 6 dic 22:47Z (4:47 p.m. a 4:47 p.m., hora del centro): 6,767, +149.1% contra las 24 h anteriores (2,717); contra el corte de hoy 6:00 a.m. (4,959, otra ventana) +36.5% y contra ayer 5:00 p.m. (2,812) +140.6%. Pico de 431 por hora a las 10 a.m. de hoy, cuando arrancó la marcha \"INE Ciudadano Ya\"; otro pico de 425 a las 9 p.m. del 5 dic (propuesta del salario y reto de Noroña); mínimo 60 a las 4 a.m.",
+      "volumen_24h": 5601,
+      "volumen_24h_previas": 4975,
+      "nota_volumen": "Conteo de X por hora para @RicardoBSalinas, \"Salinas Pliego\" o \"Ricardo Salinas\", sin reposts ni posts propios, del 6 dic 11:50Z al 7 dic 11:50Z (5:50 a.m. a 5:50 a.m., hora del centro): 5,601, +12.6% contra las 24 h anteriores (4,975); contra el corte de ayer 5:00 p.m. (6,767, otra ventana) −17.2%. Pico de 431 por hora a las 10 a.m. del 6 dic, cuando arrancó la marcha \"INE Ciudadano Ya\".",
       "muestra": 50,
       "repetidas": 0,
-      "excluidas_bots": 22,
-      "excluidas_pro_morena": 4,
-      "excluidas_fuera_de_tema": 8,
-      "excluidas_no_verificadas": 1,
-      "nota_filtro": "Filtro sobre 50 menciones (25 por relevancia y 25 recientes; sin reposts ni posts propios; 0 repetidas). Bots (22) = una cuenta que pegó 3 veces el mismo texto, una red de 3 cuentas (creadas en abril, julio y noviembre de 2026, de 5 a 90 seguidores) que pega el mismo texto con los mismos hashtags, una cuenta que escribió 3 respuestas seguidas con ritmo de más de 60 posts al día, 5 con avatar por defecto, 6 con handles llenos de dígitos y 2 cuentas nuevas (creadas en enero y noviembre de 2026). Pro-Morena (4) = bios \"SOY 4T OBRADORISTA\", \"Orgullosamente CHAIRO\", un portal de #PlumasPatrióticas y el apodo \"La Perrita de Trump\". Fuera de tema (8) = discusiones entre otros usuarios, risas y enlaces sueltos. No verificadas (1) = una nota extranjera con señalamientos sin confirmar, que no se repite. Quedaron 15.",
-      "analizadas": 15,
-      "tono": "Volumen alto (6,767; +149.1%), empujado por la marcha y por su propuesta del salario. De 15 menciones válidas, 8 son críticas, 4 favorables y 3 informativas. Las críticas le dicen que su propuesta es una \"maroma\", que primero suba el sueldo a sus trabajadores, se burlan de la cobertura de TV Azteca en la marcha y repiten insultos (\"usurero\", \"rata\"). Las favorables respaldan quitar impuestos al trabajo y lo defienden de los \"comunistas\". Las informativas difunden su mensaje en video y el nuevo reto a debate de Noroña. La mayor válida tuvo 6,203 vistas y el resto menos de 100, así que el tono es una pista, no una medición del total.",
+      "excluidas_bots": 17,
+      "excluidas_pro_morena": 6,
+      "excluidas_fuera_de_tema": 6,
+      "excluidas_no_verificadas": 2,
+      "nota_filtro": "Filtro sobre 50 menciones (25 por relevancia y 25 recientes; sin reposts ni posts propios; 0 repetidas). Bots (17) = 3 cuentas creadas en 2026 que pegan el mismo texto \"come fly with me\" con los mismos hashtags, una cuenta que pegó 2 veces el mismo texto, 7 con handles llenos de dígitos o hexadecimales, 5 cuentas nuevas (creadas en 2026, de 0 a 42 seguidores) y 1 con avatar por defecto creada este mes. Pro-Morena (6) = un portal de #PlumasPatrióticas, bios con #RedAMLO/#AMLOVERS y \"vamos por el fortalecimiento de la Cuarta Transformación\", y cuentas que repiten el apodo \"Perrita de Trump\". Fuera de tema (6) = enlaces sueltos y discusiones entre otros usuarios. No verificadas (2) = un portal extranjero con señalamientos sin confirmar y una acusación sin pruebas sobre una foto de la marcha; no se repiten. Quedaron 19.",
+      "analizadas": 19,
+      "tono": "Volumen moderado (5,601; +12.6%), empujado por la marcha y por su mensaje de impuestos. De 19 menciones válidas, 12 son críticas, 6 favorables y 1 informativa. Las críticas le piden que pague impuestos, cuestionan el cálculo del 60% y repiten insultos (\"rata\", \"usurero\"). Las favorables lo ven como generador de empleo y defienden a TV Azteca. La mayor válida tuvo 710 vistas y el resto menos de 130, así que el tono es una pista, no una medición del total.",
       "temas": [
-        "La marcha \"INE Ciudadano Ya\" (Marea Mexicana): él la promovió en X desde el 1 de diciembre; se habla de la cobertura de TV Azteca y del tamaño de la marcha.",
-        "Su propuesta de quitar ISR y retenciones al salario y al aguinaldo (\"66% más\"): sigue creciendo; sus críticos la llaman contradicción y sus seguidores la respaldan.",
-        "El pleito con Noroña: nuevo reto a debate y su respuesta con insultos (\"changoleón\").",
-        "La crítica de siempre: \"usurero\", \"evasor\" y llamados a que pague."
+        "Impuestos y retenciones al salario: su video \"saque cuentas\" y el debate sobre el 60% (un usuario citó que la tasa máxima de ISR al salario es 35%).",
+        "\"¿Cuánto se queda por explotar a sus trabajadores?\": él respondió que sus trabajadores son libres; el tema del sueldo en sus empresas se vuelve contraargumento.",
+        "La marcha \"INE Ciudadano Ya\": la promovió en X; Quinto Poder no lo incluye entre los asistentes documentados.",
+        "El IECM y TV Azteca: procedimiento contra un conductor de TV Azteca por una sátira a una diputada (La Jornada); él respondió \"no vamos a ceder ni un centímetro\"."
       ],
       "mas_vistas": [
         {
-          "handle": "@CerebrosG",
-          "vistas": 6203,
-          "tono": "informativa",
-          "url": "https://x.com/CerebrosG/status/2129420627622920297",
-          "resumen": "Difunde su mensaje en video"
-        },
-        {
-          "handle": "@DespiertaSonor1",
-          "vistas": 88,
-          "tono": "informativa",
-          "url": "https://x.com/DespiertaSonor1/status/2129357312414421091",
-          "resumen": "Medio sonorense: Noroña vuelve a retarlo a debate"
-        },
-        {
-          "handle": "@maria_juan44377",
-          "vistas": 39,
-          "tono": "crítica",
-          "url": "https://x.com/maria_juan44377/status/2129449818963517528",
-          "resumen": "Llama \"maroma\" a su propuesta"
-        },
-        {
-          "handle": "@ReneeZunigaC",
-          "vistas": 13,
+          "handle": "@Ethanbekfff",
+          "vistas": 710,
           "tono": "favorable",
-          "url": "https://x.com/ReneeZunigaC/status/2129421684406890939",
-          "resumen": "Lo defiende en una discusión"
+          "url": "https://x.com/Ethanbekfff/status/2129765723148808648",
+          "resumen": "Defiende a TV Azteca y a Salinas Pliego frente a críticos"
+        },
+        {
+          "handle": "@schadenfreudeFU",
+          "vistas": 127,
+          "tono": "crítica",
+          "url": "https://x.com/schadenfreudeFU/status/2129900031251722551",
+          "resumen": "Broma: la culpa es de Elektra por fiar todo"
+        },
+        {
+          "handle": "@LectorHistoria",
+          "vistas": 98,
+          "tono": "crítica",
+          "url": "https://x.com/LectorHistoria/status/2129904833171783961",
+          "resumen": "Critica a Zunzunegui, a quien llama empleado suyo"
+        },
+        {
+          "handle": "@OR_ROMA_",
+          "vistas": 15,
+          "tono": "crítica",
+          "url": "https://x.com/OR_ROMA_/status/2129773701432316322",
+          "resumen": "Lo compara con López San Martín por \"violencia\""
         }
       ]
     },
     "riesgos": [
-      "\"El changoleón siendo el payaso miserable y espantapendejos que es…\" (138,149 vistas) fue su post más visto de las 24 h. Es insulto directo y choca con la imagen de estadista; además alimenta el reto a debate de Noroña, que no conviene seguir.",
-      "Volvió a usar \"narcopolíticos\" y \"NarcoPolíticos… aliados con los carteles\" (56,092 y 20,910) y \"corruptos y vividores\" contra Morena (26,298). Son señalamientos suyos sin pruebas.",
-      "En el video de la credencial dice que las credenciales con 2026 vencen el 31 de diciembre; el post que citó en la madrugada daba como plazo de renovación el 25 de enero. Conviene confirmar la fecha con el INE antes de repetirla.",
-      "La propuesta de \"66% más\" sigue siendo un ejemplo suyo: no hay iniciativa formal en el Congreso y los trabajadores de salario mínimo no pagan ISR (El Imparcial, Noticias Sonora). Los críticos la cruzan con su frase de los cajeros."
+      "\"NarcoGobierno\" y \"NarcoPolíticos… aliados con los carteles\" (105,668 y 26,785 vistas) son acusaciones sin prueba confirmada: suman vistas pero chocan con la imagen de estadista.",
+      "Al citar \"¿cuánto se queda por explotar a sus trabajadores?\" amplificó la crítica a 105,668 vistas; el sueldo en sus empresas se vuelve el contraargumento.",
+      "El 60% se cuestiona con la tasa máxima de ISR (35%): conviene explicar la suma (ISR, IMSS, Infonavit, IVA, IEPS) con fuente oficial. Su post escribió \"INVOFAVIT\".",
+      "\"Mañana dirán que fue una marcha pequeña\": la autoridad capitalina estimó 16 a 17 mil asistentes y los organizadores más de 100 mil (Infobae); la cifra oficial le da munición a sus críticos.",
+      "Procedimiento del IECM contra un conductor de TV Azteca: defender la libertad de expresión sin atacar a la diputada ni a la autoridad electoral."
     ],
     "medios": [
       {
-        "texto": "Político MX: \"Marea Mexicana\" marcha por un INE libre; Woldenberg orador principal (6 dic)",
-        "url": "https://politico.mx/2026/12/06/marea-mexicana-marchan-por-un-ine-libre-exigen-autonomia-y-frenar-sobrerrepresentacion/"
+        "texto": "La Jornada: inicia IECM procedimiento contra conductor de TV Azteca por violencia política de género (7 dic)",
+        "url": "https://www.jornada.com.mx/2026/12/07/capital/029n2cap"
       },
       {
-        "texto": "Infobae: quiénes convocan la marcha; Salinas Pliego la respalda y compartió el cartel el 1 dic (6 dic)",
-        "url": "https://www.infobae.com/mexico/2026/12/06/quienes-convocan-a-la-marcha-verde-en-defensa-del-ine-en-cdmx/"
+        "texto": "Infobae: Marea Mexicana reporta más de 100 mil asistentes; autoridades calculan hasta 17 mil (6 dic)",
+        "url": "https://www.infobae.com/mexico/2026/12/06/marea-mexicana-reporta-mas-de-100-mil-asistentes-a-marcha-por-el-ine-autoridades-calculan-hasta-17-mil/"
       },
       {
-        "texto": "El Imparcial: la propuesta de eliminar ISR a salarios y aguinaldos; no hay iniciativa formal (6 dic)",
-        "url": "https://www.elimparcial.com/dinero/2026/12/06/despues-de-decir-ricardo-salinas-pliego-que-reemplazaria-a-15-mil-empleados-de-banco-azteca-por-el-peso-de-los-costos-laborales-ahora-reto-a-morena-a-usar-su-mayoria-calificada-para-borrar-el-isr-de-salarios-y-aguinaldos-arremetio-contra-el-alza-al-salario-minimo-y-senala-que-el-gobierno-usa-ese-dinero-para-mantener-a-funcionarios-y-sus-familias/"
-      },
-      {
-        "texto": "adn40: ¿Salario podría subir más del 60%? La propuesta de Salinas Pliego (6 dic)",
-        "url": "https://www.adn40.mx/finanzas/2026-12-06/salario-minimo-podria-subir-mas-del-60-ricardo-salinas-pliego-lanza-propuesta-y-reta-a-las-autoriades/"
-      },
-      {
-        "texto": "Marca MX: su consejo a los jóvenes, \"ten mucho cuidado con tus compañeros de viaje\" (6 dic)",
-        "url": "https://www.marca.com/mx/actualidad/dinero/2026/12/06/ricardo-salinas-pliego-empresario-ten-cuidado-tus-companeros-viaje-tus-companeros-viaje-influyen-ti-entorno.html"
+        "texto": "Quinto Poder: políticos y empresarios que acudieron a la marcha por el INE (6 dic)",
+        "url": "https://quinto-poder.mx/politicos/2026/12/06/quienes-fueron-los-politicos-y-empresarios-que-acudieron-a-la-marcha-por-el-ine-73992.html"
       }
     ],
-    "lectura": "Sigue 1.º de 8 con 314,900 vistas en 6 originales, pero 76% de esas vistas (238,064) vienen de 3 posts de pleito: el insulto a Noroña (138,149), \"narcopolíticos\" (56,092) y la cita sobre certeza jurídica (43,823). Sus posts de la marcha jalaron menos, pero el que mejor conectó fue el más sereno: el testimonio de una maestra como \"la verdadera #FortalezaMexicana\" (29,628 con 2,916 likes, la mejor tasa de likes de su día). La propuesta del salario ya va en 873,275 y medios como adn40 y Marca la recogen; ese tono, en positivo, es el que construye imagen de estadista."
+    "lectura": "Buen día en alcance: 462,501 vistas en 6 originales y 1.º de la lista, con el mensaje de bolsillo como lo más fuerte (153,636). Lo que funciona es explicar en simple cuánto se lleva el gobierno del salario. Lo que lo diluye es \"NarcoGobierno\" y engancharse con críticos sobre sus propios trabajadores. Para hoy: explicar la suma de impuestos con fuente y un tono sereno; en el tema IECM, hablar de libertad de expresión sin nombres."
   },
   "rivales": {
-    "fecha": "2026-12-06 (06:00)",
+    "fecha": "2026-12-07 (06:00)",
     "parcial_x": false,
-    "nota_base": "Comparado contra data/rivales_state.json del 2026-12-05 (06:00). Solo lo que cambió del 5 dic 5:50 a.m. al 6 dic 5:50 a.m. (hora del centro de México).",
-    "fuentes": "Búsqueda web en Infobae, Excélsior, El Universal, Expansión, El Financiero, El Tiempo (Chihuahua) y México Informa, y lectura en X de las 10 cuentas.",
-    "contexto": "Viernes 5 dic: Ricardo Salinas propuso quitar impuestos y retenciones al salario; Harfuch informó un golpe a Los Chapitos en Sinaloa; el Consejo Nacional del PAN autorizó explorar alianzas para 2027; hoy domingo 6 hay marcha por el INE en la CDMX.",
+    "nota_base": "Comparado contra data/rivales_state.json del 2026-12-06 (06:00). Solo lo que cambió del 6 dic 5:50 a.m. al 7 dic 5:50 a.m. (hora del centro de México).",
+    "fuentes": "Búsqueda web en La Jornada, Periódico Zócalo, Radio Fórmula, El Universal, Infobae, Quadratín Nuevo León y Veritas, y lectura en X de las 10 cuentas.",
+    "contexto": "Domingo 6 dic: marcha \"INE Ciudadano Ya\" en la CDMX (organizadores: más de 100 mil; autoridades: 16 a 17 mil, Infobae). La Presidenta habló de democracia desde Cuautla. Murió Rubén Sánchez Manzo, esposo de Xóchitl Gálvez; varias cuentas dieron el pésame.",
     "rivales": [
       {
         "nombre": "Claudia Sheinbaum",
         "handle": "@Claudiashein",
         "novedades": [
           {
-            "texto": "Entregó becas Rita Cetina a estudiantes de primaria y secundaria en Chilpancingo y anunció 15 bachilleratos en Guerrero (Excélsior).",
-            "url": "https://www.excelsior.com.mx/nacional/becas-rita-cetina-guerrero"
+            "texto": "Desde Cuautla, Morelos, definió la democracia como \"el poder del pueblo\" y dijo que \"no se decide en los pasillos de algún instituto electoral\", el mismo día de la marcha por el INE (La Jornada, Periódico Zócalo).",
+            "url": "https://www.jornada.com.mx/noticia/2026/12/06/politica/la-patria-ya-no-le-pertenece-a-una-minoria-sheinbaum-en-morelos"
           }
         ],
-        "nota": "En X sube de 120,490 a 124,454 (2 originales: camino artesanal en Oaxaca 84,012 y becas 40,442). Queda 3.ª."
+        "nota": "En X sube de 124,454 a 168,606 (2 originales; el video \"Democracia es el poder del pueblo\" 114,234). Queda 2.ª."
       },
       {
         "nombre": "Omar García Harfuch",
         "handle": "@OHarfuch",
-        "novedades": [
-          {
-            "texto": "Informó que Marina y SSPC desarticularon en Sinaloa una célula de Los Chapitos encabezada por alias \"El Doctor\": ocho agresores abatidos y dos detenidos durante una búsqueda de personas desaparecidas (Infobae).",
-            "url": "https://www.infobae.com/mexico/2026/12/05/harfuch-informa-que-desarticularon-una-celula-de-los-chapitos-encabezada-por-flavio-yunniel-n-alias-el-doctor/"
-          }
-        ],
-        "nota": "En X vuelve a publicar: de 0 a 92,963 con un solo post (el parte de Sinaloa). Queda 5.º."
+        "novedades": [],
+        "nota": "Sin novedades confirmadas en la ventana. En X no publicó originales (ayer 92,963)."
       },
       {
         "nombre": "Marcelo Ebrard",
         "handle": "@m_ebrard",
         "novedades": [],
-        "nota": "Sin novedades confirmadas en la ventana. En X se desploma de 190,053 a 8,484 (solo el aviso de InnovaFest en Cuernavaca). Queda 8.º."
+        "nota": "Sin novedades confirmadas en medios. En X sube de 8,484 a 61,275: felicitó a Alondra de la Parra, primera mexicana en dirigir en la Musikverein de Viena (53,476). Queda 5.º."
       },
       {
         "nombre": "Lilly Téllez",
         "handle": "@LillyTellez",
-        "novedades": [
-          {
-            "texto": "Citó la propuesta de salario de Ricardo Salinas con \"Esta propuesta SÍ es posible: Que tu sueldo suba 66%\" (74,665 vistas) y volvió a llamar \"narcopolíticos\" al gobierno (41,815; señalamiento suyo, sin pruebas nuevas).",
-            "url": "https://x.com/LillyTellez/status/2129356749803241619"
-          }
-        ],
-        "nota": "En X baja de 128,674 a 116,480 (2 originales). Queda 4.ª."
+        "novedades": [],
+        "nota": "Sin novedades confirmadas en la ventana. En X no publicó originales (ayer 116,480)."
       },
       {
         "nombre": "Maru Campos",
         "handle": "@MaruCampos_G",
-        "novedades": [
-          {
-            "texto": "Asistió al Consejo Nacional del PAN y llamó a la unidad del partido \"por un México más justo\" (El Tiempo).",
-            "url": "https://www.tiempo.com.mx/local/futuro-en-juego-unidad-por-mexico-mas-justo-maru-en-cen-del-pan/"
-          }
-        ],
-        "nota": "En X 2 posts (máximo 2,207); ninguno pasó de 5,000."
+        "novedades": [],
+        "nota": "Sin novedades confirmadas en medios. En X pasa por primera vez en días de 5,000: el pésame a Xóchitl Gálvez llegó a 10,787. Queda 8.ª."
       },
       {
         "nombre": "Alejandro Moreno",
         "handle": "@alitomorenoc",
         "novedades": [
           {
-            "texto": "Dijo que la protesta en el INE demostró que \"una oposición unida es más potente\" y encabezó el Encuentro Nacional de Alcaldes Priistas (México Informa y sus posts).",
-            "url": "https://mexicoinforma.mx/en-el-ine-se-demostro-que-una-oposicion-unida-es-mas-potente-alito/"
+            "texto": "Marchó en la movilización \"INE Ciudadano Ya\" y exigió un árbitro electoral independiente (Radio Fórmula).",
+            "url": "https://www.radioformula.com.mx/politica/de-vicente-fox-a-lorenzo-cordova-los-politicos-que-participaron-en-la-marcha-por-el-ine-videos-20261206-0022.html"
           }
         ],
-        "nota": "En X sube de 7,828 a 18,544 (3 posts arriba de 5,000 de 7; el mejor, 7,811). Queda 7.º."
+        "nota": "En X sube de 18,544 a 94,051 (4 posts arriba de 5,000; el video \"Si no es ahora, ¿cuándo?\" 65,784). Queda 4.º."
       },
       {
         "nombre": "Jorge Romero",
         "handle": "@JorgeRoHe",
         "novedades": [
           {
-            "texto": "El Consejo Nacional del PAN lo autorizó a explorar alianzas para 2027 y prometió \"pragmatismo total\" para quitarle posiciones a Morena (El Universal, Expansión).",
-            "url": "https://www.eluniversal.com.mx/nacion/consejo-nacional-del-pan-autoriza-explorar-alianzas-podemos-ganar-150-distritos-federales-en-alianza-apuesta-jorge-romero/"
-          },
-          {
-            "texto": "Expansión: el PAN anuncia alianzas y pragmatismo total rumbo a 2027.",
-            "url": "https://politica.expansion.mx/mexico/2026/12/05/pan-consejo-nacional-pragmatismo-alianzas-triunfos-morena"
+            "texto": "Marchó por el INE y exigió reconfigurar el Consejo General del INE por conflictos de interés de algunos consejeros, por la vía legal (El Universal).",
+            "url": "https://www.eluniversal.com.mx/nacion/jorge-romero-exige-reconfigurar-el-consejo-general-del-ine-acusa-conflictos-de-interes-entre-consejeros/"
           }
         ],
-        "nota": "En X sube de 126,582 a 143,306 (7 originales; la propuesta de bajar el IVA al 10% fue la mejor, 29,952). Queda 2.º."
+        "nota": "En X sube de 143,306 a 164,348 (9 posts arriba de 5,000; el mejor, 21,993). Queda 3.º."
       },
       {
         "nombre": "Samuel García",
         "handle": "@samuel_garcias",
         "novedades": [
           {
-            "texto": "Su esposa, Mariana Rodríguez, confirmó que el lunes 7 se registrará como aspirante de MC a la gubernatura de Nuevo León (El Financiero).",
-            "url": "https://www.elfinanciero.com.mx/estados/2026/12/05/mariana-rodriguez-si-va-por-gubernatura-de-nl-confirma-que-se-registrara-en-el-proceso-interno-de-mc/"
+            "texto": "Presentó su libro \"Un Nuevo León\" (Planeta) en la FIL Guadalajara, acompañado de Salomón Chertorivski (Quadratín Nuevo León).",
+            "url": "https://nuevoleon.quadratin.com.mx/sucesos/presenta-samuel-garcia-su-libro-en-la-feria-del-libro-de-guadalajara/"
           }
         ],
-        "nota": "En X sube de 5,813 a 20,544 (2 posts arriba de 5,000; la visita a LEGO con un club de robótica, 14,076). Queda 6.º."
+        "nota": "En X sube de 20,544 a 58,715 (3 posts arriba de 5,000; el video del nuevo metro, 40,721). Queda 6.º."
       },
       {
         "nombre": "Guadalupe Acosta Naranjo",
         "handle": "@acostanaranjo",
-        "novedades": [],
-        "nota": "Sin novedades confirmadas en la ventana; no publicó originales."
+        "novedades": [
+          {
+            "texto": "Encabezó el contingente de Somos en la marcha por el INE, al final de la movilización (Radio Fórmula).",
+            "url": "https://www.radioformula.com.mx/politica/de-vicente-fox-a-lorenzo-cordova-los-politicos-que-participaron-en-la-marcha-por-el-ine-videos-20261206-0022.html"
+          }
+        ],
+        "nota": "En X vuelve: de 0 a 15,630 (2 posts arriba de 5,000; el mejor, 9,393). Queda 7.º."
       }
-    ],
-    "sin_cambios": [
-      "@m_ebrard",
-      "@acostanaranjo"
     ]
   },
   "leaderboards": {
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "tracking_start": "2026-10-26",
     "days_included": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-07"
     ],
     "month_days_included": [
       "2026-12-01",
@@ -2325,129 +2239,31 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-07"
     ],
     "week": {
       "label": "Semana",
       "range": [
-        "2026-11-30",
-        "2026-12-06"
-      ],
-      "entries": [
-        {
-          "handle": "@ricardobsalinas",
-          "name": "Ricardo B. Salinas",
-          "hits": 36,
-          "days": 7,
-          "views": 2685533,
-          "best": 354726,
-          "best_url": "https://x.com/RicardoBSalinas/status/2127555776990323189"
-        },
-        {
-          "handle": "@JorgeRoHe",
-          "name": "Jorge Romero Herrera",
-          "hits": 65,
-          "days": 7,
-          "views": 1187723,
-          "best": 46584,
-          "best_url": "https://x.com/JorgeRoHe/status/2127542748076966316"
-        },
-        {
-          "handle": "@Claudiashein",
-          "name": "Claudia Sheinbaum Pardo",
-          "hits": 17,
-          "days": 7,
-          "views": 1080222,
-          "best": 283810,
-          "best_url": "https://x.com/Claudiashein/status/2127399734088278123"
-        },
-        {
-          "handle": "@LillyTellez",
-          "name": "Lilly Téllez",
-          "hits": 21,
-          "days": 5,
-          "views": 786700,
-          "best": 154783,
-          "best_url": "https://x.com/LillyTellez/status/2127231490014720196"
-        },
-        {
-          "handle": "@alitomorenoc",
-          "name": "Alejandro Moreno",
-          "hits": 39,
-          "days": 7,
-          "views": 662023,
-          "best": 85580,
-          "best_url": "https://x.com/alitomorenoc/status/2127773046781956404"
-        },
-        {
-          "handle": "@samuel_garcias",
-          "name": "Samuel García",
-          "hits": 16,
-          "days": 6,
-          "views": 258639,
-          "best": 80794,
-          "best_url": "https://x.com/samuel_garcias/status/2128111367538294922"
-        },
-        {
-          "handle": "@OHarfuch",
-          "name": "Omar H Garcia Harfuch",
-          "hits": 4,
-          "days": 3,
-          "views": 231695,
-          "best": 99443,
-          "best_url": "https://x.com/OHarfuch/status/2127381572097851804"
-        },
-        {
-          "handle": "@m_ebrard",
-          "name": "Marcelo Ebrard C.",
-          "hits": 8,
-          "days": 4,
-          "views": 150062,
-          "best": 43387,
-          "best_url": "https://x.com/m_ebrard/status/2127774580546892124"
-        },
-        {
-          "handle": "@acostanaranjo",
-          "name": "Guadalupe Acosta Naranjo",
-          "hits": 6,
-          "days": 4,
-          "views": 69241,
-          "best": 18582,
-          "best_url": "https://x.com/acostanaranjo/status/2127165941419278599"
-        },
-        {
-          "handle": "@MaruCampos_G",
-          "name": "Maru Campos",
-          "hits": 1,
-          "days": 1,
-          "views": 12482,
-          "best": 12482,
-          "best_url": "https://x.com/MaruCampos_G/status/2127498148075757625"
-        }
-      ]
-    },
-    "month": {
-      "label": "Mes",
-      "range": [
         "2026-12-01",
-        "2026-12-06"
+        "2026-12-07"
       ],
       "entries": [
         {
           "handle": "@ricardobsalinas",
           "name": "Ricardo B. Salinas",
-          "hits": 31,
-          "days": 6,
-          "views": 2197363,
+          "hits": 34,
+          "days": 7,
+          "views": 2496558,
           "best": 354726,
           "best_url": "https://x.com/RicardoBSalinas/status/2127555776990323189"
         },
         {
           "handle": "@JorgeRoHe",
           "name": "Jorge Romero Herrera",
-          "hits": 57,
-          "days": 6,
-          "views": 1055284,
+          "hits": 59,
+          "days": 7,
+          "views": 1093356,
           "best": 46584,
           "best_url": "https://x.com/JorgeRoHe/status/2127542748076966316"
         },
@@ -2463,9 +2279,9 @@
         {
           "handle": "@alitomorenoc",
           "name": "Alejandro Moreno",
-          "hits": 36,
-          "days": 6,
-          "views": 633315,
+          "hits": 37,
+          "days": 7,
+          "views": 640759,
           "best": 85580,
           "best_url": "https://x.com/alitomorenoc/status/2127773046781956404"
         },
@@ -2481,9 +2297,9 @@
         {
           "handle": "@samuel_garcias",
           "name": "Samuel García",
-          "hits": 16,
-          "days": 6,
-          "views": 258639,
+          "hits": 17,
+          "days": 7,
+          "views": 267285,
           "best": 80794,
           "best_url": "https://x.com/samuel_garcias/status/2128111367538294922"
         },
@@ -2508,18 +2324,117 @@
         {
           "handle": "@acostanaranjo",
           "name": "Guadalupe Acosta Naranjo",
-          "hits": 3,
-          "days": 3,
-          "views": 25806,
+          "hits": 4,
+          "days": 4,
+          "views": 35199,
           "best": 10427,
           "best_url": "https://x.com/acostanaranjo/status/2128721534781198706"
         },
         {
           "handle": "@MaruCampos_G",
           "name": "Maru Campos",
-          "hits": 1,
-          "days": 1,
-          "views": 12482,
+          "hits": 2,
+          "days": 2,
+          "views": 23269,
+          "best": 12482,
+          "best_url": "https://x.com/MaruCampos_G/status/2127498148075757625"
+        }
+      ]
+    },
+    "month": {
+      "label": "Mes",
+      "range": [
+        "2026-12-01",
+        "2026-12-07"
+      ],
+      "entries": [
+        {
+          "handle": "@ricardobsalinas",
+          "name": "Ricardo B. Salinas",
+          "hits": 34,
+          "days": 7,
+          "views": 2496558,
+          "best": 354726,
+          "best_url": "https://x.com/RicardoBSalinas/status/2127555776990323189"
+        },
+        {
+          "handle": "@JorgeRoHe",
+          "name": "Jorge Romero Herrera",
+          "hits": 59,
+          "days": 7,
+          "views": 1093356,
+          "best": 46584,
+          "best_url": "https://x.com/JorgeRoHe/status/2127542748076966316"
+        },
+        {
+          "handle": "@Claudiashein",
+          "name": "Claudia Sheinbaum Pardo",
+          "hits": 15,
+          "days": 6,
+          "views": 738069,
+          "best": 123305,
+          "best_url": "https://x.com/Claudiashein/status/2127929700995768330"
+        },
+        {
+          "handle": "@alitomorenoc",
+          "name": "Alejandro Moreno",
+          "hits": 37,
+          "days": 7,
+          "views": 640759,
+          "best": 85580,
+          "best_url": "https://x.com/alitomorenoc/status/2127773046781956404"
+        },
+        {
+          "handle": "@LillyTellez",
+          "name": "Lilly Téllez",
+          "hits": 15,
+          "days": 4,
+          "views": 535833,
+          "best": 125252,
+          "best_url": "https://x.com/LillyTellez/status/2127562324282155434"
+        },
+        {
+          "handle": "@samuel_garcias",
+          "name": "Samuel García",
+          "hits": 17,
+          "days": 7,
+          "views": 267285,
+          "best": 80794,
+          "best_url": "https://x.com/samuel_garcias/status/2128111367538294922"
+        },
+        {
+          "handle": "@m_ebrard",
+          "name": "Marcelo Ebrard C.",
+          "hits": 7,
+          "days": 3,
+          "views": 144889,
+          "best": 43387,
+          "best_url": "https://x.com/m_ebrard/status/2127774580546892124"
+        },
+        {
+          "handle": "@OHarfuch",
+          "name": "Omar H Garcia Harfuch",
+          "hits": 3,
+          "days": 2,
+          "views": 132252,
+          "best": 63913,
+          "best_url": "https://x.com/OHarfuch/status/2128113620303196589"
+        },
+        {
+          "handle": "@acostanaranjo",
+          "name": "Guadalupe Acosta Naranjo",
+          "hits": 4,
+          "days": 4,
+          "views": 35199,
+          "best": 10427,
+          "best_url": "https://x.com/acostanaranjo/status/2128721534781198706"
+        },
+        {
+          "handle": "@MaruCampos_G",
+          "name": "Maru Campos",
+          "hits": 2,
+          "days": 2,
+          "views": 23269,
           "best": 12482,
           "best_url": "https://x.com/MaruCampos_G/status/2127498148075757625"
         }

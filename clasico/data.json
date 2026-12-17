@@ -34,10 +34,49 @@
   "virals_window": "últimas 24 h",
   "virals_target": 20,
   "timezone": "America/Mexico_City",
-  "title": "Digest de la tarde en X — 2026-12-16",
-  "date": "2026-12-16",
-  "updated": "2026-12-16T16:57:50-06:00",
+  "title": "Digest de la mañana en X — 2026-12-17",
+  "date": "2026-12-17",
+  "updated": "2026-12-17T05:52:56-06:00",
   "hits": [
+    {
+      "id": "2133369575672881662",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 444209,
+      "text": "Aquí te explico por qué MORENA me congeló mi cuenta: https://t.co/NE5YAyElYf",
+      "original_en": "Aquí te explico por qué MORENA me congeló mi cuenta: https://t.co/NE5YAyElYf",
+      "views": 962802,
+      "views_label": "962,802",
+      "likes": 10618,
+      "reposts": 625,
+      "replies": 1913,
+      "quotes": 255,
+      "bookmarks": 1738,
+      "url": "https://x.com/samuel_garcias/status/2133369575672881662",
+      "status_url": "https://x.com/samuel_garcias/status/2133369575672881662",
+      "created_local": "2026-12-16 19:11",
+      "created_at": "2026-12-17T01:11:57.000Z",
+      "posted_at": "2026-12-17T01:11:57.000Z",
+      "lang": "es",
+      "media": [
+        "video"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "draft_en": "Cuando te cuestionan, explica con hechos. El trabajo bien hecho se defiende solo, y la confianza se gana dando la cara, con resultados en la mano y la frente en alto. Quien construye no tiene nada que esconder. 💼🇲🇽",
+      "video_tip": "Video vertical de 10 s: Ricardo a cámara, de frente, explica en una frase y señala una hoja o pizarrón con tres resultados concretos de su trabajo (sin cifras de terceros); rótulos \"Hechos\" · \"Resultados\" · \"Frente en alto\". La frase completa en el primer segundo; sin nombres, partidos ni referencias a casos.",
+      "draft_keywords": [
+        "explicar",
+        "trabajo",
+        "resultados",
+        "confianza",
+        "frente en alto"
+      ],
+      "top10_rank": 1,
+      "category": "Gobierno y políticas públicas"
+    },
     {
       "id": "2133219724469178590",
       "handle": "@samuel_garcias",
@@ -46,26 +85,26 @@
       "followers": 444209,
       "text": "Yo no tengo nada que esconder, pero parece que la UIF sí porque me negó mi derecho de audiencia. ¿Así o más claro de que todo este asunto es electoral? \n\n¡A seguir jalando por Nuevo León! El que nada debe, nada teme. https://t.co/8QHI4ucuse",
       "original_en": "Yo no tengo nada que esconder, pero parece que la UIF sí porque me negó mi derecho de audiencia. ¿Así o más claro de que todo este asunto es electoral? \n\n¡A seguir jalando por Nuevo León! El que nada debe, nada teme. https://t.co/8QHI4ucuse",
-      "views": 300121,
-      "views_label": "300,121",
-      "likes": 1557,
-      "reposts": 140,
-      "replies": 775,
-      "quotes": 70,
-      "bookmarks": 159,
+      "views": 437208,
+      "views_label": "437,208",
+      "likes": 1884,
+      "reposts": 160,
+      "replies": 933,
+      "quotes": 88,
+      "bookmarks": 187,
       "url": "https://x.com/samuel_garcias/status/2133219724469178590",
       "status_url": "https://x.com/samuel_garcias/status/2133219724469178590",
       "created_local": "2026-12-16 09:16",
       "created_at": "2026-12-16T15:16:30.000Z",
       "posted_at": "2026-12-16T15:16:30.000Z",
-      "lang": null,
+      "lang": "es",
       "media": [
         "video"
       ],
       "star": true,
       "highlight": true,
       "quote": false,
-      "top10_rank": 1,
+      "top10_rank": 2,
       "category": "Elecciones e INE"
     },
     {
@@ -76,26 +115,35 @@
       "followers": 2238473,
       "text": "¿Adivinen qué?… 😌😎 https://t.co/I0lsDSfF54",
       "original_en": "¿Adivinen qué?… 😌😎 https://t.co/I0lsDSfF54",
-      "views": 146611,
-      "views_label": "146,611",
-      "likes": 3736,
-      "reposts": 345,
-      "replies": 308,
-      "quotes": 25,
-      "bookmarks": 79,
+      "views": 241741,
+      "views_label": "241,741",
+      "likes": 5829,
+      "reposts": 558,
+      "replies": 430,
+      "quotes": 28,
+      "bookmarks": 114,
       "url": "https://x.com/RicardoBSalinas/status/2133267212706173415",
       "status_url": "https://x.com/RicardoBSalinas/status/2133267212706173415",
       "created_local": "2026-12-16 12:25",
       "created_at": "2026-12-16T18:25:12.000Z",
       "posted_at": "2026-12-16T18:25:12.000Z",
-      "lang": "es",
+      "lang": null,
       "media": [
         "photo"
       ],
       "star": true,
       "highlight": true,
       "quote": false,
-      "top10_rank": 2,
+      "draft_en": "¿Adivinen qué? El que trabaja merece quedarse con el fruto de su esfuerzo. Menos carga sobre el trabajo, más dinero en el bolsillo de las familias y más libertad para salir adelante. 😎🇲🇽",
+      "video_tip": "Video vertical de 8 s: abrir con la misma foto o gesto de \"¿Adivinen qué?\" y revelar en el segundo 2 a un trabajador recibiendo su pago completo; rótulos \"Tu esfuerzo\" · \"Tu bolsillo\" · \"Tu libertad\". Mantener el gancho de misterio, pero resolverlo pronto; sin políticos ni cifras.",
+      "draft_keywords": [
+        "esfuerzo",
+        "trabajo",
+        "bolsillo",
+        "impuestos",
+        "libertad"
+      ],
+      "top10_rank": 3,
       "category": "Otros"
     },
     {
@@ -106,94 +154,27 @@
       "followers": 444209,
       "text": "Buen día desde la CDMX, llegando a las oficinas de la Unidad de Inteligencia Financiera. Vengo a dar la cara, no tengo nada que ocultar. ¡Buenos días! https://t.co/OdkqAtRUEi",
       "original_en": "Buen día desde la CDMX, llegando a las oficinas de la Unidad de Inteligencia Financiera. Vengo a dar la cara, no tengo nada que ocultar. ¡Buenos días! https://t.co/OdkqAtRUEi",
-      "views": 107211,
-      "views_label": "107,211",
-      "likes": 610,
-      "reposts": 57,
-      "replies": 631,
-      "quotes": 47,
-      "bookmarks": 54,
+      "views": 136402,
+      "views_label": "136,402",
+      "likes": 689,
+      "reposts": 67,
+      "replies": 687,
+      "quotes": 53,
+      "bookmarks": 61,
       "url": "https://x.com/samuel_garcias/status/2133210306839269825",
       "status_url": "https://x.com/samuel_garcias/status/2133210306839269825",
       "created_local": "2026-12-16 08:39",
       "created_at": "2026-12-16T14:39:04.000Z",
       "posted_at": "2026-12-16T14:39:04.000Z",
-      "lang": null,
+      "lang": "es",
       "media": [
         "video"
       ],
       "star": true,
       "highlight": true,
       "quote": false,
-      "top10_rank": 3,
-      "category": "Otros"
-    },
-    {
-      "id": "2133001999625101774",
-      "handle": "@LillyTellez",
-      "display_name": "Lilly Téllez",
-      "name": "Lilly Téllez",
-      "followers": 1128795,
-      "text": "Las rentas congeladas son, de hecho, expropiación de la propiedad privada.",
-      "original_en": "Las rentas congeladas son, de hecho, expropiación de la propiedad privada.",
-      "views": 73988,
-      "views_label": "73,988",
-      "likes": 3722,
-      "reposts": 850,
-      "replies": 275,
-      "quotes": 60,
-      "bookmarks": 37,
-      "url": "https://x.com/LillyTellez/status/2133001999625101774",
-      "status_url": "https://x.com/LillyTellez/status/2133001999625101774",
-      "created_local": "2026-12-15 18:51",
-      "created_at": "2026-12-16T00:51:20.000Z",
-      "posted_at": "2026-12-16T00:51:20.000Z",
-      "lang": "es",
-      "media": [],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "draft_en": "Lo que construyes con tu trabajo es tuyo. Tu casa, tu negocio, tu patrimonio. Respetar la propiedad es respetar el esfuerzo de millones de familias. Sin propiedad no hay libertad. 🏠🇲🇽",
-      "video_tip": "Video vertical de 10 s: manos entregando unas llaves, una fachada sencilla de casa y la cortina de un negocio que se abre al amanecer. Rótulos \"Tu esfuerzo\" · \"Tu patrimonio\" · \"Tu libertad\". Sin nombres, leyes ni partidos.",
-      "draft_keywords": [
-        "libertad",
-        "propiedad",
-        "emprender",
-        "patrimonio",
-        "México"
-      ],
       "top10_rank": 4,
       "category": "Otros"
-    },
-    {
-      "id": "2133034758284226867",
-      "handle": "@samuel_garcias",
-      "display_name": "Samuel García",
-      "name": "Samuel García",
-      "followers": 444209,
-      "text": "Lo advertí en mi libro: siempre que se acercan las elecciones se sueltan los demonios. Pasó en el 2021, pasó en el 2024 y ya viene el 2027. Les dejo este fragmento del audiobook y los invito a la leer sobre todo el capítulo 10.\n\nAdquiere mi nuevo libro en librerías, en versión https://t.co/NYwaAhEKR4",
-      "original_en": "Lo advertí en mi libro: siempre que se acercan las elecciones se sueltan los demonios. Pasó en el 2021, pasó en el 2024 y ya viene el 2027. Les dejo este fragmento del audiobook y los invito a la leer sobre todo el capítulo 10.\n\nAdquiere mi nuevo libro en librerías, en versión https://t.co/NYwaAhEKR4",
-      "views": 56877,
-      "views_label": "56,877",
-      "likes": 236,
-      "reposts": 29,
-      "replies": 379,
-      "quotes": 23,
-      "bookmarks": 25,
-      "url": "https://x.com/samuel_garcias/status/2133034758284226867",
-      "status_url": "https://x.com/samuel_garcias/status/2133034758284226867",
-      "created_local": "2026-12-15 21:01",
-      "created_at": "2026-12-16T03:01:30.000Z",
-      "posted_at": "2026-12-16T03:01:30.000Z",
-      "lang": null,
-      "media": [
-        "video"
-      ],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "top10_rank": 5,
-      "category": "Elecciones e INE"
     },
     {
       "id": "2133195590531997808",
@@ -203,62 +184,277 @@
       "followers": 5265950,
       "text": "Acceso a energía eléctrica de calidad para todas y todos. Avanzamos. https://t.co/70NIOKQRml",
       "original_en": "Acceso a energía eléctrica de calidad para todas y todos. Avanzamos. https://t.co/70NIOKQRml",
-      "views": 55251,
-      "views_label": "55,251",
-      "likes": 1276,
-      "reposts": 528,
-      "replies": 242,
-      "quotes": 78,
-      "bookmarks": 30,
+      "views": 71157,
+      "views_label": "71,157",
+      "likes": 1555,
+      "reposts": 616,
+      "replies": 287,
+      "quotes": 79,
+      "bookmarks": 32,
       "url": "https://x.com/Claudiashein/status/2133195590531997808",
       "status_url": "https://x.com/Claudiashein/status/2133195590531997808",
       "created_local": "2026-12-16 07:40",
       "created_at": "2026-12-16T13:40:36.000Z",
       "posted_at": "2026-12-16T13:40:36.000Z",
-      "lang": null,
+      "lang": "es",
       "media": [],
       "star": true,
       "highlight": true,
       "quote": false,
-      "draft_en": "La energía de México es su gente. El que se levanta temprano, abre su negocio y saca adelante a los suyos. Con luz, trabajo y libertad, no hay quien nos detenga. ⚡🇲🇽",
-      "video_tip": "Video vertical de 12 s con timelapse: una calle al amanecer, focos que se encienden en talleres, cocinas y tiendas, y gente iniciando su jornada. Cierre con el texto \"La energía de México es su gente\". Sin nombres, obras de gobierno ni cifras.",
-      "draft_keywords": [
-        "trabajo",
-        "liderazgo",
-        "futuro",
-        "negocios",
-        "México"
+      "top10_rank": 5,
+      "category": "Otros"
+    },
+    {
+      "id": "2133306537779339269",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2238473,
+      "text": "Y además 😎… https://t.co/5a5HDBzN2n",
+      "original_en": "Y además 😎… https://t.co/5a5HDBzN2n",
+      "views": 45319,
+      "views_label": "45,319",
+      "likes": 1355,
+      "reposts": 115,
+      "replies": 63,
+      "quotes": 1,
+      "bookmarks": 19,
+      "url": "https://x.com/RicardoBSalinas/status/2133306537779339269",
+      "status_url": "https://x.com/RicardoBSalinas/status/2133306537779339269",
+      "created_local": "2026-12-16 15:01",
+      "created_at": "2026-12-16T21:01:28.000Z",
+      "posted_at": "2026-12-16T21:01:28.000Z",
+      "lang": null,
+      "media": [
+        "photo"
       ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
       "top10_rank": 6,
       "category": "Otros"
     },
     {
-      "id": "2132975448501989545",
-      "handle": "@LillyTellez",
-      "display_name": "Lilly Téllez",
-      "name": "Lilly Téllez",
-      "followers": 1128795,
-      "text": "Cínicos corruptos https://t.co/CpgeiOUuIw",
-      "original_en": "Cínicos corruptos https://t.co/CpgeiOUuIw",
-      "views": 33385,
-      "views_label": "33,385",
-      "likes": 2361,
-      "reposts": 900,
-      "replies": 67,
-      "quotes": 2,
-      "bookmarks": 12,
-      "url": "https://x.com/LillyTellez/status/2132975448501989545",
-      "status_url": "https://x.com/LillyTellez/status/2132975448501989545",
-      "created_local": "2026-12-15 17:05",
-      "created_at": "2026-12-15T23:05:50.000Z",
-      "posted_at": "2026-12-15T23:05:50.000Z",
-      "lang": "pt",
+      "id": "2133370005773275270",
+      "handle": "@Claudiashein",
+      "display_name": "Claudia Sheinbaum Pardo",
+      "name": "Claudia Sheinbaum Pardo",
+      "followers": 5265950,
+      "text": "Trabajamos en el fortalecimiento de las redes de distribución de la Comisión Federal de Electricidad para llevar más energía a las industrias, los comercios y los hogares de México.\n\nEste proyecto representa una inversión de 72 mil 470 millones de pesos y registra un avance del 48 por ciento.",
+      "original_en": "Trabajamos en el fortalecimiento de las redes de distribución de la Comisión Federal de Electricidad para llevar más energía a las industrias, los comercios y los hogares de México.\n\nEste proyecto representa una inversión de 72 mil 470 millones de pesos y registra un avance del 48 por ciento.",
+      "views": 37226,
+      "views_label": "37,226",
+      "likes": 1422,
+      "reposts": 497,
+      "replies": 141,
+      "quotes": 13,
+      "bookmarks": 26,
+      "url": "https://x.com/Claudiashein/status/2133370005773275270",
+      "status_url": "https://x.com/Claudiashein/status/2133370005773275270",
+      "created_local": "2026-12-16 19:13",
+      "created_at": "2026-12-17T01:13:40.000Z",
+      "posted_at": "2026-12-17T01:13:40.000Z",
+      "lang": "es",
+      "media": [
+        "video"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "top10_rank": 7,
+      "category": "Economía y empleo"
+    },
+    {
+      "id": "2133359906946535903",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 105564,
+      "text": "¡@AccionNacional crece y se fortalece! Cada vez más mexicanos confían en nuestro proyecto. \n\nRumbo al 2027, avanzamos en la preferencia para elegir diputados federales. ¡Vamos por más, con fuerza y decisión! https://t.co/6RFNrCORpl",
+      "original_en": "¡@AccionNacional crece y se fortalece! Cada vez más mexicanos confían en nuestro proyecto. \n\nRumbo al 2027, avanzamos en la preferencia para elegir diputados federales. ¡Vamos por más, con fuerza y decisión! https://t.co/6RFNrCORpl",
+      "views": 32687,
+      "views_label": "32,687",
+      "likes": 511,
+      "reposts": 179,
+      "replies": 268,
+      "quotes": 10,
+      "bookmarks": 7,
+      "url": "https://x.com/JorgeRoHe/status/2133359906946535903",
+      "status_url": "https://x.com/JorgeRoHe/status/2133359906946535903",
+      "created_local": "2026-12-16 18:33",
+      "created_at": "2026-12-17T00:33:32.000Z",
+      "posted_at": "2026-12-17T00:33:32.000Z",
+      "lang": "es",
+      "media": [
+        "photo"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "draft_en": "Crecer no es suerte: es constancia. Cada cliente que vuelve, cada empleo que se crea y cada negocio que abre es confianza ganada día a día. Así se construye un México más fuerte. 📈🇲🇽",
+      "video_tip": "Video vertical de 10 s: montaje de un negocio que crece, de un puesto pequeño a un local con clientes y empleados; rótulos \"Constancia\" · \"Confianza\" · \"Crecimiento\". Cierre con la frase completa en pantalla; sin partidos, encuestas ni logotipos políticos.",
+      "draft_keywords": [
+        "crecer",
+        "confianza",
+        "constancia",
+        "emprender",
+        "equipo"
+      ],
+      "top10_rank": 8,
+      "category": "Gobierno y políticas públicas"
+    },
+    {
+      "id": "2133321088541016278",
+      "handle": "@alitomorenoc",
+      "display_name": "Alejandro Moreno",
+      "name": "Alejandro Moreno",
+      "followers": 242203,
+      "text": "Nos hemos reunido con el @CDEPRISinaloa y con los defensores priistas, la Senadora @palomaSnchez y el Diputado @MarioZamoraG.\n\nHemos acordado que nuestro Defensor de México, Mario Zamora, sea quien encabece los esfuerzos del priismo sinaloense, preservando siempre la unidad del PRI.\n\nReconozco el profesionalismo, la madurez política, la valentía y el gran liderazgo de la Senadora Paloma Sánchez, una mujer de firmes convicciones, con un enorme compromiso con Sinaloa y una gran generosidad política. Mi reconocimiento y aprecio para ella y todo su equipo de trabajo.\n\nUn gran reconocimiento al PRI de Sinaloa por su trabajo, por fortalecer la unidad y por construir con inclusión, así como al Delegado del Comité Ejecutivo Nacional por su compromiso para impulsar este gran proyecto.\n\nMario es un sinaloense comprometido y leal a las familias de Sinaloa. Con él al frente, vamos a recorrer todo el estado, construyendo una gran alianza con la ciudadanía y con todas las fuerzas políticas dispuestas a defender Sinaloa.\n\nEl PRI recuperará Sinaloa y vamos a reconstruir el estado por el bien de todas y todos los sinaloenses.",
+      "original_en": "Nos hemos reunido con el @CDEPRISinaloa y con los defensores priistas, la Senadora @palomaSnchez y el Diputado @MarioZamoraG.\n\nHemos acordado que nuestro Defensor de México, Mario Zamora, sea quien encabece los esfuerzos del priismo sinaloense, preservando siempre la unidad del PRI.\n\nReconozco el profesionalismo, la madurez política, la valentía y el gran liderazgo de la Senadora Paloma Sánchez, una mujer de firmes convicciones, con un enorme compromiso con Sinaloa y una gran generosidad política. Mi reconocimiento y aprecio para ella y todo su equipo de trabajo.\n\nUn gran reconocimiento al PRI de Sinaloa por su trabajo, por fortalecer la unidad y por construir con inclusión, así como al Delegado del Comité Ejecutivo Nacional por su compromiso para impulsar este gran proyecto.\n\nMario es un sinaloense comprometido y leal a las familias de Sinaloa. Con él al frente, vamos a recorrer todo el estado, construyendo una gran alianza con la ciudadanía y con todas las fuerzas políticas dispuestas a defender Sinaloa.\n\nEl PRI recuperará Sinaloa y vamos a reconstruir el estado por el bien de todas y todos los sinaloenses.",
+      "views": 31425,
+      "views_label": "31,425",
+      "likes": 402,
+      "reposts": 152,
+      "replies": 68,
+      "quotes": 22,
+      "bookmarks": 8,
+      "url": "https://x.com/alitomorenoc/status/2133321088541016278",
+      "status_url": "https://x.com/alitomorenoc/status/2133321088541016278",
+      "created_local": "2026-12-16 15:59",
+      "created_at": "2026-12-16T21:59:17.000Z",
+      "posted_at": "2026-12-16T21:59:17.000Z",
+      "lang": "es",
+      "media": [
+        "photo"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "top10_rank": 9,
+      "category": "Economía y empleo"
+    },
+    {
+      "id": "2133340150034051555",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 105564,
+      "text": "Ellos decidieron que el voto opositor valga la mitad y darle la espalda a millones de mexicanos.\n\n¡Pero esta lucha no termina aquí! En @AccionNacional seguiremos en las calles, alzaremos la voz y defenderemos la democracia hasta las últimas consecuencias.\n\nNo vamos a permitir que pisoteen la voluntad de los mexicanos.\n\n#NoAlFraudeElectoral",
+      "original_en": "Ellos decidieron que el voto opositor valga la mitad y darle la espalda a millones de mexicanos.\n\n¡Pero esta lucha no termina aquí! En @AccionNacional seguiremos en las calles, alzaremos la voz y defenderemos la democracia hasta las últimas consecuencias.\n\nNo vamos a permitir que pisoteen la voluntad de los mexicanos.\n\n#NoAlFraudeElectoral",
+      "views": 24881,
+      "views_label": "24,881",
+      "likes": 623,
+      "reposts": 296,
+      "replies": 129,
+      "quotes": 9,
+      "bookmarks": 10,
+      "url": "https://x.com/JorgeRoHe/status/2133340150034051555",
+      "status_url": "https://x.com/JorgeRoHe/status/2133340150034051555",
+      "created_local": "2026-12-16 17:15",
+      "created_at": "2026-12-16T23:15:01.000Z",
+      "posted_at": "2026-12-16T23:15:01.000Z",
+      "lang": "es",
+      "media": [
+        "photo",
+        "photo",
+        "photo",
+        "photo"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "top10_rank": 10,
+      "category": "Elecciones e INE"
+    },
+    {
+      "id": "2133306181976236199",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 105564,
+      "text": "¡No permitiremos que quienes consumaron el fraude electoral ahora pretendan darle legitimidad!\n\nLa decisión del @TEPJF_informa no nos detiene. En @AccionNacional seguiremos en las calles y en todas las instancias, defendiendo el voto de los mexicanos, exigiendo una representación justa y levantando la voz por nuestra democracia.\n\n¡No daremos ni un paso atrás! La lucha apenas comienza.\n\n#NoAlFraudeElectoral",
+      "original_en": "¡No permitiremos que quienes consumaron el fraude electoral ahora pretendan darle legitimidad!\n\nLa decisión del @TEPJF_informa no nos detiene. En @AccionNacional seguiremos en las calles y en todas las instancias, defendiendo el voto de los mexicanos, exigiendo una representación justa y levantando la voz por nuestra democracia.\n\n¡No daremos ni un paso atrás! La lucha apenas comienza.\n\n#NoAlFraudeElectoral",
+      "views": 22969,
+      "views_label": "22,969",
+      "likes": 585,
+      "reposts": 268,
+      "replies": 268,
+      "quotes": 14,
+      "bookmarks": 5,
+      "url": "https://x.com/JorgeRoHe/status/2133306181976236199",
+      "status_url": "https://x.com/JorgeRoHe/status/2133306181976236199",
+      "created_local": "2026-12-16 15:00",
+      "created_at": "2026-12-16T21:00:03.000Z",
+      "posted_at": "2026-12-16T21:00:03.000Z",
+      "lang": "es",
+      "media": [
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "category": "Elecciones e INE"
+    },
+    {
+      "id": "2133433198331986063",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2238473,
+      "text": "Los MoreNarcos al servicio de Brugada; Igual que siempre... Ineptos, Corruptos y Mentirosos. https://t.co/BwOHPogux2",
+      "original_en": "Los MoreNarcos al servicio de Brugada; Igual que siempre... Ineptos, Corruptos y Mentirosos. https://t.co/BwOHPogux2",
+      "views": 22063,
+      "views_label": "22,063",
+      "likes": 779,
+      "reposts": 182,
+      "replies": 23,
+      "quotes": 1,
+      "bookmarks": 4,
+      "url": "https://x.com/RicardoBSalinas/status/2133433198331986063",
+      "status_url": "https://x.com/RicardoBSalinas/status/2133433198331986063",
+      "created_local": "2026-12-16 23:24",
+      "created_at": "2026-12-17T05:24:46.000Z",
+      "posted_at": "2026-12-17T05:24:46.000Z",
+      "lang": null,
       "media": [],
       "star": true,
       "highlight": true,
       "quote": true,
-      "top10_rank": 7,
-      "category": "Otros"
+      "category": "Seguridad"
+    },
+    {
+      "id": "2133339598931558639",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 105564,
+      "text": "El voto de cada mexicano debe valer lo mismo, sin importar si está a favor o en contra del gobierno.\n\n@AccionNacional alza la voz y exige que se respete la representación democrática de millones de ciudadanos. No es justo que los votos de quienes no apoyan a Morena terminen valiendo menos que los del partido en el poder, como hoy avaló el @TEPJF_informa.\n\n¡La democracia exige igualdad, no privilegios!\n\n#RepudioTotalAlFraudeElectoral",
+      "original_en": "El voto de cada mexicano debe valer lo mismo, sin importar si está a favor o en contra del gobierno.\n\n@AccionNacional alza la voz y exige que se respete la representación democrática de millones de ciudadanos. No es justo que los votos de quienes no apoyan a Morena terminen valiendo menos que los del partido en el poder, como hoy avaló el @TEPJF_informa.\n\n¡La democracia exige igualdad, no privilegios!\n\n#RepudioTotalAlFraudeElectoral",
+      "views": 21561,
+      "views_label": "21,561",
+      "likes": 439,
+      "reposts": 193,
+      "replies": 184,
+      "quotes": 7,
+      "bookmarks": 4,
+      "url": "https://x.com/JorgeRoHe/status/2133339598931558639",
+      "status_url": "https://x.com/JorgeRoHe/status/2133339598931558639",
+      "created_local": "2026-12-16 17:12",
+      "created_at": "2026-12-16T23:12:50.000Z",
+      "posted_at": "2026-12-16T23:12:50.000Z",
+      "lang": "es",
+      "media": [
+        "video"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "category": "Elecciones e INE"
     },
     {
       "id": "2133276659461591476",
@@ -266,21 +462,21 @@
       "display_name": "Jorge Romero Herrera",
       "name": "Jorge Romero Herrera",
       "followers": 105564,
-      "text": "En @AccionNacional vamos a seguir en las calles, alzando la voz y defendiendo la democracia. Seguiremos exigiendo que se respete la voluntad de los mexicanos.\n\nEsperamos que los magistrados estén a la altura de su responsabilidad y que en el Tribunal Electoral prevalezca la https://t.co/hrowTIvIvE",
-      "original_en": "En @AccionNacional vamos a seguir en las calles, alzando la voz y defendiendo la democracia. Seguiremos exigiendo que se respete la voluntad de los mexicanos.\n\nEsperamos que los magistrados estén a la altura de su responsabilidad y que en el Tribunal Electoral prevalezca la https://t.co/hrowTIvIvE",
-      "views": 20692,
-      "views_label": "20,692",
-      "likes": 339,
-      "reposts": 135,
-      "replies": 56,
-      "quotes": 2,
-      "bookmarks": 1,
+      "text": "En @AccionNacional vamos a seguir en las calles, alzando la voz y defendiendo la democracia. Seguiremos exigiendo que se respete la voluntad de los mexicanos.\n\nEsperamos que los magistrados estén a la altura de su responsabilidad y que en el Tribunal Electoral prevalezca la democracia.\n\n¡No daremos ni un paso atrás! #NoAlFraudeElectoral",
+      "original_en": "En @AccionNacional vamos a seguir en las calles, alzando la voz y defendiendo la democracia. Seguiremos exigiendo que se respete la voluntad de los mexicanos.\n\nEsperamos que los magistrados estén a la altura de su responsabilidad y que en el Tribunal Electoral prevalezca la democracia.\n\n¡No daremos ni un paso atrás! #NoAlFraudeElectoral",
+      "views": 21376,
+      "views_label": "21,376",
+      "likes": 374,
+      "reposts": 154,
+      "replies": 131,
+      "quotes": 3,
+      "bookmarks": 3,
       "url": "https://x.com/JorgeRoHe/status/2133276659461591476",
       "status_url": "https://x.com/JorgeRoHe/status/2133276659461591476",
       "created_local": "2026-12-16 13:02",
       "created_at": "2026-12-16T19:02:44.000Z",
       "posted_at": "2026-12-16T19:02:44.000Z",
-      "lang": null,
+      "lang": "es",
       "media": [
         "photo",
         "photo",
@@ -291,7 +487,33 @@
       "star": true,
       "highlight": true,
       "quote": false,
-      "top10_rank": 8,
+      "category": "Elecciones e INE"
+    },
+    {
+      "id": "2133267401949294934",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 105564,
+      "text": "🔵 #EnVivo | Posicionamiento ante los medios de comunicación desde las inmediaciones del Tribunal Electoral, en el marco de la votación sobre la sobrerrepresentación legislativa.\n\n#NoALaSobrerrepresentación\n#DefendamosMéxico https://t.co/jRuflpWcQv",
+      "original_en": "🔵 #EnVivo | Posicionamiento ante los medios de comunicación desde las inmediaciones del Tribunal Electoral, en el marco de la votación sobre la sobrerrepresentación legislativa.\n\n#NoALaSobrerrepresentación\n#DefendamosMéxico https://t.co/jRuflpWcQv",
+      "views": 21217,
+      "views_label": "21,217",
+      "likes": 415,
+      "reposts": 190,
+      "replies": 103,
+      "quotes": 4,
+      "bookmarks": 4,
+      "url": "https://x.com/JorgeRoHe/status/2133267401949294934",
+      "status_url": "https://x.com/JorgeRoHe/status/2133267401949294934",
+      "created_local": "2026-12-16 12:25",
+      "created_at": "2026-12-16T18:25:57.000Z",
+      "posted_at": "2026-12-16T18:25:57.000Z",
+      "lang": "es",
+      "media": [],
+      "star": true,
+      "highlight": true,
+      "quote": false,
       "category": "Elecciones e INE"
     },
     {
@@ -302,10 +524,10 @@
       "followers": 105564,
       "text": "https://t.co/f6RCAsFZUh",
       "original_en": "https://t.co/f6RCAsFZUh",
-      "views": 20583,
-      "views_label": "20,583",
-      "likes": 296,
-      "reposts": 99,
+      "views": 20872,
+      "views_label": "20,872",
+      "likes": 305,
+      "reposts": 104,
       "replies": 8,
       "quotes": 2,
       "bookmarks": 2,
@@ -314,70 +536,39 @@
       "created_local": "2026-12-16 12:41",
       "created_at": "2026-12-16T18:41:16.000Z",
       "posted_at": "2026-12-16T18:41:16.000Z",
-      "lang": null,
+      "lang": "zxx",
       "media": [],
       "star": true,
       "highlight": true,
       "quote": false,
-      "top10_rank": 9,
       "category": "Otros"
     },
     {
-      "id": "2133267401949294934",
+      "id": "2133294598147752183",
       "handle": "@JorgeRoHe",
       "display_name": "Jorge Romero Herrera",
       "name": "Jorge Romero Herrera",
       "followers": 105564,
-      "text": "🔵 #EnVivo | Posicionamiento ante los medios de comunicación desde las inmediaciones del Tribunal Electoral, en el marco de la votación sobre la sobrerrepresentación legislativa.\n\n#NoALaSobrerrepresentación\n#DefendamosMéxico https://t.co/jRuflpWcQv",
-      "original_en": "🔵 #EnVivo | Posicionamiento ante los medios de comunicación desde las inmediaciones del Tribunal Electoral, en el marco de la votación sobre la sobrerrepresentación legislativa.\n\n#NoALaSobrerrepresentación\n#DefendamosMéxico https://t.co/jRuflpWcQv",
-      "views": 20016,
-      "views_label": "20,016",
-      "likes": 364,
-      "reposts": 167,
-      "replies": 48,
-      "quotes": 3,
-      "bookmarks": 1,
-      "url": "https://x.com/JorgeRoHe/status/2133267401949294934",
-      "status_url": "https://x.com/JorgeRoHe/status/2133267401949294934",
-      "created_local": "2026-12-16 12:25",
-      "created_at": "2026-12-16T18:25:57.000Z",
-      "posted_at": "2026-12-16T18:25:57.000Z",
-      "lang": null,
+      "text": "🔵#EnVivo | Posicionamiento ante la resolución del Tribunal Electoral sobre la impugnación en materia de sobrerrepresentación legislativa.\n\n¡Seguiremos alzando la voz en defensa de la democracia y del voto ciudadano!\n\n#NoALaSobrerrepresentación https://t.co/vHhqPWDsSh",
+      "original_en": "🔵#EnVivo | Posicionamiento ante la resolución del Tribunal Electoral sobre la impugnación en materia de sobrerrepresentación legislativa.\n\n¡Seguiremos alzando la voz en defensa de la democracia y del voto ciudadano!\n\n#NoALaSobrerrepresentación https://t.co/vHhqPWDsSh",
+      "views": 19811,
+      "views_label": "19,811",
+      "likes": 411,
+      "reposts": 190,
+      "replies": 98,
+      "quotes": 5,
+      "bookmarks": 3,
+      "url": "https://x.com/JorgeRoHe/status/2133294598147752183",
+      "status_url": "https://x.com/JorgeRoHe/status/2133294598147752183",
+      "created_local": "2026-12-16 14:14",
+      "created_at": "2026-12-16T20:14:01.000Z",
+      "posted_at": "2026-12-16T20:14:01.000Z",
+      "lang": "es",
       "media": [],
       "star": true,
       "highlight": true,
       "quote": false,
-      "top10_rank": 10,
       "category": "Elecciones e INE"
-    },
-    {
-      "id": "2133306537779339269",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2238473,
-      "text": "Y además 😎… https://t.co/5a5HDBzN2n",
-      "original_en": "Y además 😎… https://t.co/5a5HDBzN2n",
-      "views": 19297,
-      "views_label": "19,297",
-      "likes": 519,
-      "reposts": 44,
-      "replies": 26,
-      "quotes": 0,
-      "bookmarks": 9,
-      "url": "https://x.com/RicardoBSalinas/status/2133306537779339269",
-      "status_url": "https://x.com/RicardoBSalinas/status/2133306537779339269",
-      "created_local": "2026-12-16 15:01",
-      "created_at": "2026-12-16T21:01:28.000Z",
-      "posted_at": "2026-12-16T21:01:28.000Z",
-      "lang": "es",
-      "media": [
-        "photo"
-      ],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "category": "Otros"
     },
     {
       "id": "2133219788520366588",
@@ -387,10 +578,10 @@
       "followers": 105564,
       "text": "Propusimos que puedas deducir todos tus gastos médicos, dentales y escolares con factura, porque tu dinero debe rendir más. \n\nEn @AccionNacional impulsamos #SolucionesParaMéxico. https://t.co/3ZH4zD2wdY",
       "original_en": "Propusimos que puedas deducir todos tus gastos médicos, dentales y escolares con factura, porque tu dinero debe rendir más. \n\nEn @AccionNacional impulsamos #SolucionesParaMéxico. https://t.co/3ZH4zD2wdY",
-      "views": 19238,
-      "views_label": "19,238",
-      "likes": 302,
-      "reposts": 97,
+      "views": 19358,
+      "views_label": "19,358",
+      "likes": 305,
+      "reposts": 99,
       "replies": 7,
       "quotes": 0,
       "bookmarks": 1,
@@ -399,22 +590,13 @@
       "created_local": "2026-12-16 09:16",
       "created_at": "2026-12-16T15:16:45.000Z",
       "posted_at": "2026-12-16T15:16:45.000Z",
-      "lang": null,
+      "lang": "es",
       "media": [
         "photo"
       ],
       "star": true,
       "highlight": true,
       "quote": false,
-      "draft_en": "Tu dinero debe rendir más. Cada peso que se queda en tu bolsillo es una consulta, una colegiatura o un negocio que crece. Cuando a las familias les va bien, a México le va bien. 💪🇲🇽",
-      "video_tip": "Video vertical de 10 s: una cartera que se abre, una mochila escolar, una receta médica y una tienda de barrio encendiendo la luz. Rótulos \"Tu dinero\" · \"Tu familia\" · \"Tu futuro\". Sin cifras de impuestos ni logos de partidos.",
-      "draft_keywords": [
-        "negocios",
-        "trabajo",
-        "familias",
-        "emprender",
-        "libertad"
-      ],
       "category": "Economía y empleo"
     },
     {
@@ -425,11 +607,11 @@
       "followers": 105564,
       "text": "Vamos rumbo al Tribunal Electoral para seguir alzando la voz y exigiendo #NoAlFraudeElectoral.\n\nEstaremos atentos a la sesión. En @AccionNacional no vamos a dar ni un paso atrás: defender la democracia y la voluntad de los mexicanos es una convicción irrenunciable. https://t.co/Qag8w3i5NH",
       "original_en": "Vamos rumbo al Tribunal Electoral para seguir alzando la voz y exigiendo #NoAlFraudeElectoral.\n\nEstaremos atentos a la sesión. En @AccionNacional no vamos a dar ni un paso atrás: defender la democracia y la voluntad de los mexicanos es una convicción irrenunciable. https://t.co/Qag8w3i5NH",
-      "views": 18858,
-      "views_label": "18,858",
-      "likes": 369,
-      "reposts": 131,
-      "replies": 42,
+      "views": 19336,
+      "views_label": "19,336",
+      "likes": 387,
+      "reposts": 137,
+      "replies": 86,
       "quotes": 0,
       "bookmarks": 1,
       "url": "https://x.com/JorgeRoHe/status/2133272852577046619",
@@ -437,7 +619,7 @@
       "created_local": "2026-12-16 12:47",
       "created_at": "2026-12-16T18:47:37.000Z",
       "posted_at": "2026-12-16T18:47:37.000Z",
-      "lang": null,
+      "lang": "es",
       "media": [
         "photo",
         "photo"
@@ -448,65 +630,31 @@
       "category": "Elecciones e INE"
     },
     {
-      "id": "2133306181976236199",
+      "id": "2133339357876826349",
       "handle": "@JorgeRoHe",
       "display_name": "Jorge Romero Herrera",
       "name": "Jorge Romero Herrera",
       "followers": 105564,
-      "text": "¡No permitiremos que quienes consumaron el fraude electoral ahora pretendan darle legitimidad!\n\nLa decisión del @TEPJF_informa no nos detiene. En @AccionNacional seguiremos en las calles y en todas las instancias, defendiendo el voto de los mexicanos, exigiendo una representación https://t.co/X3qcRNmXe0",
-      "original_en": "¡No permitiremos que quienes consumaron el fraude electoral ahora pretendan darle legitimidad!\n\nLa decisión del @TEPJF_informa no nos detiene. En @AccionNacional seguiremos en las calles y en todas las instancias, defendiendo el voto de los mexicanos, exigiendo una representación https://t.co/X3qcRNmXe0",
-      "views": 18708,
-      "views_label": "18,708",
-      "likes": 417,
-      "reposts": 165,
-      "replies": 90,
-      "quotes": 5,
-      "bookmarks": 3,
-      "url": "https://x.com/JorgeRoHe/status/2133306181976236199",
-      "status_url": "https://x.com/JorgeRoHe/status/2133306181976236199",
-      "created_local": "2026-12-16 15:00",
-      "created_at": "2026-12-16T21:00:03.000Z",
-      "posted_at": "2026-12-16T21:00:03.000Z",
-      "lang": null,
-      "media": [
-        "photo",
-        "photo",
-        "photo",
-        "photo",
-        "photo",
-        "photo"
-      ],
-      "star": true,
-      "highlight": true,
-      "quote": false,
-      "category": "Elecciones e INE"
-    },
-    {
-      "id": "2133294598147752183",
-      "handle": "@JorgeRoHe",
-      "display_name": "Jorge Romero Herrera",
-      "name": "Jorge Romero Herrera",
-      "followers": 105564,
-      "text": "🔵#EnVivo | Posicionamiento ante la resolución del Tribunal Electoral sobre la impugnación en materia de sobrerrepresentación legislativa.\n\n¡Seguiremos alzando la voz en defensa de la democracia y del voto ciudadano!\n\n#NoALaSobrerrepresentación https://t.co/vHhqPWDsSh",
-      "original_en": "🔵#EnVivo | Posicionamiento ante la resolución del Tribunal Electoral sobre la impugnación en materia de sobrerrepresentación legislativa.\n\n¡Seguiremos alzando la voz en defensa de la democracia y del voto ciudadano!\n\n#NoALaSobrerrepresentación https://t.co/vHhqPWDsSh",
-      "views": 18110,
-      "views_label": "18,110",
-      "likes": 358,
-      "reposts": 153,
-      "replies": 33,
-      "quotes": 2,
-      "bookmarks": 2,
-      "url": "https://x.com/JorgeRoHe/status/2133294598147752183",
-      "status_url": "https://x.com/JorgeRoHe/status/2133294598147752183",
-      "created_local": "2026-12-16 14:14",
-      "created_at": "2026-12-16T20:14:01.000Z",
-      "posted_at": "2026-12-16T20:14:01.000Z",
-      "lang": null,
+      "text": "👊🏼👊🏼🙏🏼 https://t.co/wPKq8bDqj3",
+      "original_en": "👊🏼👊🏼🙏🏼 https://t.co/wPKq8bDqj3",
+      "views": 18237,
+      "views_label": "18,237",
+      "likes": 332,
+      "reposts": 114,
+      "replies": 47,
+      "quotes": 1,
+      "bookmarks": 0,
+      "url": "https://x.com/JorgeRoHe/status/2133339357876826349",
+      "status_url": "https://x.com/JorgeRoHe/status/2133339357876826349",
+      "created_local": "2026-12-16 17:11",
+      "created_at": "2026-12-16T23:11:53.000Z",
+      "posted_at": "2026-12-16T23:11:53.000Z",
+      "lang": "art",
       "media": [],
       "star": true,
       "highlight": true,
-      "quote": false,
-      "category": "Elecciones e INE"
+      "quote": true,
+      "category": "Otros"
     },
     {
       "id": "2133278142261600505",
@@ -516,24 +664,53 @@
       "followers": 105564,
       "text": "https://t.co/eWtZNNED8t",
       "original_en": "https://t.co/eWtZNNED8t",
-      "views": 17383,
-      "views_label": "17,383",
-      "likes": 303,
-      "reposts": 103,
-      "replies": 13,
+      "views": 17643,
+      "views_label": "17,643",
+      "likes": 310,
+      "reposts": 105,
+      "replies": 14,
       "quotes": 0,
-      "bookmarks": 1,
+      "bookmarks": 2,
       "url": "https://x.com/JorgeRoHe/status/2133278142261600505",
       "status_url": "https://x.com/JorgeRoHe/status/2133278142261600505",
       "created_local": "2026-12-16 13:08",
       "created_at": "2026-12-16T19:08:38.000Z",
       "posted_at": "2026-12-16T19:08:38.000Z",
-      "lang": null,
+      "lang": "zxx",
       "media": [],
       "star": true,
       "highlight": true,
       "quote": false,
       "category": "Otros"
+    },
+    {
+      "id": "2133341744552882634",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 105564,
+      "text": "En una democracia, ningún voto debe valer más que otro. La voluntad de los mexicanos debe respetarse por igual, sin otorgar ventajas al partido en el poder.\n\n@AccionNacional exige que se respete la representación de millones de ciudadanos. Lo que hoy avaló el @TEPJF_informa profundiza la desigualdad: los votos de quienes están en contra de Morena terminan valiendo menos que los de quienes lo respaldan. A eso se le llama fraude electoral.\n\n#RepudioTotalAlFraudeElectoral",
+      "original_en": "En una democracia, ningún voto debe valer más que otro. La voluntad de los mexicanos debe respetarse por igual, sin otorgar ventajas al partido en el poder.\n\n@AccionNacional exige que se respete la representación de millones de ciudadanos. Lo que hoy avaló el @TEPJF_informa profundiza la desigualdad: los votos de quienes están en contra de Morena terminan valiendo menos que los de quienes lo respaldan. A eso se le llama fraude electoral.\n\n#RepudioTotalAlFraudeElectoral",
+      "views": 17621,
+      "views_label": "17,621",
+      "likes": 315,
+      "reposts": 152,
+      "replies": 53,
+      "quotes": 4,
+      "bookmarks": 2,
+      "url": "https://x.com/JorgeRoHe/status/2133341744552882634",
+      "status_url": "https://x.com/JorgeRoHe/status/2133341744552882634",
+      "created_local": "2026-12-16 17:21",
+      "created_at": "2026-12-16T23:21:22.000Z",
+      "posted_at": "2026-12-16T23:21:22.000Z",
+      "lang": "es",
+      "media": [
+        "video"
+      ],
+      "star": true,
+      "highlight": true,
+      "quote": false,
+      "category": "Elecciones e INE"
     },
     {
       "id": "2133282695614763226",
@@ -543,10 +720,10 @@
       "followers": 105564,
       "text": "https://t.co/cWhazwLyza",
       "original_en": "https://t.co/cWhazwLyza",
-      "views": 14640,
-      "views_label": "14,640",
-      "likes": 295,
-      "reposts": 87,
+      "views": 14860,
+      "views_label": "14,860",
+      "likes": 301,
+      "reposts": 90,
       "replies": 5,
       "quotes": 1,
       "bookmarks": 2,
@@ -555,7 +732,7 @@
       "created_local": "2026-12-16 13:26",
       "created_at": "2026-12-16T19:26:43.000Z",
       "posted_at": "2026-12-16T19:26:43.000Z",
-      "lang": null,
+      "lang": "zxx",
       "media": [],
       "star": true,
       "highlight": true,
@@ -563,33 +740,33 @@
       "category": "Otros"
     },
     {
-      "id": "2133063386774765765",
-      "handle": "@m_ebrard",
-      "display_name": "Marcelo Ebrard C.",
-      "name": "Marcelo Ebrard C.",
-      "followers": 2709527,
-      "text": "Con Michael M. Crow ( Arizona State University ) sobre la excepcionalidad norteamericana y cómo fortalecer el vínculo entre México y la inversión en semiconductores en Arizona https://t.co/Yg7Nhfshc3",
-      "original_en": "Con Michael M. Crow ( Arizona State University ) sobre la excepcionalidad norteamericana y cómo fortalecer el vínculo entre México y la inversión en semiconductores en Arizona https://t.co/Yg7Nhfshc3",
-      "views": 10878,
-      "views_label": "10,878",
-      "likes": 271,
-      "reposts": 80,
-      "replies": 7,
-      "quotes": 7,
-      "bookmarks": 7,
-      "url": "https://x.com/m_ebrard/status/2133063386774765765",
-      "status_url": "https://x.com/m_ebrard/status/2133063386774765765",
-      "created_local": "2026-12-15 22:55",
-      "created_at": "2026-12-16T04:55:16.000Z",
-      "posted_at": "2026-12-16T04:55:16.000Z",
-      "lang": null,
+      "id": "2133389742431428631",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 105564,
+      "text": "¡La defensa de la democracia sigue en las calles!\n\nNo vamos a aceptar que quienes consumaron el fraude electoral decidan que el voto opositor valga la mitad. En @AccionNacional seguiremos alzando la voz y defendiendo la voluntad de millones de mexicanos.\n\n#NoAlFraudeElectoral https://t.co/UW1BTcmU9l",
+      "original_en": "¡La defensa de la democracia sigue en las calles!\n\nNo vamos a aceptar que quienes consumaron el fraude electoral decidan que el voto opositor valga la mitad. En @AccionNacional seguiremos alzando la voz y defendiendo la voluntad de millones de mexicanos.\n\n#NoAlFraudeElectoral https://t.co/UW1BTcmU9l",
+      "views": 14561,
+      "views_label": "14,561",
+      "likes": 344,
+      "reposts": 134,
+      "replies": 45,
+      "quotes": 2,
+      "bookmarks": 0,
+      "url": "https://x.com/JorgeRoHe/status/2133389742431428631",
+      "status_url": "https://x.com/JorgeRoHe/status/2133389742431428631",
+      "created_local": "2026-12-16 20:32",
+      "created_at": "2026-12-17T02:32:05.000Z",
+      "posted_at": "2026-12-17T02:32:05.000Z",
+      "lang": "es",
       "media": [
-        "photo"
+        "video"
       ],
       "star": true,
       "highlight": true,
       "quote": false,
-      "category": "Economía y empleo"
+      "category": "Elecciones e INE"
     },
     {
       "id": "2133246696209387583",
@@ -599,13 +776,13 @@
       "followers": 2709527,
       "text": "México sembrando futuro económico en Arizona https://t.co/VwVEh0NJiH",
       "original_en": "México sembrando futuro económico en Arizona https://t.co/VwVEh0NJiH",
-      "views": 9208,
-      "views_label": "9,208",
-      "likes": 296,
-      "reposts": 77,
-      "replies": 5,
-      "quotes": 5,
-      "bookmarks": 4,
+      "views": 14220,
+      "views_label": "14,220",
+      "likes": 534,
+      "reposts": 135,
+      "replies": 16,
+      "quotes": 7,
+      "bookmarks": 9,
       "url": "https://x.com/m_ebrard/status/2133246696209387583",
       "status_url": "https://x.com/m_ebrard/status/2133246696209387583",
       "created_local": "2026-12-16 11:03",
@@ -615,68 +792,117 @@
       "media": [
         "video"
       ],
-      "star": false,
-      "highlight": false,
+      "star": true,
+      "highlight": true,
       "quote": false,
       "category": "Otros"
     },
     {
-      "id": "2133043910939123805",
-      "handle": "@alitomorenoc",
-      "display_name": "Alejandro Moreno",
-      "name": "Alejandro Moreno",
-      "followers": 242203,
-      "text": "Hoy llevamos a cabo la sesión de instalación y la primera sesión ordinaria de la Comisión Política Permanente del @PRI_Nacional, en la que aprobamos el convenio de coalición con @AccionNacional y las plataformas electorales rumbo a las elecciones de 2027.\n\nEstamos respondiendo al llamado de la ciudadanía de sumar fuerzas y construir un gran bloque opositor para recuperar la seguridad, garantizar servicios de salud de calidad, fortalecer la economía y generar más oportunidades para las familias mexicanas. ¡Estamos unidos, tenemos rumbo y vamos a ganar!",
-      "original_en": "Hoy llevamos a cabo la sesión de instalación y la primera sesión ordinaria de la Comisión Política Permanente del @PRI_Nacional, en la que aprobamos el convenio de coalición con @AccionNacional y las plataformas electorales rumbo a las elecciones de 2027.\n\nEstamos respondiendo al llamado de la ciudadanía de sumar fuerzas y construir un gran bloque opositor para recuperar la seguridad, garantizar servicios de salud de calidad, fortalecer la economía y generar más oportunidades para las familias mexicanas. ¡Estamos unidos, tenemos rumbo y vamos a ganar!",
-      "views": 8981,
-      "views_label": "8,981",
-      "likes": 327,
-      "reposts": 159,
-      "replies": 54,
-      "quotes": 10,
-      "bookmarks": 1,
-      "url": "https://x.com/alitomorenoc/status/2133043910939123805",
-      "status_url": "https://x.com/alitomorenoc/status/2133043910939123805",
-      "created_local": "2026-12-15 21:37",
-      "created_at": "2026-12-16T03:37:53.000Z",
-      "posted_at": "2026-12-16T03:37:53.000Z",
+      "id": "2133334588407632103",
+      "handle": "@LillyTellez",
+      "display_name": "Lilly Téllez",
+      "name": "Lilly Téllez",
+      "followers": 1128795,
+      "text": "😍 https://t.co/FmHkt2ytyM",
+      "original_en": "😍 https://t.co/FmHkt2ytyM",
+      "views": 13532,
+      "views_label": "13,532",
+      "likes": 388,
+      "reposts": 36,
+      "replies": 8,
+      "quotes": 2,
+      "bookmarks": 7,
+      "url": "https://x.com/LillyTellez/status/2133334588407632103",
+      "status_url": "https://x.com/LillyTellez/status/2133334588407632103",
+      "created_local": "2026-12-16 16:52",
+      "created_at": "2026-12-16T22:52:55.000Z",
+      "posted_at": "2026-12-16T22:52:55.000Z",
+      "lang": null,
+      "media": [],
+      "star": true,
+      "highlight": true,
+      "quote": true,
+      "category": "Otros"
+    },
+    {
+      "id": "2133356333495722305",
+      "handle": "@acostanaranjo",
+      "display_name": "Guadalupe Acosta Naranjo",
+      "name": "Guadalupe Acosta Naranjo",
+      "followers": 188857,
+      "text": "EXIGIMOS JUSTICIA.\nALTO A LA IMPUNIDAD\nJUSTICIA PARA OSWALDO.\n\nEste martes por la noche fue asesinado nuestro compañero Oswaldo Castañeda Barrera, aspirante de SOMOS para el municipio Puente de Ixtlán Morelos.\n\nLo masacraron delante de su familia y amigos a la salida de un evento deportivo, tenía enormes posibilidades de ganar la elección, fue una ejecución política, es una tragedia.\n\nExigimos justicia, la presidenta de la república @Claudiashein, y la gobernadora de Morelos deben detener este clima de violencia y de impunidad que ellas propician y que lastima a la sociedad.\n\nNuestra solidaridad absoluta con su familia, amigos y compañeros. Lo que pasa en este país es de profunda tristeza, dolor e impotencia, en SOMOS seguiremos dando la batalla por recuperar nuestra democracia, la paz y la República, al costo que sea.",
+      "original_en": "EXIGIMOS JUSTICIA.\nALTO A LA IMPUNIDAD\nJUSTICIA PARA OSWALDO.\n\nEste martes por la noche fue asesinado nuestro compañero Oswaldo Castañeda Barrera, aspirante de SOMOS para el municipio Puente de Ixtlán Morelos.\n\nLo masacraron delante de su familia y amigos a la salida de un evento deportivo, tenía enormes posibilidades de ganar la elección, fue una ejecución política, es una tragedia.\n\nExigimos justicia, la presidenta de la república @Claudiashein, y la gobernadora de Morelos deben detener este clima de violencia y de impunidad que ellas propician y que lastima a la sociedad.\n\nNuestra solidaridad absoluta con su familia, amigos y compañeros. Lo que pasa en este país es de profunda tristeza, dolor e impotencia, en SOMOS seguiremos dando la batalla por recuperar nuestra democracia, la paz y la República, al costo que sea.",
+      "views": 12039,
+      "views_label": "12,039",
+      "likes": 943,
+      "reposts": 577,
+      "replies": 29,
+      "quotes": 13,
+      "bookmarks": 9,
+      "url": "https://x.com/acostanaranjo/status/2133356333495722305",
+      "status_url": "https://x.com/acostanaranjo/status/2133356333495722305",
+      "created_local": "2026-12-16 18:19",
+      "created_at": "2026-12-17T00:19:20.000Z",
+      "posted_at": "2026-12-17T00:19:20.000Z",
       "lang": "es",
       "media": [
-        "photo",
-        "photo",
-        "photo",
-        "photo",
-        "photo",
-        "photo"
+        "video"
       ],
-      "star": false,
-      "highlight": false,
+      "star": true,
+      "highlight": true,
       "quote": false,
       "category": "Elecciones e INE"
     },
     {
-      "id": "2133321088541016278",
+      "id": "2133407345497510156",
       "handle": "@alitomorenoc",
       "display_name": "Alejandro Moreno",
       "name": "Alejandro Moreno",
       "followers": 242203,
-      "text": "Nos hemos reunido con el @CDEPRISinaloa y con los defensores priistas, la Senadora @palomaSnchez y el Diputado @MarioZamoraG.\n\nHemos acordado que nuestro Defensor de México, Mario Zamora, sea quien encabece los esfuerzos del priismo sinaloense, preservando siempre la unidad del PRI.\n\nReconozco el profesionalismo, la madurez política, la valentía y el gran liderazgo de la Senadora Paloma Sánchez, una mujer de firmes convicciones, con un enorme compromiso con Sinaloa y una gran generosidad política. Mi reconocimiento y aprecio para ella y todo su equipo de trabajo.\n\nUn gran reconocimiento al PRI de Sinaloa por su trabajo, por fortalecer la unidad y por construir con inclusión, así como al Delegado del Comité Ejecutivo Nacional por su compromiso para impulsar este gran proyecto.\n\nMario es un sinaloense comprometido y leal a las familias de Sinaloa. Con él al frente, vamos a recorrer todo el estado, construyendo una gran alianza con la ciudadanía y con todas las fuerzas políticas dispuestas a defender Sinaloa.\n\nEl PRI recuperará Sinaloa y vamos a reconstruir el estado por el bien de todas y todos los sinaloenses.",
-      "original_en": "Nos hemos reunido con el @CDEPRISinaloa y con los defensores priistas, la Senadora @palomaSnchez y el Diputado @MarioZamoraG.\n\nHemos acordado que nuestro Defensor de México, Mario Zamora, sea quien encabece los esfuerzos del priismo sinaloense, preservando siempre la unidad del PRI.\n\nReconozco el profesionalismo, la madurez política, la valentía y el gran liderazgo de la Senadora Paloma Sánchez, una mujer de firmes convicciones, con un enorme compromiso con Sinaloa y una gran generosidad política. Mi reconocimiento y aprecio para ella y todo su equipo de trabajo.\n\nUn gran reconocimiento al PRI de Sinaloa por su trabajo, por fortalecer la unidad y por construir con inclusión, así como al Delegado del Comité Ejecutivo Nacional por su compromiso para impulsar este gran proyecto.\n\nMario es un sinaloense comprometido y leal a las familias de Sinaloa. Con él al frente, vamos a recorrer todo el estado, construyendo una gran alianza con la ciudadanía y con todas las fuerzas políticas dispuestas a defender Sinaloa.\n\nEl PRI recuperará Sinaloa y vamos a reconstruir el estado por el bien de todas y todos los sinaloenses.",
-      "views": 5095,
-      "views_label": "5,095",
-      "likes": 130,
-      "reposts": 70,
-      "replies": 22,
+      "text": "¡Extraordinario mensaje de mi amiga, la senadora @palomaSnchez! Una mujer valiente, íntegra, leal, generosa, congruente, de firmes convicciones y echada para adelante. Es ejemplo de una generación de priistas que entiende el valor de la palabra, el compromiso y la unidad.\n\nPaloma demuestra carácter, temple, madurez y una enorme grandeza política al poner por delante los intereses de Sinaloa. Una mujer que honra al PRI y que merece todo nuestro reconocimiento, admiración y respeto.\n\n¡Con esa convicción, esa unidad y esa fortaleza, vamos a cerrar filas con @MarioZamoraG, nuestro Defensor de Sinaloa, para construir juntos un mejor futuro para las familias sinaloenses!",
+      "original_en": "¡Extraordinario mensaje de mi amiga, la senadora @palomaSnchez! Una mujer valiente, íntegra, leal, generosa, congruente, de firmes convicciones y echada para adelante. Es ejemplo de una generación de priistas que entiende el valor de la palabra, el compromiso y la unidad.\n\nPaloma demuestra carácter, temple, madurez y una enorme grandeza política al poner por delante los intereses de Sinaloa. Una mujer que honra al PRI y que merece todo nuestro reconocimiento, admiración y respeto.\n\n¡Con esa convicción, esa unidad y esa fortaleza, vamos a cerrar filas con @MarioZamoraG, nuestro Defensor de Sinaloa, para construir juntos un mejor futuro para las familias sinaloenses!",
+      "views": 8956,
+      "views_label": "8,956",
+      "likes": 379,
+      "reposts": 140,
+      "replies": 66,
+      "quotes": 2,
+      "bookmarks": 8,
+      "url": "https://x.com/alitomorenoc/status/2133407345497510156",
+      "status_url": "https://x.com/alitomorenoc/status/2133407345497510156",
+      "created_local": "2026-12-16 21:42",
+      "created_at": "2026-12-17T03:42:02.000Z",
+      "posted_at": "2026-12-17T03:42:02.000Z",
+      "lang": "es",
+      "media": [],
+      "star": false,
+      "highlight": false,
+      "quote": true,
+      "category": "Gobierno y políticas públicas"
+    },
+    {
+      "id": "2133422747799695561",
+      "handle": "@m_ebrard",
+      "display_name": "Marcelo Ebrard C.",
+      "name": "Marcelo Ebrard C.",
+      "followers": 2709527,
+      "text": "La economía  mexicana abriéndose paso en Arizona https://t.co/Wl0wRtvHSd",
+      "original_en": "La economía  mexicana abriéndose paso en Arizona https://t.co/Wl0wRtvHSd",
+      "views": 7980,
+      "views_label": "7,980",
+      "likes": 196,
+      "reposts": 45,
+      "replies": 11,
       "quotes": 5,
       "bookmarks": 2,
-      "url": "https://x.com/alitomorenoc/status/2133321088541016278",
-      "status_url": "https://x.com/alitomorenoc/status/2133321088541016278",
-      "created_local": "2026-12-16 15:59",
-      "created_at": "2026-12-16T21:59:17.000Z",
-      "posted_at": "2026-12-16T21:59:17.000Z",
-      "lang": "es",
+      "url": "https://x.com/m_ebrard/status/2133422747799695561",
+      "status_url": "https://x.com/m_ebrard/status/2133422747799695561",
+      "created_local": "2026-12-16 22:43",
+      "created_at": "2026-12-17T04:43:14.000Z",
+      "posted_at": "2026-12-17T04:43:14.000Z",
+      "lang": null,
       "media": [
-        "photo"
+        "video"
       ],
       "star": false,
       "highlight": false,
@@ -684,7 +910,7 @@
       "category": "Economía y empleo"
     }
   ],
-  "hits_count": 21,
+  "hits_count": 29,
   "virals": [],
   "outsiders": [],
   "outsiders_count": 0,
@@ -694,59 +920,59 @@
       "name": "Samuel García",
       "display_name": "Samuel García",
       "hits": 3,
-      "total": 464209,
-      "views": 464209,
-      "best": 300121,
-      "best_url": "https://x.com/samuel_garcias/status/2133219724469178590",
+      "total": 1536412,
+      "views": 1536412,
+      "best": 962802,
+      "best_url": "https://x.com/samuel_garcias/status/2133369575672881662",
       "posts": 3,
       "rank": 1
-    },
-    {
-      "handle": "@JorgeRoHe",
-      "name": "Jorge Romero Herrera",
-      "display_name": "Jorge Romero Herrera",
-      "hits": 9,
-      "total": 168228,
-      "views": 168228,
-      "best": 20692,
-      "best_url": "https://x.com/JorgeRoHe/status/2133276659461591476",
-      "posts": 9,
-      "rank": 2
     },
     {
       "handle": "@RicardoBSalinas",
       "name": "Don Ricardo Salinas Pliego",
       "display_name": "Don Ricardo Salinas Pliego",
-      "hits": 2,
-      "total": 165908,
-      "views": 165908,
-      "best": 146611,
+      "hits": 3,
+      "total": 309123,
+      "views": 309123,
+      "best": 241741,
       "best_url": "https://x.com/RicardoBSalinas/status/2133267212706173415",
-      "posts": 2,
-      "rank": 3
+      "posts": 3,
+      "rank": 2
     },
     {
-      "handle": "@LillyTellez",
-      "name": "Lilly Téllez",
-      "display_name": "Lilly Téllez",
-      "hits": 2,
-      "total": 107373,
-      "views": 107373,
-      "best": 73988,
-      "best_url": "https://x.com/LillyTellez/status/2133001999625101774",
-      "posts": 2,
-      "rank": 4
+      "handle": "@JorgeRoHe",
+      "name": "Jorge Romero Herrera",
+      "display_name": "Jorge Romero Herrera",
+      "hits": 15,
+      "total": 306990,
+      "views": 306990,
+      "best": 32687,
+      "best_url": "https://x.com/JorgeRoHe/status/2133359906946535903",
+      "posts": 15,
+      "rank": 3
     },
     {
       "handle": "@Claudiashein",
       "name": "Claudia Sheinbaum Pardo",
       "display_name": "Claudia Sheinbaum Pardo",
-      "hits": 1,
-      "total": 55251,
-      "views": 55251,
-      "best": 55251,
+      "hits": 2,
+      "total": 108383,
+      "views": 108383,
+      "best": 71157,
       "best_url": "https://x.com/Claudiashein/status/2133195590531997808",
-      "posts": 1,
+      "posts": 2,
+      "rank": 4
+    },
+    {
+      "handle": "@alitomorenoc",
+      "name": "Alejandro Moreno",
+      "display_name": "Alejandro Moreno",
+      "hits": 2,
+      "total": 40381,
+      "views": 40381,
+      "best": 31425,
+      "best_url": "https://x.com/alitomorenoc/status/2133321088541016278",
+      "posts": 2,
       "rank": 5
     },
     {
@@ -754,192 +980,199 @@
       "name": "Marcelo Ebrard C.",
       "display_name": "Marcelo Ebrard C.",
       "hits": 2,
-      "total": 20086,
-      "views": 20086,
-      "best": 10878,
-      "best_url": "https://x.com/m_ebrard/status/2133063386774765765",
+      "total": 22200,
+      "views": 22200,
+      "best": 14220,
+      "best_url": "https://x.com/m_ebrard/status/2133246696209387583",
       "posts": 2,
       "rank": 6
     },
     {
-      "handle": "@alitomorenoc",
-      "name": "Alejandro Moreno",
-      "display_name": "Alejandro Moreno",
-      "hits": 2,
-      "total": 14076,
-      "views": 14076,
-      "best": 8981,
-      "best_url": "https://x.com/alitomorenoc/status/2133043910939123805",
-      "posts": 2,
+      "handle": "@LillyTellez",
+      "name": "Lilly Téllez",
+      "display_name": "Lilly Téllez",
+      "hits": 1,
+      "total": 13532,
+      "views": 13532,
+      "best": 13532,
+      "best_url": "https://x.com/LillyTellez/status/2133334588407632103",
+      "posts": 1,
       "rank": 7
+    },
+    {
+      "handle": "@acostanaranjo",
+      "name": "Guadalupe Acosta Naranjo",
+      "display_name": "Guadalupe Acosta Naranjo",
+      "hits": 1,
+      "total": 12039,
+      "views": 12039,
+      "best": 12039,
+      "best_url": "https://x.com/acostanaranjo/status/2133356333495722305",
+      "posts": 1,
+      "rank": 8
     }
   ],
   "you_rank": {
-    "rank": 3,
-    "of": 7,
+    "rank": 2,
+    "of": 8,
     "handle": "@RicardoBSalinas",
-    "hits": 2,
-    "total": 165908,
-    "best": 146611,
+    "hits": 3,
+    "total": 309123,
+    "best": 241741,
     "best_url": "https://x.com/RicardoBSalinas/status/2133267212706173415",
-    "best_views": 146611,
-    "total_views": 165908,
-    "rank_among_watchlist": 3,
-    "total_accounts": 7,
+    "best_views": 241741,
+    "total_views": 309123,
+    "rank_among_watchlist": 2,
+    "total_accounts": 8,
     "vs_5k": "done",
     "vs_10k": "done"
   },
   "no_hits": [
     {
       "handle": "@MaruCampos_G",
-      "reason": "2 post(s) original(es) en 24 h; máximo 550 vistas.",
-      "max_views": 550
+      "reason": "3 post(s) original(es) en 24 h; máximo 1,805 vistas.",
+      "max_views": 1805
     },
     {
       "handle": "@OHarfuch",
       "reason": "Sin posts originales en las últimas 24 h.",
       "max_views": 0
-    },
-    {
-      "handle": "@acostanaranjo",
-      "reason": "1 post(s) original(es) en 24 h; máximo 2,736 vistas.",
-      "max_views": 2736
     }
   ],
   "previous_day": {
-    "date": "2026-12-16 (corte 06:00)",
+    "date": "2026-12-16 (corte 17:00)",
     "hits_count": 21,
-    "total_views": 2895522
+    "total_views": 995131
   },
   "trend_input_only_posts": [],
   "trend_input_only": [],
   "drafts_top10": [
     {
-      "rank": 4,
-      "handle": "@LillyTellez",
-      "url": "https://x.com/LillyTellez/status/2133001999625101774",
-      "draft_en": "Lo que construyes con tu trabajo es tuyo. Tu casa, tu negocio, tu patrimonio. Respetar la propiedad es respetar el esfuerzo de millones de familias. Sin propiedad no hay libertad. 🏠🇲🇽",
-      "video_tip": "Video vertical de 10 s: manos entregando unas llaves, una fachada sencilla de casa y la cortina de un negocio que se abre al amanecer. Rótulos \"Tu esfuerzo\" · \"Tu patrimonio\" · \"Tu libertad\". Sin nombres, leyes ni partidos.",
+      "rank": 1,
+      "handle": "@samuel_garcias",
+      "url": "https://x.com/samuel_garcias/status/2133369575672881662",
+      "draft_en": "Cuando te cuestionan, explica con hechos. El trabajo bien hecho se defiende solo, y la confianza se gana dando la cara, con resultados en la mano y la frente en alto. Quien construye no tiene nada que esconder. 💼🇲🇽",
+      "video_tip": "Video vertical de 10 s: Ricardo a cámara, de frente, explica en una frase y señala una hoja o pizarrón con tres resultados concretos de su trabajo (sin cifras de terceros); rótulos \"Hechos\" · \"Resultados\" · \"Frente en alto\". La frase completa en el primer segundo; sin nombres, partidos ni referencias a casos.",
       "keywords": [
-        "libertad",
-        "propiedad",
-        "emprender",
-        "patrimonio",
-        "México"
+        "explicar",
+        "trabajo",
+        "resultados",
+        "confianza",
+        "frente en alto"
       ]
     },
     {
-      "rank": 6,
-      "handle": "@Claudiashein",
-      "url": "https://x.com/Claudiashein/status/2133195590531997808",
-      "draft_en": "La energía de México es su gente. El que se levanta temprano, abre su negocio y saca adelante a los suyos. Con luz, trabajo y libertad, no hay quien nos detenga. ⚡🇲🇽",
-      "video_tip": "Video vertical de 12 s con timelapse: una calle al amanecer, focos que se encienden en talleres, cocinas y tiendas, y gente iniciando su jornada. Cierre con el texto \"La energía de México es su gente\". Sin nombres, obras de gobierno ni cifras.",
+      "rank": 3,
+      "handle": "@RicardoBSalinas",
+      "url": "https://x.com/RicardoBSalinas/status/2133267212706173415",
+      "draft_en": "¿Adivinen qué? El que trabaja merece quedarse con el fruto de su esfuerzo. Menos carga sobre el trabajo, más dinero en el bolsillo de las familias y más libertad para salir adelante. 😎🇲🇽",
+      "video_tip": "Video vertical de 8 s: abrir con la misma foto o gesto de \"¿Adivinen qué?\" y revelar en el segundo 2 a un trabajador recibiendo su pago completo; rótulos \"Tu esfuerzo\" · \"Tu bolsillo\" · \"Tu libertad\". Mantener el gancho de misterio, pero resolverlo pronto; sin políticos ni cifras.",
       "keywords": [
+        "esfuerzo",
         "trabajo",
-        "liderazgo",
-        "futuro",
-        "negocios",
-        "México"
-      ]
-    },
-    {
-      "rank": null,
-      "handle": "@JorgeRoHe",
-      "url": "https://x.com/JorgeRoHe/status/2133219788520366588",
-      "draft_en": "Tu dinero debe rendir más. Cada peso que se queda en tu bolsillo es una consulta, una colegiatura o un negocio que crece. Cuando a las familias les va bien, a México le va bien. 💪🇲🇽",
-      "video_tip": "Video vertical de 10 s: una cartera que se abre, una mochila escolar, una receta médica y una tienda de barrio encendiendo la luz. Rótulos \"Tu dinero\" · \"Tu familia\" · \"Tu futuro\". Sin cifras de impuestos ni logos de partidos.",
-      "keywords": [
-        "negocios",
-        "trabajo",
-        "familias",
-        "emprender",
+        "bolsillo",
+        "impuestos",
         "libertad"
+      ]
+    },
+    {
+      "rank": 8,
+      "handle": "@JorgeRoHe",
+      "url": "https://x.com/JorgeRoHe/status/2133359906946535903",
+      "draft_en": "Crecer no es suerte: es constancia. Cada cliente que vuelve, cada empleo que se crea y cada negocio que abre es confianza ganada día a día. Así se construye un México más fuerte. 📈🇲🇽",
+      "video_tip": "Video vertical de 10 s: montaje de un negocio que crece, de un puesto pequeño a un local con clientes y empleados; rótulos \"Constancia\" · \"Confianza\" · \"Crecimiento\". Cierre con la frase completa en pantalla; sin partidos, encuestas ni logotipos políticos.",
+      "keywords": [
+        "crecer",
+        "confianza",
+        "constancia",
+        "emprender",
+        "equipo"
       ]
     }
   ],
   "last24h": {
-    "start": "2026-12-15T22:55:00Z",
-    "end": "2026-12-16T22:55:00Z"
+    "start": "2026-12-16T11:50:00Z",
+    "end": "2026-12-17T11:50:00Z"
   },
-  "virals_narrative": "Ventana: del 15 dic, 4:55 p.m. al 16 dic, 4:55 p.m. (hora del centro de México). 27 posts originales revisados (sin respuestas ni reposts) de las 10 cuentas; 21 superaron 5,000 vistas y 18 pasaron de 10,000; 4 ya estaban en el corte de hoy 6:00 a.m. (no se cuentan doble en semana/mes). Sin publicación arriba de 5,000: @MaruCampos_G (2 post(s) original(es) en 24 h; máximo 550 vistas.), @OHarfuch (Sin posts originales en las últimas 24 h.), @acostanaranjo (1 post(s) original(es) en 24 h; máximo 2,736 vistas.). Sin sección Rivales nueva (corrida de la tarde; se conserva la de la mañana).",
+  "virals_narrative": "Ventana: del 16 dic, 5:50 a.m. al 17 dic, 5:50 a.m. (hora del centro de México). 39 posts originales revisados (sin respuestas ni reposts) de las 10 cuentas; 29 superaron 5,000 vistas y 27 pasaron de 10,000; 16 ya estaban en el corte de ayer 5:00 p.m. (no se cuentan doble en semana/mes). Sin publicación arriba de 5,000: @MaruCampos_G (3 post(s) original(es) en 24 h; máximo 1,805 vistas.), @OHarfuch (Sin posts originales en las últimas 24 h.).",
   "patterns": [
-    "Video a cámara que \"da la cara\": @samuel_garcias UIF 300,121 y llegada a la UIF 107,211; fragmento de su libro 56,877",
-    "Foto con gancho de misterio: @RicardoBSalinas \"¿Adivinen qué?… 😌😎\" 146,611 (3,736 likes) y \"Y además 😎…\" 19,297",
-    "Frase corta sobre propiedad y libertad: @LillyTellez \"rentas congeladas… expropiación\" 73,988 (850 reposts)",
-    "Serie en vivo de una causa: @JorgeRoHe Tribunal Electoral y sobrerrepresentación, 9 publicaciones de 14,640 a 20,692",
-    "Bolsillo: @JorgeRoHe deducir gastos médicos, dentales y escolares 19,238",
-    "Servicio en una línea: @Claudiashein energía eléctrica 55,251",
-    "Inversión y futuro: @m_ebrard semiconductores en Arizona 10,878 y 9,208",
-    "Sin hits: @MaruCampos_G 550; @acostanaranjo 2,736 (cita); @OHarfuch sin originales"
+    "Video explicativo a cámara: @samuel_garcias \"Aquí te explico por qué…\" 962,802; \"no tengo nada que esconder\" 437,208; llegada a la UIF 136,402",
+    "Foto con gancho de misterio: @RicardoBSalinas \"¿Adivinen qué?… 😌😎\" 241,741; \"Y además 😎…\" 45,319",
+    "Causa en serie: @JorgeRoHe 15 originales sobre el TEPJF, entre 14,561 y 32,687",
+    "Servicio público en una línea: @Claudiashein energía eléctrica 71,157; redes de CFE (video) 37,226",
+    "Duelo y exigencia de justicia: @acostanaranjo por el asesinato de un aspirante de SOMOS 12,039 (577 reposts)",
+    "Anuncio partidista: @alitomorenoc designa a quien encabezará al PRI en Sinaloa 31,425",
+    "Sin hits: @MaruCampos_G máx. 1,805; @OHarfuch sin posts"
   ],
-  "narrative_synthesis": "La tarde la marcó @samuel_garcias con videos a cámara desde la UIF (\"no tengo nada que esconder\"), seguido por @JorgeRoHe, que publicó en serie desde el Tribunal Electoral contra la sobrerrepresentación. @RicardoBSalinas volvió a publicar originales: una foto con el gancho \"¿Adivinen qué?… 😌😎\" fue su mejor post del día y el de más likes de toda la lista. @LillyTellez pegó con una frase de una línea sobre rentas congeladas y propiedad privada; @Claudiashein con energía eléctrica.",
+  "narrative_synthesis": "El miércoles lo dominó @samuel_garcias con un video explicativo sobre el congelamiento de sus cuentas, el post más visto de la lista en semanas. @RicardoBSalinas regresó al segundo lugar con sus fotos de gancho y una cita nocturna. @JorgeRoHe sostuvo 15 posts sobre la resolución del Tribunal Electoral.",
   "trend_keywords": [
+    "explicar",
+    "cuenta congelada",
     "UIF",
-    "dar la cara",
-    "rentas",
-    "propiedad privada",
-    "expropiación",
-    "energía eléctrica",
-    "Tribunal Electoral",
+    "nada que esconder",
+    "Adivinen qué",
     "sobrerrepresentación",
-    "fraude electoral",
-    "gastos médicos",
+    "Tribunal Electoral",
+    "voto",
+    "democracia",
+    "energía eléctrica",
+    "CFE",
+    "justicia",
+    "Sinaloa",
     "Arizona",
     "semiconductores",
-    "PRI",
-    "2027",
-    "Adivinen"
+    "impuestos al trabajo"
   ],
   "trend_radar": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "title": "Trends and post ideas",
     "window": {
-      "end": "2026-12-16T22:55:00+00:00",
-      "label24": "15.12 22:55 - 16.12 22:55 UTC",
-      "label48": "14.12 22:55 - 16.12 22:55 UTC"
+      "end": "2026-12-17T11:50:00+00:00",
+      "label24": "16.12 11:50 - 17.12 11:50 UTC",
+      "label48": "15.12 11:50 - 17.12 11:50 UTC"
     },
     "corpus": {
-      "posts": 21,
+      "posts": 29,
       "min_views": 5000,
       "lanes": {
-        "watchlist": 21,
+        "watchlist": 29,
         "outsider": 0,
         "24h": 0,
         "trend_input": 0
       }
     },
     "summary": {
-      "top10_line": "1) @samuel_garcias \"Yo no tengo nada que esconder, pero parece que la UIF sí por\" 300,121; 2) @RicardoBSalinas \"¿Adivinen qué?… 😌😎 https://t.co/I0lsDSfF54\" 146,611; 3) @samuel_garcias \"Buen día desde la CDMX, llegando a las oficinas de la Unidad\" 107,211; 4) @LillyTellez \"Las rentas congeladas son, de hecho, expropiación de la prop\" 73,988; 5) @samuel_garcias \"Lo advertí en mi libro: siempre que se acercan las eleccione\" 56,877; 6) @Claudiashein \"Acceso a energía eléctrica de calidad para todas y todos. Av\" 55,251; 7) @LillyTellez \"Cínicos corruptos https://t.co/CpgeiOUuIw\" 33,385; 8) @JorgeRoHe \"En @AccionNacional vamos a seguir en las calles, alzando la\" 20,692; 9) @JorgeRoHe \"https://t.co/f6RCAsFZUh\" 20,583; 10) @JorgeRoHe \"🔵 #EnVivo | Posicionamiento ante los medios de comunicación\" 20,016.",
-      "headline": "Tarde del 16 de diciembre: @samuel_garcias 1.º con 464,209 vistas (video \"no tengo nada que esconder\" sobre la UIF 300,121); @JorgeRoHe 2.º con 9 publicaciones desde el Tribunal Electoral (168,228); @RicardoBSalinas 3.º con 165,908 en 2 originales.",
-      "takeaway": "Lo que jala: (1) video a cámara para \"dar la cara\" ante una acusación (@samuel_garcias UIF 300,121 y 107,211); (2) foto misteriosa con gancho corto (@RicardoBSalinas \"¿Adivinen qué?… 😌😎\" 146,611, el de más likes del día: 3,736); (3) frase corta y tajante sobre propiedad y libertad (@LillyTellez rentas congeladas 73,988, 850 reposts); (4) cobertura en vivo y en serie de una causa (@JorgeRoHe Tribunal Electoral, 9 posts de 14,640 a 20,692); (5) bolsillo: deducir gastos médicos y escolares (@JorgeRoHe 19,238); (6) servicio público en una línea (@Claudiashein energía eléctrica 55,251). Lo que no jala: @MaruCampos_G (550 y 465), citas de giras del PRI (1,173–1,179) y @acostanaranjo (2,736); @OHarfuch sin originales en la ventana.",
+      "top10_line": "1) @samuel_garcias \"Aquí te explico por qué MORENA me congeló mi cuenta: https:/\" 962,802; 2) @samuel_garcias \"Yo no tengo nada que esconder, pero parece que la UIF sí por\" 437,208; 3) @RicardoBSalinas \"¿Adivinen qué?… 😌😎 https://t.co/I0lsDSfF54\" 241,741; 4) @samuel_garcias \"Buen día desde la CDMX, llegando a las oficinas de la Unidad\" 136,402; 5) @Claudiashein \"Acceso a energía eléctrica de calidad para todas y todos. Av\" 71,157; 6) @RicardoBSalinas \"Y además 😎… https://t.co/5a5HDBzN2n\" 45,319; 7) @Claudiashein \"Trabajamos en el fortalecimiento de las redes de distribució\" 37,226; 8) @JorgeRoHe \"¡@AccionNacional crece y se fortalece! Cada vez más mexicano\" 32,687; 9) @alitomorenoc \"Nos hemos reunido con el @CDEPRISinaloa y con los defensores\" 31,425; 10) @JorgeRoHe \"Ellos decidieron que el voto opositor valga la mitad y darle\" 24,881.",
+      "headline": "Mañana del 17 de diciembre: @samuel_garcias 1.º con 1,536,412 vistas en 3 videos (\"Aquí te explico por qué MORENA me congeló mi cuenta\", 962,802); @RicardoBSalinas 2.º con 309,123 en 3 originales (\"¿Adivinen qué?… 😌😎\", 241,741); @JorgeRoHe 3.º con 306,990 en 15 posts sobre la resolución del TEPJF.",
+      "takeaway": "Lo que jala: (1) video explicativo a cámara con pizarrón que cuenta su versión de una acusación (@samuel_garcias 962,802); (2) foto con gancho de misterio (@RicardoBSalinas \"¿Adivinen qué?\" 241,741 y \"Y además 😎…\" 45,319); (3) causa en serie desde la calle (@JorgeRoHe 15 posts de 14,561 a 32,687; el mejor, \"crece y se fortalece\", 32,687). Lo que no jala: avisos de trámites y actos navideños de @MaruCampos_G (máx. 1,805); @OHarfuch sin posts.",
       "stats": {
         "all": {
-          "n": 21,
+          "n": 29,
           "trend_n": 1,
-          "trend_pct": 5,
-          "avg_trend": 73988,
-          "avg_other": 46057,
-          "median_trend": 73988,
-          "median_other": 19267,
+          "trend_pct": 3,
+          "avg_trend": 19811,
+          "avg_other": 83187,
+          "median_trend": 19811,
+          "median_other": 21296,
           "verdicts": {
             "tendencia": 1,
-            "visual": 13,
-            "autor/audiencia": 7,
+            "visual": 19,
+            "autor/audiencia": 9,
             "coincidencia/otro": 0
           }
         },
         "watchlist": {
-          "n": 21,
+          "n": 29,
           "trend_n": 1,
-          "trend_pct": 5,
-          "avg_trend": 73988,
-          "avg_other": 46057,
-          "median_trend": 73988,
-          "median_other": 19267,
+          "trend_pct": 3,
+          "avg_trend": 19811,
+          "avg_other": 83187,
+          "median_trend": 19811,
+          "median_other": 21296,
           "verdicts": {
             "tendencia": 1,
-            "visual": 13,
-            "autor/audiencia": 7,
+            "visual": 19,
+            "autor/audiencia": 9,
             "coincidencia/otro": 0
           }
         },
@@ -960,201 +1193,152 @@
         },
         "top10": {
           "n": 10,
-          "trend_n": 1,
-          "trend_pct": 10,
-          "avg_trend": 73988,
-          "avg_other": 84527,
-          "median_trend": 73988,
-          "median_other": 55251,
+          "trend_n": 0,
+          "trend_pct": 0,
+          "avg_trend": null,
+          "avg_other": 202085,
+          "median_trend": null,
+          "median_other": 58238,
           "verdicts": {
-            "tendencia": 1,
-            "visual": 5,
-            "autor/audiencia": 4,
+            "tendencia": 0,
+            "visual": 9,
+            "autor/audiencia": 1,
             "coincidencia/otro": 0
           }
         },
         "media": {
-          "video_n": 4,
-          "median_video": 82044,
-          "other_n": 17,
-          "median_other": 19238
+          "video_n": 10,
+          "median_video": 19591,
+          "other_n": 19,
+          "median_other": 21217
         }
       }
     },
     "topics": [
       {
-        "name": "UIF: dar la cara en video (@samuel_garcias)",
+        "name": "Explicar de frente una acusación (@samuel_garcias)",
         "keywords": [
+          "explicar",
+          "cuenta congelada",
           "UIF",
-          "dar la cara"
+          "nada que esconder"
         ],
         "posts_24h": 3,
-        "views_24h": 464209,
+        "views_24h": 1536412,
         "momentum": "sube",
         "evidence": [
+          "https://x.com/samuel_garcias/status/2133369575672881662",
           "https://x.com/samuel_garcias/status/2133219724469178590",
-          "https://x.com/samuel_garcias/status/2133210306839269825",
-          "https://x.com/samuel_garcias/status/2133034758284226867"
+          "https://x.com/samuel_garcias/status/2133210306839269825"
         ]
       },
       {
-        "name": "Tribunal Electoral y sobrerrepresentación (@JorgeRoHe)",
+        "name": "Gancho de misterio (@RicardoBSalinas)",
         "keywords": [
-          "Tribunal Electoral",
-          "sobrerrepresentación",
-          "fraude electoral"
-        ],
-        "posts_24h": 8,
-        "views_24h": 148990,
-        "momentum": "nuevo",
-        "evidence": [
-          "https://x.com/JorgeRoHe/status/2133276659461591476",
-          "https://x.com/JorgeRoHe/status/2133271255860048164",
-          "https://x.com/JorgeRoHe/status/2133267401949294934",
-          "https://x.com/JorgeRoHe/status/2133272852577046619",
-          "https://x.com/JorgeRoHe/status/2133306181976236199",
-          "https://x.com/JorgeRoHe/status/2133294598147752183",
-          "https://x.com/JorgeRoHe/status/2133278142261600505",
-          "https://x.com/JorgeRoHe/status/2133282695614763226"
-        ]
-      },
-      {
-        "name": "Gancho de misterio de @RicardoBSalinas",
-        "keywords": [
-          "Adivinen"
+          "Adivinen qué"
         ],
         "posts_24h": 2,
-        "views_24h": 165908,
-        "momentum": "nuevo",
+        "views_24h": 287060,
+        "momentum": "sube",
         "evidence": [
           "https://x.com/RicardoBSalinas/status/2133267212706173415",
           "https://x.com/RicardoBSalinas/status/2133306537779339269"
         ]
       },
       {
-        "name": "Rentas congeladas y propiedad privada",
+        "name": "Resolución del TEPJF y sobrerrepresentación",
         "keywords": [
-          "rentas",
-          "propiedad privada",
-          "expropiación"
+          "sobrerrepresentación",
+          "Tribunal Electoral",
+          "voto",
+          "democracia"
         ],
-        "posts_24h": 1,
-        "views_24h": 73988,
+        "posts_24h": 8,
+        "views_24h": 173893,
         "momentum": "nuevo",
         "evidence": [
-          "https://x.com/LillyTellez/status/2133001999625101774"
+          "https://x.com/JorgeRoHe/status/2133359906946535903",
+          "https://x.com/JorgeRoHe/status/2133340150034051555",
+          "https://x.com/JorgeRoHe/status/2133306181976236199",
+          "https://x.com/JorgeRoHe/status/2133339598931558639",
+          "https://x.com/JorgeRoHe/status/2133276659461591476",
+          "https://x.com/JorgeRoHe/status/2133339357876826349",
+          "https://x.com/JorgeRoHe/status/2133341744552882634",
+          "https://x.com/JorgeRoHe/status/2133389742431428631"
         ]
       },
       {
-        "name": "Bolsillo: deducir gastos médicos y escolares",
+        "name": "Energía eléctrica",
         "keywords": [
-          "gastos médicos"
-        ],
-        "posts_24h": 1,
-        "views_24h": 19238,
-        "momentum": "sigue",
-        "evidence": [
-          "https://x.com/JorgeRoHe/status/2133219788520366588"
-        ]
-      },
-      {
-        "name": "Energía eléctrica (@Claudiashein)",
-        "keywords": [
-          "energía eléctrica"
-        ],
-        "posts_24h": 1,
-        "views_24h": 55251,
-        "momentum": "nuevo",
-        "evidence": [
-          "https://x.com/Claudiashein/status/2133195590531997808"
-        ]
-      },
-      {
-        "name": "Inversión en Arizona (@m_ebrard)",
-        "keywords": [
-          "Arizona",
-          "semiconductores"
+          "energía eléctrica",
+          "CFE"
         ],
         "posts_24h": 2,
-        "views_24h": 20086,
-        "momentum": "nuevo",
+        "views_24h": 108383,
+        "momentum": "baja",
         "evidence": [
-          "https://x.com/m_ebrard/status/2133063386774765765",
-          "https://x.com/m_ebrard/status/2133246696209387583"
-        ]
-      },
-      {
-        "name": "PRI: Comisión Política y 2027 (@alitomorenoc)",
-        "keywords": [
-          "PRI",
-          "2027"
-        ],
-        "posts_24h": 2,
-        "views_24h": 14076,
-        "momentum": "sigue",
-        "evidence": [
-          "https://x.com/alitomorenoc/status/2133043910939123805",
-          "https://x.com/alitomorenoc/status/2133321088541016278"
+          "https://x.com/Claudiashein/status/2133195590531997808",
+          "https://x.com/Claudiashein/status/2133370005773275270"
         ]
       }
     ],
     "ideas": [
       {
-        "title": "Sin propiedad no hay libertad",
-        "topic": "Propiedad y libertad",
+        "title": "Explica con hechos",
+        "topic": "Transparencia y trabajo",
         "keywords": [
-          "libertad",
-          "propiedad",
-          "emprender",
-          "patrimonio",
-          "México"
+          "explicar",
+          "trabajo",
+          "resultados",
+          "confianza",
+          "frente en alto"
         ],
         "format": "video",
         "visual_type": "video",
-        "visual": "Llaves, fachada de casa y cortina de negocio que se abre",
-        "angle": "Patrimonio = esfuerzo de las familias",
-        "hook_en": "Lo que construyes con tu trabajo es tuyo.",
-        "why": "La frase de @LillyTellez sobre rentas congeladas llegó a 73,988 vistas y 850 reposts.",
+        "visual": "Ricardo a cámara con resultados",
+        "angle": "El trabajo bien hecho se defiende solo",
+        "hook_en": "Cuando te cuestionan, explica con hechos.",
+        "why": "El video explicativo de @samuel_garcias llegó a 962,802 vistas.",
         "x_keywords": [],
         "x_rank": null,
         "source": "watchlist"
       },
       {
-        "title": "Tu dinero debe rendir más",
-        "topic": "Bolsillo y familias",
+        "title": "¿Adivinen qué?",
+        "topic": "Esfuerzo y bolsillo",
         "keywords": [
-          "negocios",
+          "esfuerzo",
           "trabajo",
-          "familias",
-          "emprender",
+          "bolsillo",
+          "impuestos",
           "libertad"
         ],
         "format": "video",
         "visual_type": "video",
-        "visual": "Cartera, mochila escolar, receta y tienda de barrio",
-        "angle": "Más dinero en el bolsillo = más oportunidades",
-        "hook_en": "Tu dinero debe rendir más.",
-        "why": "La propuesta de deducir gastos médicos y escolares de @JorgeRoHe sumó 19,238 vistas.",
+        "visual": "Foto gancho y trabajador con su pago",
+        "angle": "El fruto del trabajo es de quien trabaja",
+        "hook_en": "¿Adivinen qué? El que trabaja merece quedarse con el fruto de su esfuerzo.",
+        "why": "La foto \"¿Adivinen qué?\" de @RicardoBSalinas sumó 241,741 vistas.",
         "x_keywords": [],
         "x_rank": null,
         "source": "watchlist"
       },
       {
-        "title": "La energía de México es su gente",
-        "topic": "Trabajo y futuro",
+        "title": "Crecer es constancia",
+        "topic": "Crecimiento y confianza",
         "keywords": [
-          "trabajo",
-          "liderazgo",
-          "futuro",
-          "negocios",
-          "México"
+          "crecer",
+          "confianza",
+          "constancia",
+          "emprender",
+          "equipo"
         ],
         "format": "video",
         "visual_type": "video",
-        "visual": "Timelapse de calle al amanecer y focos que se encienden en negocios",
-        "angle": "Trabajo + libertad = progreso",
-        "hook_en": "La energía de México es su gente.",
-        "why": "El post de energía eléctrica de @Claudiashein juntó 55,251 vistas.",
+        "visual": "Negocio que crece de puesto a local",
+        "angle": "La confianza se gana día a día",
+        "hook_en": "Crecer no es suerte: es constancia.",
+        "why": "El post \"crece y se fortalece\" de @JorgeRoHe juntó 32,687 vistas.",
         "x_keywords": [],
         "x_rank": null,
         "source": "watchlist"
@@ -1163,14 +1347,29 @@
     "articles": [],
     "why_hit": [
       {
+        "id": "2133369575672881662",
+        "handle": "@samuel_garcias",
+        "lane": "watchlist",
+        "views": 962802,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 444209,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
         "id": "2133219724469178590",
         "handle": "@samuel_garcias",
         "lane": "watchlist",
-        "views": 300121,
-        "trend_match": 20,
+        "views": 437208,
+        "trend_match": 36,
         "verdict": "visual",
         "matched_keywords": [
-          "UIF"
+          "UIF",
+          "nada que esconder"
         ],
         "media": "video",
         "followers": 444209,
@@ -1182,11 +1381,11 @@
         "id": "2133267212706173415",
         "handle": "@RicardoBSalinas",
         "lane": "watchlist",
-        "views": 146611,
+        "views": 241741,
         "trend_match": 20,
         "verdict": "visual",
         "matched_keywords": [
-          "Adivinen"
+          "Adivinen qué"
         ],
         "media": "photo",
         "followers": 2238473,
@@ -1198,47 +1397,10 @@
         "id": "2133210306839269825",
         "handle": "@samuel_garcias",
         "lane": "watchlist",
-        "views": 107211,
-        "trend_match": 20,
+        "views": 136402,
+        "trend_match": 0,
         "verdict": "visual",
-        "matched_keywords": [
-          "dar la cara"
-        ],
-        "media": "video",
-        "followers": 444209,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2133001999625101774",
-        "handle": "@LillyTellez",
-        "lane": "watchlist",
-        "views": 73988,
-        "trend_match": 59,
-        "verdict": "tendencia",
-        "matched_keywords": [
-          "rentas",
-          "propiedad privada",
-          "expropiación",
-          "PRI"
-        ],
-        "media": "sin datos",
-        "followers": 1128795,
-        "topic": null,
-        "self_quote": false,
-        "note": "media: sin datos"
-      },
-      {
-        "id": "2133034758284226867",
-        "handle": "@samuel_garcias",
-        "lane": "watchlist",
-        "views": 56877,
-        "trend_match": 20,
-        "verdict": "visual",
-        "matched_keywords": [
-          "2027"
-        ],
+        "matched_keywords": [],
         "media": "video",
         "followers": 444209,
         "topic": null,
@@ -1249,7 +1411,7 @@
         "id": "2133195590531997808",
         "handle": "@Claudiashein",
         "lane": "watchlist",
-        "views": 55251,
+        "views": 71157,
         "trend_match": 20,
         "verdict": "autor/audiencia",
         "matched_keywords": [
@@ -1262,71 +1424,10 @@
         "note": "media: sin datos"
       },
       {
-        "id": "2132975448501989545",
-        "handle": "@LillyTellez",
-        "lane": "watchlist",
-        "views": 33385,
-        "trend_match": 0,
-        "verdict": "autor/audiencia",
-        "matched_keywords": [],
-        "media": "sin datos",
-        "followers": 1128795,
-        "topic": null,
-        "self_quote": false,
-        "note": "media: sin datos"
-      },
-      {
-        "id": "2133276659461591476",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 20692,
-        "trend_match": 20,
-        "verdict": "visual",
-        "matched_keywords": [
-          "Tribunal Electoral"
-        ],
-        "media": "photo",
-        "followers": 105564,
-        "topic": null,
-        "self_quote": false,
-        "note": ""
-      },
-      {
-        "id": "2133271255860048164",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 20583,
-        "trend_match": 0,
-        "verdict": "autor/audiencia",
-        "matched_keywords": [],
-        "media": "sin datos",
-        "followers": 105564,
-        "topic": null,
-        "self_quote": false,
-        "note": "media: sin datos"
-      },
-      {
-        "id": "2133267401949294934",
-        "handle": "@JorgeRoHe",
-        "lane": "watchlist",
-        "views": 20016,
-        "trend_match": 36,
-        "verdict": "autor/audiencia",
-        "matched_keywords": [
-          "Tribunal Electoral",
-          "sobrerrepresentación"
-        ],
-        "media": "sin datos",
-        "followers": 105564,
-        "topic": null,
-        "self_quote": false,
-        "note": "media: sin datos"
-      },
-      {
         "id": "2133306537779339269",
         "handle": "@RicardoBSalinas",
         "lane": "watchlist",
-        "views": 19297,
+        "views": 45319,
         "trend_match": 0,
         "verdict": "visual",
         "matched_keywords": [],
@@ -1337,15 +1438,27 @@
         "note": ""
       },
       {
-        "id": "2133219788520366588",
+        "id": "2133370005773275270",
+        "handle": "@Claudiashein",
+        "lane": "watchlist",
+        "views": 37226,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 5265950,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133359906946535903",
         "handle": "@JorgeRoHe",
         "lane": "watchlist",
-        "views": 19238,
-        "trend_match": 20,
+        "views": 32687,
+        "trend_match": 0,
         "verdict": "visual",
-        "matched_keywords": [
-          "gastos médicos"
-        ],
+        "matched_keywords": [],
         "media": "photo",
         "followers": 105564,
         "topic": null,
@@ -1353,14 +1466,31 @@
         "note": ""
       },
       {
-        "id": "2133272852577046619",
-        "handle": "@JorgeRoHe",
+        "id": "2133321088541016278",
+        "handle": "@alitomorenoc",
         "lane": "watchlist",
-        "views": 18858,
+        "views": 31425,
         "trend_match": 20,
         "verdict": "visual",
         "matched_keywords": [
-          "Tribunal Electoral"
+          "Sinaloa"
+        ],
+        "media": "photo",
+        "followers": 242203,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133340150034051555",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 24881,
+        "trend_match": 36,
+        "verdict": "visual",
+        "matched_keywords": [
+          "voto",
+          "democracia"
         ],
         "media": "photo",
         "followers": 105564,
@@ -1372,11 +1502,12 @@
         "id": "2133306181976236199",
         "handle": "@JorgeRoHe",
         "lane": "watchlist",
-        "views": 18708,
-        "trend_match": 20,
+        "views": 22969,
+        "trend_match": 36,
         "verdict": "visual",
         "matched_keywords": [
-          "fraude electoral"
+          "voto",
+          "democracia"
         ],
         "media": "photo",
         "followers": 105564,
@@ -1385,16 +1516,142 @@
         "note": ""
       },
       {
-        "id": "2133294598147752183",
+        "id": "2133433198331986063",
+        "handle": "@RicardoBSalinas",
+        "lane": "watchlist",
+        "views": 22063,
+        "trend_match": 0,
+        "verdict": "autor/audiencia",
+        "matched_keywords": [],
+        "media": "sin datos",
+        "followers": 2238473,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: sin datos"
+      },
+      {
+        "id": "2133339598931558639",
         "handle": "@JorgeRoHe",
         "lane": "watchlist",
-        "views": 18110,
+        "views": 21561,
+        "trend_match": 36,
+        "verdict": "visual",
+        "matched_keywords": [
+          "voto",
+          "democracia"
+        ],
+        "media": "video",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133276659461591476",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 21376,
+        "trend_match": 36,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Tribunal Electoral",
+          "democracia"
+        ],
+        "media": "photo",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133267401949294934",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 21217,
         "trend_match": 36,
         "verdict": "autor/audiencia",
         "matched_keywords": [
-          "Tribunal Electoral",
-          "sobrerrepresentación"
+          "sobrerrepresentación",
+          "Tribunal Electoral"
         ],
+        "media": "sin datos",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: sin datos"
+      },
+      {
+        "id": "2133271255860048164",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 20872,
+        "trend_match": 0,
+        "verdict": "autor/audiencia",
+        "matched_keywords": [],
+        "media": "sin datos",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: sin datos"
+      },
+      {
+        "id": "2133294598147752183",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 19811,
+        "trend_match": 59,
+        "verdict": "tendencia",
+        "matched_keywords": [
+          "sobrerrepresentación",
+          "Tribunal Electoral",
+          "voto",
+          "democracia"
+        ],
+        "media": "sin datos",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: sin datos"
+      },
+      {
+        "id": "2133219788520366588",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 19358,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "photo",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133272852577046619",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 19336,
+        "trend_match": 36,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Tribunal Electoral",
+          "democracia"
+        ],
+        "media": "photo",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133339357876826349",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 18237,
+        "trend_match": 0,
+        "verdict": "autor/audiencia",
+        "matched_keywords": [],
         "media": "sin datos",
         "followers": 105564,
         "topic": null,
@@ -1405,7 +1662,7 @@
         "id": "2133278142261600505",
         "handle": "@JorgeRoHe",
         "lane": "watchlist",
-        "views": 17383,
+        "views": 17643,
         "trend_match": 0,
         "verdict": "autor/audiencia",
         "matched_keywords": [],
@@ -1414,12 +1671,29 @@
         "topic": null,
         "self_quote": false,
         "note": "media: sin datos"
+      },
+      {
+        "id": "2133341744552882634",
+        "handle": "@JorgeRoHe",
+        "lane": "watchlist",
+        "views": 17621,
+        "trend_match": 36,
+        "verdict": "visual",
+        "matched_keywords": [
+          "voto",
+          "democracia"
+        ],
+        "media": "video",
+        "followers": 105564,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
       },
       {
         "id": "2133282695614763226",
         "handle": "@JorgeRoHe",
         "lane": "watchlist",
-        "views": 14640,
+        "views": 14860,
         "trend_match": 0,
         "verdict": "autor/audiencia",
         "matched_keywords": [],
@@ -1430,18 +1704,18 @@
         "note": "media: sin datos"
       },
       {
-        "id": "2133063386774765765",
-        "handle": "@m_ebrard",
+        "id": "2133389742431428631",
+        "handle": "@JorgeRoHe",
         "lane": "watchlist",
-        "views": 10878,
+        "views": 14561,
         "trend_match": 36,
         "verdict": "visual",
         "matched_keywords": [
-          "Arizona",
-          "semiconductores"
+          "voto",
+          "democracia"
         ],
-        "media": "photo",
-        "followers": 2709527,
+        "media": "video",
+        "followers": 105564,
         "topic": null,
         "self_quote": false,
         "note": ""
@@ -1450,7 +1724,7 @@
         "id": "2133246696209387583",
         "handle": "@m_ebrard",
         "lane": "watchlist",
-        "views": 9208,
+        "views": 14220,
         "trend_match": 20,
         "verdict": "visual",
         "matched_keywords": [
@@ -1463,34 +1737,64 @@
         "note": ""
       },
       {
-        "id": "2133043910939123805",
-        "handle": "@alitomorenoc",
+        "id": "2133334588407632103",
+        "handle": "@LillyTellez",
         "lane": "watchlist",
-        "views": 8981,
+        "views": 13532,
+        "trend_match": 0,
+        "verdict": "autor/audiencia",
+        "matched_keywords": [],
+        "media": "sin datos",
+        "followers": 1128795,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: sin datos"
+      },
+      {
+        "id": "2133356333495722305",
+        "handle": "@acostanaranjo",
+        "lane": "watchlist",
+        "views": 12039,
         "trend_match": 36,
         "verdict": "visual",
         "matched_keywords": [
-          "PRI",
-          "2027"
+          "democracia",
+          "justicia"
         ],
-        "media": "photo",
-        "followers": 242203,
+        "media": "video",
+        "followers": 188857,
         "topic": null,
         "self_quote": false,
         "note": ""
       },
       {
-        "id": "2133321088541016278",
+        "id": "2133407345497510156",
         "handle": "@alitomorenoc",
         "lane": "watchlist",
-        "views": 5095,
+        "views": 8956,
+        "trend_match": 20,
+        "verdict": "autor/audiencia",
+        "matched_keywords": [
+          "Sinaloa"
+        ],
+        "media": "sin datos",
+        "followers": 242203,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: sin datos"
+      },
+      {
+        "id": "2133422747799695561",
+        "handle": "@m_ebrard",
+        "lane": "watchlist",
+        "views": 7980,
         "trend_match": 20,
         "verdict": "visual",
         "matched_keywords": [
-          "PRI"
+          "Arizona"
         ],
-        "media": "photo",
-        "followers": 242203,
+        "media": "video",
+        "followers": 2709527,
         "topic": null,
         "self_quote": false,
         "note": ""
@@ -1509,240 +1813,290 @@
     "legend": "Trend match 0-100% = 1 - prod(1 - w) over matched 24 h keywords that another author also used in the 48 h window (w: rank 1-10 0.35, 11-25 0.22, 26-40 0.12, curated 0.20). Verdict: >= 50% -> tendencia; else video/image in the post data -> visual; else >= 100K followers (outsiders without follower data: >= 500K views, estimate) -> autor/audiencia; else coincidencia/otro. Missing data shows as 'sin datos'. Heat = sum log10(views) of topic posts (24 h x1, 24-48 h x0.5), scaled to 100. Momentum = log-views last 24 h / previous 24 h. Trend-input-only accounts feed the corpus but are never shown as hits."
   },
   "imagen_rsp": {
-    "fecha": "2026-12-16 (17:00)",
+    "fecha": "2026-12-17 (06:00)",
     "parcial": false,
-    "ventana": "2026-12-15T22:55:00Z a 2026-12-16T22:55:00Z (15 dic 4:55 p.m. a 16 dic 4:55 p.m., hora del centro de México)",
+    "ventana": "2026-12-16T11:50:00Z a 2026-12-17T11:50:00Z (16 dic 5:50 a.m. a 17 dic 5:50 a.m., hora del centro de México)",
     "posts_propios": {
+      "originales": 3,
+      "vistas": 309123,
+      "likes": 7963,
+      "reposts": 855,
+      "respuestas": 516,
+      "top": "https://x.com/RicardoBSalinas/status/2133267212706173415",
+      "nota_formato": "3 originales: 2 fotos con texto corto de gancho y 1 cita a un post de @MarioESanchezF sobre el cierre del periodo en el Congreso de la CDMX. Además, 1 respuesta en su propio hilo (video \"No se les olvide verme en #PxrnoPolitica…\", 6,009 vistas), que no cuenta como original.",
+      "detalle": [
+        {
+          "url": "https://x.com/RicardoBSalinas/status/2133267212706173415",
+          "vistas": 241741,
+          "likes": 5829,
+          "reposts": 558,
+          "respuestas": 430,
+          "nota": "¿Adivinen qué?… 😌😎 (foto)"
+        },
+        {
+          "url": "https://x.com/RicardoBSalinas/status/2133306537779339269",
+          "vistas": 45319,
+          "likes": 1355,
+          "reposts": 115,
+          "respuestas": 63,
+          "nota": "Y además 😎… (foto)"
+        },
+        {
+          "url": "https://x.com/RicardoBSalinas/status/2133433198331986063",
+          "vistas": 22063,
+          "likes": 779,
+          "reposts": 182,
+          "respuestas": 23,
+          "nota": "Cita: \"Los MoreNarcos al servicio de Brugada; Igual que siempre... Ineptos, Corruptos y Mentirosos.\""
+        }
+      ],
+      "respuestas_en_hilo_propio": [
+        {
+          "url": "https://x.com/RicardoBSalinas/status/2133430385203888318",
+          "vistas": 6009,
+          "likes": 91,
+          "reposts": 19,
+          "respuestas": 7,
+          "nota": "No se les olvide verme en #PxrnoPolitica con @JoseLGuerramx (video; respuesta en su hilo)"
+        }
+      ]
+    },
+    "dia_previo_referencia": {
+      "fecha": "2026-12-16 (17:00)",
       "originales": 2,
       "vistas": 165908,
       "likes": 4255,
       "reposts": 389,
       "respuestas": 334,
-      "top": "https://x.com/RicardoBSalinas/status/2133267212706173415",
-      "nota_formato": "2 originales con foto y texto corto de gancho; ninguna respuesta ni cita en la ventana.",
-      "detalle": [
-        {
-          "url": "https://x.com/RicardoBSalinas/status/2133267212706173415",
-          "vistas": 146611,
-          "likes": 3736,
-          "reposts": 345,
-          "respuestas": 308,
-          "nota": "¿Adivinen qué?… 😌😎 (foto)"
-        },
-        {
-          "url": "https://x.com/RicardoBSalinas/status/2133306537779339269",
-          "vistas": 19297,
-          "likes": 519,
-          "reposts": 44,
-          "respuestas": 26,
-          "nota": "Y además 😎… (foto)"
-        }
-      ]
-    },
-    "dia_previo_referencia": {
-      "fecha": "2026-12-16 (06:00)",
-      "originales": 0,
-      "vistas": 0,
-      "rank": "sin posición",
-      "ayer_17h": {
-        "fecha": "2026-12-15 (17:00)",
-        "originales": 1,
-        "vistas": 64614,
-        "rank": "3 de 7"
+      "rank": "3 de 7",
+      "ayer_06h": {
+        "fecha": "2026-12-16 (06:00)",
+        "originales": 0,
+        "vistas": 0,
+        "rank": "sin posición"
       }
     },
     "comparativo": {
-      "vs_corte_anterior_pct": null,
-      "vs_ayer_17h_pct": 156.8,
-      "rank": "3 de 7"
+      "vs_corte_anterior_pct": 86.3,
+      "vs_ayer_06h_pct": null,
+      "rank": "2 de 8"
     },
-    "nota": "2 originales de @RicardoBSalinas en la ventana: 3.º de 7 cuentas con publicaciones arriba de 5,000 (1.º @samuel_garcias 464,209; 2.º @JorgeRoHe 168,228). Contra hoy 6:00 a.m. (0 originales) no hay base de comparación. Contra ayer 5:00 p.m. (1 original, 64,614): +156.8%. Tasa de likes 2.6%; \"¿Adivinen qué?\" fue el post con más likes de toda la lista (3,736).",
+    "nota": "3 originales de @RicardoBSalinas en la ventana: 2.º de 8 cuentas con publicaciones arriba de 5,000 (1.º @samuel_garcias 1,536,412; 3.º @JorgeRoHe 306,990). Contra ayer 5:00 p.m. (2 originales, 165,908): +86.3%; likes 4,255 → 7,963, reposts 389 → 855, respuestas 334 → 516. Contra ayer 6:00 a.m. (0 originales) no hay base de comparación. \"¿Adivinen qué?\" sigue siendo su mejor post y el de más likes de la lista (5,829).",
     "menciones": {
-      "volumen_24h": 2029,
-      "volumen_24h_previas": 2270,
-      "nota_volumen": "Conteo de X por hora para @RicardoBSalinas, \"Salinas Pliego\" o \"Ricardo Salinas\", sin reposts ni posts propios, del 15 dic 22:55Z al 16 dic 22:55Z: 2,029, −10.6% contra las 24 h anteriores (2,270). Contra los cortes previos: +1.1% vs 2,007 (16 dic 6:00) y −10.3% vs 2,262 (15 dic 17:00).",
+      "volumen_24h": 3439,
+      "volumen_24h_previas": 2010,
+      "nota_volumen": "Conteo de X por hora para @RicardoBSalinas, \"Salinas Pliego\" o \"Ricardo Salinas\", sin reposts ni posts propios, del 16 dic 11:50Z al 17 dic 11:50Z: 3,439, +71.1% contra las 24 h anteriores (2,010). Contra los cortes previos: +69.5% vs 2,029 (16 dic 17:00) y +71.4% vs 2,007 (16 dic 6:00).",
       "muestra": 50,
       "repetidas": 0,
       "excluidas_bots": 17,
-      "excluidas_pro_morena": 5,
-      "excluidas_fuera_de_tema": 9,
-      "excluidas_no_verificadas": 3,
-      "nota_filtro": "Filtro sobre 50 menciones en español (25 por relevancia y 25 recientes; sin reposts ni posts propios). Bots (17) = textos pegados varias veces por la misma cuenta (\"se derrumba la fortuna… Forbes\" 3 veces, \"La Derecha Diario\" 2, \"la perrita de Trump\" 2), la campaña \"Claudia Sheinbaum te defendió…\", cuentas creadas en 2026 con 0-4 seguidores, handles con cadenas de dígitos y una cuenta con ~398 mil posts. Pro-Morena (5) = bios \"Amlover desde el 2006\", \"comunista… intolerante a la derecha\", #4T, handle \"lamorena\" y un \"nuestra PRESIDENTA\". Fuera de tema (9) = etiquetas masivas, solo enlace y posts sobre otros temas. No verificadas (3) = acusación difamatoria sobre una red de pederastas, insinuación sobre \"la isla\" y acusación de pagar bots; no se repiten. Quedaron 16.",
-      "analizadas": 16,
-      "tono": "De 16 menciones válidas: 5 críticas (insultos en respuesta a su post y burla a quienes le dicen \"Tío\"), 4 favorables (\"buena adquisición\", \"bien por ti tío\", #TioRichie2030 sobre rentas en CDMX y la idea de una mesa de debate) y 7 neutrales (SinEmbargo, La Granja VIP y bromas sin postura).",
+      "excluidas_pro_morena": 8,
+      "excluidas_fuera_de_tema": 7,
+      "excluidas_no_verificadas": 1,
+      "nota_filtro": "Filtro sobre 50 menciones en español (25 por relevancia y 25 recientes; sin reposts ni posts propios). Bots (17) = campañas de copiar y pegar (\"se derrumba la fortuna… Forbes\" repetido por la misma cuenta, \"¡EN QUIEBRA!\", \"come fly with me…\" #LaPerritadeTrump 3 veces), cuentas creadas en 2026, cuentas con 2-8 seguidores o avatar por defecto y cuentas con decenas o cientos de miles de posts. Pro-Morena (8) = bios \"100% Obradorista\", \"2o. piso 4T\", #4T, \"late a la izquierda\", \"Morenaco de fuego\" y un \"nuestra PRESIDENTA\". Fuera de tema (7) = \"le gusta esto\", etiquetas masivas, enlaces solos y pleitos con terceros. No verificadas (1) = acusación sobre \"La Derecha Diario\"; no se repite. Quedaron 17.",
+      "analizadas": 17,
+      "tono": "De 17 menciones válidas: 12 críticas (burlas e insultos en respuestas a los clips de la entrevista con Pedro Ferriz, burlas por \"Tío\" y \"perrita de Trump\"), 2 favorables (aplausos y un post de apoyo) y 3 neutrales (SinEmbargo \"Radicales\", La Granja VIP y una risa).",
       "temas": [
-        "Su foto \"¿Adivinen qué?\": en las respuestas la gente lo relaciona con el programa \"La Corneta\" y con Chumel; no hay confirmación en medios de qué anunció",
-        "SinEmbargo (\"Radicales\") analiza si hay riesgo de que llegue a la Presidencia",
-        "La Granja VIP (Azteca Uno) sigue trayéndole menciones",
-        "Rentas en CDMX: apoyo con #TioRichie2030",
-        "Campañas de copiar y pegar (Forbes, \"perrita de Trump\", \"Sheinbaum te defendió\"); excluidas"
+        "La entrevista con Pedro Ferriz grabada en su casa: clips \"YO PUEDO HACERLO\" sobre la Presidencia (37,456 vistas en la cuenta de Ferriz), \"NO DEBE HABER IMPUESTOS AL TRABAJO\" (18,714) y el mensaje a Sheinbaum de que renuncie (55,834); Ferriz agradeció la visita con fotos (150,174)",
+        "Las respuestas a esos clips se burlan de su ropa y zapatos y lo insultan",
+        "Campañas de copiar y pegar en su contra (\"perrita de Trump\", Forbes, Elektra \"usura\"), en su mayoría de cuentas pro-Morena o tipo bot; excluidas",
+        "Sigue el podcast \"Radicales\" de SinEmbargo sobre si puede llegar a la Presidencia"
       ],
       "mas_vistas": [
         {
           "handle": "@RodoBautistaR",
-          "vistas": 663,
+          "vistas": 1185,
           "tono": "crítico",
           "url": "https://x.com/RodoBautistaR/status/2133299069384888501",
           "resumen": "Se burla de quienes le dicen \"Tío\" esperando que les perdonen los abonos de Elektra."
         },
         {
           "handle": "@SinEmbargoMX",
-          "vistas": 218,
+          "vistas": 238,
           "tono": "neutral",
           "url": "https://x.com/SinEmbargoMX/status/2133254974461071368",
           "resumen": "\"Radicales\" analiza si hay riesgo de que llegue a la Presidencia."
         },
         {
           "handle": "@EmZkPr",
-          "vistas": 152,
+          "vistas": 190,
           "tono": "neutral",
           "url": "https://x.com/EmZkPr/status/2133285089073156425",
-          "resumen": "Comenta La Granja VIP de Azteca Uno."
+          "resumen": "Comenta quién ganará La Granja VIP de Azteca Uno."
         },
         {
-          "handle": "@lupoalbertoMV",
-          "vistas": 20,
-          "tono": "favorable",
-          "url": "https://x.com/lupoalbertoMV/status/2133333083965239743",
-          "resumen": "\"Buena adquisición\" en respuesta a su foto."
+          "handle": "@AbelFdz_CDMX",
+          "vistas": 41,
+          "tono": "crítico",
+          "url": "https://x.com/AbelFdz_CDMX/status/2133299051865252296",
+          "resumen": "Critica la \"libertad política\" a la que, dice, aspira él."
         },
         {
-          "handle": "@GuLuI80",
-          "vistas": 11,
-          "tono": "neutral",
-          "url": "https://x.com/GuLuI80/status/2133333408537588093",
-          "resumen": "\"¡Lo lograron!\" en respuesta a su post."
+          "handle": "@SalsaVraba",
+          "vistas": 27,
+          "tono": "crítico",
+          "url": "https://x.com/SalsaVraba/status/2133270388109177328",
+          "resumen": "Lo pone junto a otros políticos que, según la cuenta, solo insultan."
+        }
+      ],
+      "contexto_fuera_de_muestra": [
+        {
+          "handle": "@pedroferriz3",
+          "vistas": 150174,
+          "url": "https://x.com/pedroferriz3/status/2133345333375889525",
+          "resumen": "Agradece a Ricardo y a su esposa por recibirlo en su casa."
+        },
+        {
+          "handle": "@pedroferriz3",
+          "vistas": 55834,
+          "url": "https://x.com/pedroferriz3/status/2133353458585555354",
+          "resumen": "Clip: le pide a Sheinbaum que renuncie."
+        },
+        {
+          "handle": "@pedroferriz3",
+          "vistas": 37456,
+          "url": "https://x.com/pedroferriz3/status/2133355840933396719",
+          "resumen": "Clip: sobre la Presidencia, \"yo puedo hacerlo\"."
+        },
+        {
+          "handle": "@pedroferriz3",
+          "vistas": 18714,
+          "url": "https://x.com/pedroferriz3/status/2133357462950699371",
+          "resumen": "Clip: \"no debe haber impuestos al trabajo\"."
         }
       ]
     },
     "riesgos": [
-      "Las respuestas a \"¿Adivinen qué?\" se llenaron de albures con \"la corneta\"; el gancho de misterio jala, pero deja que otros pongan el tono.",
-      "Siguen campañas de copiar y pegar en su contra (Forbes, \"perrita de Trump\"); no se verificaron y no se repiten.",
-      "SinEmbargo ya habla abiertamente de él como posible candidato: cada post se va a leer en clave 2030."
+      "La cita nocturna con insultos (\"MoreNarcos… Ineptos, Corruptos y Mentirosos\") va contra la imagen empática y presidencial.",
+      "En la entrevista, el mensaje de que Sheinbaum renuncie y el tono de confrontación dominan las respuestas, que se burlan de él.",
+      "Lo que sí conecta de la entrevista es la propuesta de bolsillo: \"no debe haber impuestos al trabajo\" y mejorar el poder adquisitivo.",
+      "Siguen campañas de copiar y pegar en su contra; no se verificaron y no se repiten."
     ],
-    "lectura": "Tarde de regreso: 2 originales con 165,908 vistas (3.º de 7, +156.8% vs ayer 5:00 p.m.; hoy 6:00 a.m. no tuvo originales). La foto \"¿Adivinen qué?… 😌😎\" fue su mejor post (146,611) y el de más likes de la lista. La conversación se mantuvo estable (2,029 menciones, −10.6%); en la muestra filtrada el tono quedó mixto (5 críticas, 4 favorables, 7 neutrales)."
+    "lectura": "Buen día de alcance: 3 originales con 309,123 vistas (2.º de 8; +86.3% vs ayer 5:00 p.m.). La foto \"¿Adivinen qué?… 😌😎\" llegó a 241,741. Las menciones subieron 71.1% (3,439), empujadas por la entrevista con Ferriz y la conversación sobre la Presidencia; en la muestra filtrada el tono fue mayormente crítico (12 de 17), sobre todo burlas en las respuestas a los clips."
   },
   "rivales": {
-    "fecha": "2026-12-16 (06:00)",
+    "fecha": "2026-12-17 (06:00)",
     "parcial_x": false,
-    "nota_base": "Comparado contra data/rivales_state.json del 2026-12-15 (06:00). Solo lo que cambió del 15 dic 5:51 a.m. al 16 dic 5:51 a.m. (hora del centro de México).",
-    "fuentes": "Búsqueda web en Reuters, El País, Forbes México, El Universal, Milenio, La Razón, La Jornada, LatinUS, Quinto Poder, El Financiero, El Horizonte, Reporte Índigo e Infobae; búsqueda de noticias en X (sin notas nuevas confiables de los rivales más allá del G20); lectura en X de las 10 cuentas.",
-    "contexto": "Martes 15 dic: cierra el G20 de Miami sin acuerdo comercial México-EU (USTR prepara nuevos aranceles y más reuniones esta semana); Samuel García acude a la ASF; el PRI aprueba la coalición con el PAN para 2027.",
+    "nota_base": "Comparado contra data/rivales_state.json del 2026-12-16 (06:00). Solo lo que cambió del 16 dic 5:50 a.m. al 17 dic 5:50 a.m. (hora del centro de México).",
+    "fuentes": "Búsqueda web en El Financiero, Infobae, Excélsior, UnoTV, Ámbito, El País, La Razón, El Universal, La Jornada, El Debate, SDP Noticias; búsqueda de noticias en X (sin notas nuevas confiables sobre los rivales); lectura en X de las 10 cuentas.",
+    "contexto": "Miércoles 16 dic: el TEPJF confirma (4-1) que la sobrerrepresentación de 2027 se mide por partido; PAN y PRI rechazan el fallo; Samuel García publica su video explicativo sobre el congelamiento de sus cuentas; el PRI designa a quien encabezará al partido en Sinaloa.",
     "rivales": [
       {
         "nombre": "Claudia Sheinbaum",
         "handle": "@Claudiashein",
         "novedades": [
           {
-            "texto": "Cerró el G20 sin acuerdo comercial con EU; tras saludar a Trump dijo que acordaron \"conversar pronto para llegar a mejores acuerdos comerciales\". El representante comercial Greer dijo que la amenaza de nuevos aranceles sigue y que habrá más reuniones esta semana (Reuters, El País).",
-            "url": "https://elpais.com/mexico/economia/2026-12-15/sheinbaum-dice-que-conversara-pronto-con-trump-en-busca-de-mejores-acuerdos-de-comercio.html"
+            "texto": "En la mañanera dijo que el acuerdo con Brasil y Canadá no sustituye al T-MEC ni la relación con EU, y que sigue sin haber acuerdo con Washington para renovarlo (El Financiero, Infobae).",
+            "url": "https://www.elfinanciero.com.mx/nacional/2026/12/16/claudia-sheinbaum-mananera-temas-hoy-16-de-diciembre-de-2026-en-vivo/"
           },
           {
-            "texto": "Con Lula (Brasil) y Carney (Canadá) acordó ampliar el comercio entre los tres países, con foco en minerales críticos (Reuters, Forbes México).",
-            "url": "https://www.reuters.com/es/mundo/IMFS2VZM3VLPLIZJPVTTJ264PM-2026-12-15/"
+            "texto": "Respaldó la Ley de Rentas Justas de la CDMX: \"Respaldo a la jefa de gobierno para que quienes viven en la CDMX tengan mejor acceso a la vivienda\" (El Financiero).",
+            "url": "https://www.elfinanciero.com.mx/nacional/2026/12/16/claudia-sheinbaum-mananera-temas-hoy-16-de-diciembre-de-2026-en-vivo/"
           },
           {
-            "texto": "La declaración final confirma a México como sede del G20 en 2029 (ABC Noticias).",
-            "url": "https://abcnoticias.mx/global/2026/12/15/sheinbaum-pacta-dialogo-con-trump-mexico-sera-sede-del-g20-2029-298645.html"
+            "texto": "Sobre el congelamiento de cuentas de Samuel García dijo que \"aquí no hay un asunto político\" y que le corresponde a él decidir si se separa del cargo (Excélsior, UnoTV). Anunció 72,470 mdp para redes eléctricas (Excélsior).",
+            "url": "https://www.excelsior.com.mx/nacional/mananera-sheinbaum-hoy-temas-conferencia-16-diciembre-2026"
           }
         ],
-        "nota": "En X sube de 1,631,425 a 2,221,305 (11 posts; trilateral con Brasil y Canadá 563,811; Xi Jinping 558,748). Sigue 1.ª."
+        "nota": "En X baja de 2,221,305 a 108,383 (2 posts sobre energía eléctrica: 71,157 y 37,226). Pasa de 1.ª a 4.ª."
       },
       {
         "nombre": "Omar García Harfuch",
         "handle": "@OHarfuch",
         "novedades": [],
-        "nota": "Sin novedades confirmadas nuevas. En X sigue sin originales."
+        "nota": "Sin novedades confirmadas nuevas de su parte (la nota de \"El Tarjetas\" es sobre un prófugo buscado por el atentado de 2020, no una acción suya). En X sin posts."
       },
       {
         "nombre": "Marcelo Ebrard",
         "handle": "@m_ebrard",
         "novedades": [
           {
-            "texto": "Descartó un \"estancamiento\" en la negociación con EU (El Horizonte); el USTR prepara aranceles por la Sección 301 y un acuerdo sobre la Sección 232 (El Economista).",
-            "url": "https://www.elhorizonte.mx/finanzas/descarta-ebrard-estancamiento-en-negociaciones-con-eua/4579119290"
+            "texto": "Encabezó en Phoenix, Arizona, la firma de un convenio para elevar el contenido mexicano en las exportaciones de electrónicos y fortalecer la industria de semiconductores; propuso subir el contenido nacional a 10% (La Jornada, El Universal).",
+            "url": "https://www.jornada.com.mx/noticia/2026/12/16/economia/ebrard-firma-en-phoenix-convenio-para-elevar-el-contenido-mexicano-en-exportaciones-de-electronicos"
           }
         ],
-        "nota": "En X baja de 29,752 a 19,980 (2 posts: felicitación a \"Dominic\" de Canadá 13,402; reunión con Michael Crow de ASU 6,578)."
+        "nota": "En X sube de 19,980 a 22,200 (2 videos desde Arizona: 14,220 y 7,980)."
       },
       {
         "nombre": "Lilly Téllez",
         "handle": "@LillyTellez",
-        "novedades": [
-          {
-            "texto": "Publicó un video que atribuye el jitomate a 110 pesos por kilo al \"narcopacto\" de Morena y a los aranceles de Trump (159,300 vistas); Infobae lo retomó. También: \"las rentas congeladas son expropiación de la propiedad privada\" (38,958).",
-            "url": "https://x.com/LillyTellez/status/2132926345357434944"
-          }
-        ],
-        "nota": "En X sube de 8,803 a 239,168 (4 posts). Queda 3.ª."
+        "novedades": [],
+        "nota": "Sin novedades confirmadas nuevas. En X baja de 239,168 a 13,532 (1 cita con \"😍\" a un video de aves sobre Roma)."
       },
       {
         "nombre": "Maru Campos",
         "handle": "@MaruCampos_G",
-        "novedades": [
-          {
-            "texto": "Descartó temor a un congelamiento de cuentas y defendió sus finanzas (La Razón); Gobernación (Rosa Icela Rodríguez) dijo que el trato con ella es \"institucional y respetuoso\" (Reporte Índigo).",
-            "url": "https://www.razon.com.mx/mexico/2026/12/15/descarta-campos-ser-sancionada/"
-          }
-        ],
-        "nota": "En X baja de 2,158 a 1,314 (1 post sobre salud)."
+        "novedades": [],
+        "nota": "Sin novedades confirmadas nuevas de su parte (un colectivo de buscadoras le pidió respuestas por hallazgos en fosas; no hay reacción suya confirmada). En X 3 posts, máximo 1,805; ninguno arriba de 5,000."
       },
       {
         "nombre": "Alejandro Moreno",
         "handle": "@alitomorenoc",
         "novedades": [
           {
-            "texto": "La Comisión Política Permanente del PRI aprobó el convenio de coalición con el PAN y las plataformas para 2027; dijo que dividir el voto opositor es \"hacerle el trabajo sucio a Morena\" y acusó a MC de lo mismo (El Universal, Milenio).",
-            "url": "https://www.eluniversal.com.mx/nacion/pri-aprueba-alianza-electoral-con-pan-rumbo-a-elecciones-de-2027-morena-no-se-enfrenta-en-el-aislamiento-asegura-alito-moreno/"
+            "texto": "Anunció que el diputado Mario Zamora encabezará al PRI en Sinaloa rumbo a 2027 y reconoció a la senadora Paloma Sánchez (El Universal, El Debate, SDP Noticias).",
+            "url": "https://www.eluniversal.com.mx/nacion/pri-confirma-a-mario-zamora-como-su-candidato-a-la-gubernatura-de-sinaloa-alito-moreno-anuncia-respaldo/"
+          },
+          {
+            "texto": "El PRI rechazó la resolución del TEPJF sobre plurinominales; su representante ante el INE no descartó acudir a instancias internacionales (La Razón).",
+            "url": "https://www.razon.com.mx/mexico/2026/12/17/amagan-con-tomar-calles-e-ir-a-instancias-extranjeras/"
           }
         ],
-        "nota": "En X baja de 22,685 a 12,217 en 6 posts (ninguno arriba de 5,000; la coalición 4,234)."
+        "nota": "En X sube de 12,217 a 40,381 (2 posts arriba de 5,000: Sinaloa 31,425 y la cita a Paloma Sánchez 8,956)."
       },
       {
         "nombre": "Jorge Romero",
         "handle": "@JorgeRoHe",
         "novedades": [
           {
-            "texto": "Con el aval del PRI, la coalición PAN-PRI queda lista; Romero proyecta competir juntos en más de 150 distritos federales y unas 19 capitales (La Razón).",
-            "url": "https://www.razon.com.mx/mexico/2026/12/15/pri-avala-alianza-con-el-pan-para-disputar-elecciones-en-2027/"
+            "texto": "Tras el fallo 4-1 del TEPJF que confirmó medir la sobrerrepresentación por partido, encabezó una protesta afuera del Tribunal, dijo \"vamos ya a tomar las calles\" y acusó a las autoridades electorales de estar \"entregadas al poder\" (La Razón, El País, El Financiero).",
+            "url": "https://www.razon.com.mx/mexico/2026/12/17/amagan-con-tomar-calles-e-ir-a-instancias-extranjeras/"
           }
         ],
-        "nota": "En X baja de 55,464 a 19,336 (1 post: bajar el IVA al 10%)."
+        "nota": "En X sube de 19,336 a 306,990 (15 posts; el mejor 32,687). Pasa a 3.º."
       },
       {
         "nombre": "Samuel García",
         "handle": "@samuel_garcias",
         "novedades": [
           {
-            "texto": "Acudió a la ASF; dijo \"no soy huachicolero, ni facturero, ni corrupto\", que lo notificarán el 16 dic y que es persecución electoral (LatinUS, Quinto Poder). La ASF habla de una triangulación de 7,212 millones de pesos; Ramírez Cuéllar (Morena) suma casi 10 mil millones con lo estatal (La Jornada).",
-            "url": "https://latinus.us/mexico/2026/12/15/yo-no-soy-huachicolero-ni-facturero-ni-corrupto-afirma-samuel-garcia-tras-salir-de-la-asf-185407.html"
+            "texto": "Publicó el video \"Aquí te explico por qué MORENA me congeló mi cuenta\": habló de \"cinco días de linchamiento brutal\", acusó una operación de Morena en ASF, UIF, SAT y Hacienda, y anunció que promoverá un amparo (Infobae, UnoTV, Reporte Índigo). Sheinbaum respondió que no hay persecución política (Excélsior).",
+            "url": "https://www.infobae.com/mexico/2026/12/17/samuel-garcia-acusa-a-morena-por-linchamiento-politico-y-explica-como-congelaron-sus-cuentas-bancarias/"
           },
           {
-            "texto": "En X: \"vine a dar la cara porque no tengo nada qué esconder\" (video, 336,100) y \"se sueltan los demonios\" antes de 2027 (34,595).",
-            "url": "https://x.com/samuel_garcias/status/2132908530583900231"
+            "texto": "En X ese video llegó a 962,802 vistas, y sus videos de la UIF de la mañana subieron a 437,208 y 136,402.",
+            "url": "https://x.com/samuel_garcias/status/2133369575672881662"
           }
         ],
-        "nota": "En X baja de 725,437 a 395,733 (3 posts). Queda 2.º."
+        "nota": "En X sube de 395,733 a 1,536,412 (3 videos). Pasa de 2.º a 1.º."
       },
       {
         "nombre": "Guadalupe Acosta Naranjo",
         "handle": "@acostanaranjo",
-        "novedades": [],
-        "nota": "Sin novedades confirmadas nuevas. En X sigue sin originales."
+        "novedades": [
+          {
+            "texto": "Tras el asesinato de Oswaldo Castañeda Barrera, aspirante de SOMOS en Puente de Ixtla, Morelos, publicó \"EXIGIMOS JUSTICIA\" y pidió a la Presidenta y a la gobernadora de Morelos detener la violencia (Infobae, El Universal sobre el crimen).",
+            "url": "https://x.com/acostanaranjo/status/2133356333495722305"
+          },
+          {
+            "texto": "Cobertura del asesinato (Infobae).",
+            "url": "https://www.infobae.com/mexico/2026/12/16/asesinan-a-balazos-a-oswaldo-castaneda-precandidato-de-somos-a-la-alcaldia-de-puente-de-ixtla-morelos/"
+          }
+        ],
+        "nota": "En X vuelve a tener un hit: 12,039 vistas y 577 reposts."
       }
     ]
   },
   "leaderboards": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "tracking_start": "2026-10-26",
     "days_included": [
-      "2026-12-10",
       "2026-12-11",
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "month_days_included": [
       "2026-12-01",
@@ -1760,93 +2114,85 @@
       "2026-12-13",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "week": {
       "label": "Semana",
       "range": [
-        "2026-12-10",
-        "2026-12-16"
+        "2026-12-11",
+        "2026-12-17"
       ],
       "entries": [
         {
+          "handle": "@samuel_garcias",
+          "name": "Samuel García",
+          "hits": 18,
+          "days": 7,
+          "views": 3251823,
+          "best": 962802,
+          "best_url": "https://x.com/samuel_garcias/status/2133369575672881662"
+        },
+        {
           "handle": "@Claudiashein",
           "name": "Claudia Sheinbaum Pardo",
-          "hits": 28,
+          "hits": 25,
           "days": 7,
-          "views": 3038785,
+          "views": 2760497,
           "best": 413594,
           "best_url": "https://x.com/Claudiashein/status/2132852984812028243"
         },
         {
           "handle": "@ricardobsalinas",
           "name": "Ricardo B. Salinas",
-          "hits": 31,
+          "hits": 29,
           "days": 7,
-          "views": 2387979,
+          "views": 2294230,
           "best": 272948,
           "best_url": "https://x.com/RicardoBSalinas/status/2132155759022547382"
         },
         {
-          "handle": "@samuel_garcias",
-          "name": "Samuel García",
-          "hits": 20,
-          "days": 7,
-          "views": 2315606,
-          "best": 847214,
-          "best_url": "https://x.com/samuel_garcias/status/2132649500334321810"
-        },
-        {
           "handle": "@JorgeRoHe",
           "name": "Jorge Romero Herrera",
-          "hits": 31,
+          "hits": 30,
           "days": 7,
-          "views": 579677,
+          "views": 583703,
           "best": 38669,
           "best_url": "https://x.com/JorgeRoHe/status/2131888975606599774"
         },
         {
           "handle": "@LillyTellez",
           "name": "Lilly Téllez",
-          "hits": 7,
-          "days": 5,
-          "views": 229984,
+          "hits": 8,
+          "days": 6,
+          "views": 243516,
           "best": 73988,
           "best_url": "https://x.com/LillyTellez/status/2133001999625101774"
         },
         {
           "handle": "@m_ebrard",
           "name": "Marcelo Ebrard C.",
-          "hits": 24,
+          "hits": 22,
           "days": 7,
-          "views": 223539,
+          "views": 210983,
           "best": 38617,
           "best_url": "https://x.com/m_ebrard/status/2132155111275200831"
         },
         {
           "handle": "@alitomorenoc",
           "name": "Alejandro Moreno",
-          "hits": 11,
+          "hits": 9,
           "days": 5,
-          "views": 203889,
+          "views": 189483,
           "best": 69285,
           "best_url": "https://x.com/alitomorenoc/status/2132180149382607085"
         },
         {
-          "handle": "@OHarfuch",
-          "name": "Omar H Garcia Harfuch",
-          "hits": 1,
-          "days": 1,
-          "views": 117140,
-          "best": 117140,
-          "best_url": "https://x.com/OHarfuch/status/2131017702470807678"
-        },
-        {
           "handle": "@acostanaranjo",
           "name": "Guadalupe Acosta Naranjo",
-          "hits": 2,
-          "days": 2,
-          "views": 19923,
+          "hits": 3,
+          "days": 3,
+          "views": 31962,
           "best": 13922,
           "best_url": "https://x.com/acostanaranjo/status/2131841800545374654"
         },
@@ -1865,69 +2211,69 @@
       "label": "Mes",
       "range": [
         "2026-12-01",
-        "2026-12-16"
+        "2026-12-17"
       ],
       "entries": [
         {
           "handle": "@ricardobsalinas",
           "name": "Ricardo B. Salinas",
-          "hits": 77,
-          "days": 15,
-          "views": 6001147,
+          "hits": 78,
+          "days": 16,
+          "views": 6023210,
           "best": 389288,
           "best_url": "https://x.com/RicardoBSalinas/status/2130092214122590446"
         },
         {
           "handle": "@Claudiashein",
           "name": "Claudia Sheinbaum Pardo",
-          "hits": 51,
-          "days": 16,
-          "views": 5768594,
+          "hits": 52,
+          "days": 17,
+          "views": 5805820,
           "best": 1621441,
           "best_url": "https://x.com/Claudiashein/status/2130075146199445789"
         },
         {
           "handle": "@samuel_garcias",
           "name": "Samuel García",
-          "hits": 43,
-          "days": 16,
-          "views": 2643514,
-          "best": 847214,
-          "best_url": "https://x.com/samuel_garcias/status/2132649500334321810"
+          "hits": 44,
+          "days": 17,
+          "views": 3606316,
+          "best": 962802,
+          "best_url": "https://x.com/samuel_garcias/status/2133369575672881662"
         },
         {
           "handle": "@JorgeRoHe",
           "name": "Jorge Romero Herrera",
-          "hits": 119,
-          "days": 16,
-          "views": 2227896,
+          "hits": 125,
+          "days": 17,
+          "views": 2357444,
           "best": 46584,
           "best_url": "https://x.com/JorgeRoHe/status/2127542748076966316"
         },
         {
           "handle": "@alitomorenoc",
           "name": "Alejandro Moreno",
-          "hits": 52,
-          "days": 14,
-          "views": 929608,
+          "hits": 53,
+          "days": 15,
+          "views": 938564,
           "best": 85580,
           "best_url": "https://x.com/alitomorenoc/status/2127773046781956404"
         },
         {
           "handle": "@LillyTellez",
           "name": "Lilly Téllez",
-          "hits": 27,
-          "days": 12,
-          "views": 836783,
+          "hits": 28,
+          "days": 13,
+          "views": 850315,
           "best": 125252,
           "best_url": "https://x.com/LillyTellez/status/2127562324282155434"
         },
         {
           "handle": "@m_ebrard",
           "name": "Marcelo Ebrard C.",
-          "hits": 32,
-          "days": 11,
-          "views": 399474,
+          "hits": 33,
+          "days": 12,
+          "views": 407454,
           "best": 43387,
           "best_url": "https://x.com/m_ebrard/status/2127774580546892124"
         },
@@ -1943,9 +2289,9 @@
         {
           "handle": "@acostanaranjo",
           "name": "Guadalupe Acosta Naranjo",
-          "hits": 6,
-          "days": 6,
-          "views": 65932,
+          "hits": 7,
+          "days": 7,
+          "views": 77971,
           "best": 20203,
           "best_url": "https://x.com/acostanaranjo/status/2129780470866968869"
         },

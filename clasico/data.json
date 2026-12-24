@@ -1,9 +1,9 @@
 {
   "brand_title": "Score de viralidad en X · Ricardo B. Salinas",
-  "brand_handle": "@RicardoBSalinas",
+  "brand_handle": "@ricardobsalinas",
   "operator": {
-    "name": "Ricardo B. Salinas",
-    "handle": "@ricardobsalinas"
+    "handle": "@ricardobsalinas",
+    "name": "Ricardo B. Salinas"
   },
   "ui": {
     "default_theme": "night"
@@ -30,145 +30,29 @@
     "experiment": true,
     "self_quote_badge": true
   },
-  "virals_window": "22 dic 16:48 a 23 dic 16:48 CDMX",
+  "virals_window": "23 dic 05:47 a 24 dic 05:47 CDMX",
   "virals_target": "10",
   "timezone": "America/Mexico_City",
-  "title": "Score de viralidad en X · Ricardo B. Salinas",
-  "date": "2026-12-23",
-  "updated": "2026-12-23T16:48:00-06:00",
-  "hits_count": 11,
+  "title": "Score de viralidad en X — 24 dic 2026 (06:00 CDMX)",
+  "date": "2026-12-24",
+  "updated": "2026-12-24T05:47:00-06:00",
+  "hits_count": 13,
   "hits": [
-    {
-      "id": "2135612509373812940",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237482,
-      "text": "Cuánto gana Loret … 🤪 https://t.co/3Dj9s7B6Dt",
-      "original_en": "Cuánto gana Loret … 🤪 https://t.co/3Dj9s7B6Dt",
-      "views": 136069,
-      "views_label": "136,069",
-      "likes": 3962,
-      "reposts": 789,
-      "replies": 92,
-      "quotes": 4,
-      "bookmarks": 22,
-      "url": "https://x.com/RicardoBSalinas/status/2135612509373812940",
-      "status_url": "https://x.com/RicardoBSalinas/status/2135612509373812940",
-      "created_at": "2026-12-23T05:44:34.000Z",
-      "posted_at": "2026-12-23T05:44:34.000Z",
-      "created_local": "22-dic, 23:44 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 1,
-      "draft_en": "Una pregunta incómoda vale más que mil discursos aplaudidos. Cuando la libertad de expresión incomoda, casi siempre es porque el argumento dio en el blanco. Pregunten, cuestionen y exijan resultados: así es como crecen las empresas y así es como despierta un país.",
-      "draft_keywords": [
-        "libertad de expresión",
-        "pregunta incómoda",
-        "resultados",
-        "cuestionar",
-        "empresas"
-      ],
-      "video_tip": "Vertical 12–15 s: plano cerrado directo a cámara en escritorio, pausa breve tras la primera frase, texto grande 'Preguntar incomoda' y cierre seco con media sonrisa.",
-      "category": "Otros"
-    },
-    {
-      "id": "2135541350716375402",
-      "handle": "@Claudiashein",
-      "display_name": "Claudia Sheinbaum Pardo",
-      "name": "Claudia Sheinbaum Pardo",
-      "followers": 5272240,
-      "text": "Un nuevo campus del Instituto Politécnico Nacional en Tlaxcala. Aquí le platico. https://t.co/7f24eudRRr",
-      "original_en": "Un nuevo campus del Instituto Politécnico Nacional en Tlaxcala. Aquí le platico. https://t.co/7f24eudRRr",
-      "views": 86799,
-      "views_label": "86,799",
-      "likes": 2553,
-      "reposts": 781,
-      "replies": 154,
-      "quotes": 26,
-      "bookmarks": 54,
-      "url": "https://x.com/Claudiashein/status/2135541350716375402",
-      "status_url": "https://x.com/Claudiashein/status/2135541350716375402",
-      "created_at": "2026-12-23T01:01:49.000Z",
-      "posted_at": "2026-12-23T01:01:49.000Z",
-      "created_local": "22-dic, 19:01 CDMX",
-      "media": [
-        {
-          "type": "video"
-        }
-      ],
-      "ref_types": [],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 2,
-      "draft_en": "El verdadero orgullo de México no está en el discurso oficial ni en las inauguraciones de foto: está en quien abre la cortina temprano, innova en silencio, crea empleos reales y resuelve problemas sin esperar permiso. Menos palabras, más hechos y libertad para producir.",
-      "draft_keywords": [
-        "orgullo",
-        "innovación",
-        "empleos reales",
-        "hechos",
-        "libertad"
-      ],
-      "video_tip": "Vertical 15–20 s: montaje ágil de 3 tomas en negocios o talleres mexicanos (cortina abriendo, equipo trabajando, entrega a cliente) con subtítulos en alto contraste 'Menos discurso, más hechos'.",
-      "category": "Otros"
-    },
-    {
-      "id": "2135612086738677768",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237482,
-      "text": "Muy de acuerdo ! https://t.co/ZnVXLbPYFv",
-      "original_en": "Muy de acuerdo ! https://t.co/ZnVXLbPYFv",
-      "views": 75010,
-      "views_label": "75,010",
-      "likes": 1011,
-      "reposts": 152,
-      "replies": 24,
-      "quotes": 0,
-      "bookmarks": 10,
-      "url": "https://x.com/RicardoBSalinas/status/2135612086738677768",
-      "status_url": "https://x.com/RicardoBSalinas/status/2135612086738677768",
-      "created_at": "2026-12-23T05:42:53.000Z",
-      "posted_at": "2026-12-23T05:42:53.000Z",
-      "created_local": "22-dic, 23:42 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 3,
-      "draft_en": "Esta Nochebuena, mi respeto a quienes cierran el año trabajando, cuidando a su familia y construyendo con esfuerzo propio. No hace falta pedir permiso para soñar en grande: el futuro se defiende con carácter, libertad y trabajo diario. Feliz Navidad y mucho ánimo para lo que viene.",
-      "draft_keywords": [
-        "Nochebuena",
-        "esfuerzo propio",
-        "libertad",
-        "liderazgo",
-        "ánimo"
-      ],
-      "video_tip": "Vertical 15–18 s: toma cálida con iluminación natural de fin de tarde (sin sobreproducción), tono sereno y cercano, texto discreto 'Gracias a quienes no se rinden' al cierre.",
-      "category": "Otros"
-    },
     {
       "id": "2135730158925431233",
       "handle": "@Claudiashein",
       "display_name": "Claudia Sheinbaum Pardo",
       "name": "Claudia Sheinbaum Pardo",
-      "followers": 5272240,
+      "followers": 5272133,
       "text": "Todos los días rendimos cuentas al pueblo de México. https://t.co/4TPjZDd5Hn",
       "original_en": "Todos los días rendimos cuentas al pueblo de México. https://t.co/4TPjZDd5Hn",
-      "views": 56581,
-      "views_label": "56,581",
-      "likes": 1269,
-      "reposts": 513,
-      "replies": 439,
-      "quotes": 76,
-      "bookmarks": 8,
+      "views": 90988,
+      "views_label": "90,988",
+      "likes": 1799,
+      "reposts": 657,
+      "replies": 581,
+      "quotes": 86,
+      "bookmarks": 15,
       "url": "https://x.com/Claudiashein/status/2135730158925431233",
       "status_url": "https://x.com/Claudiashein/status/2135730158925431233",
       "created_at": "2026-12-23T13:32:04.000Z",
@@ -178,33 +62,136 @@
       "ref_types": [],
       "star": true,
       "highlight": true,
-      "top10_rank": 4,
+      "top10_rank": 1,
       "category": "Otros"
     },
     {
-      "id": "2135563587619783167",
-      "handle": "@JorgeRoHe",
-      "display_name": "Jorge Romero Herrera",
-      "name": "Jorge Romero Herrera",
-      "followers": 106118,
-      "text": "Hoy recordamos la proclama de Manuel J. Clouthier: la voluntad ciudadana debe respetarse y reflejarse en el Congreso, tal como se manifestó en las urnas. \n\nNo permitiremos que una sobrerrepresentación distorsione la representación popular. Defenderemos cada voto y nuestra https://t.co/0JoKikohLj",
-      "original_en": "Hoy recordamos la proclama de Manuel J. Clouthier: la voluntad ciudadana debe respetarse y reflejarse en el Congreso, tal como se manifestó en las urnas. \n\nNo permitiremos que una sobrerrepresentación distorsione la representación popular. Defenderemos cada voto y nuestra https://t.co/0JoKikohLj",
-      "views": 26234,
-      "views_label": "26,234",
-      "likes": 428,
-      "reposts": 176,
-      "replies": 288,
-      "quotes": 14,
-      "bookmarks": 6,
-      "url": "https://x.com/JorgeRoHe/status/2135563587619783167",
-      "status_url": "https://x.com/JorgeRoHe/status/2135563587619783167",
-      "created_at": "2026-12-23T02:30:10.000Z",
-      "posted_at": "2026-12-23T02:30:10.000Z",
-      "created_local": "22-dic, 20:30 CDMX",
+      "id": "2135907676269773152",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 445588,
+      "text": "Antes de que termine el año, quiero tomarme un momento para reflexionar y decirles algo muy sencillo, pero muy importante: gracias por este 2026. https://t.co/FCMQTfZCou",
+      "original_en": "Antes de que termine el año, quiero tomarme un momento para reflexionar y decirles algo muy sencillo, pero muy importante: gracias por este 2026. https://t.co/FCMQTfZCou",
+      "views": 86757,
+      "views_label": "86,757",
+      "likes": 496,
+      "reposts": 47,
+      "replies": 729,
+      "quotes": 45,
+      "bookmarks": 78,
+      "url": "https://x.com/samuel_garcias/status/2135907676269773152",
+      "status_url": "https://x.com/samuel_garcias/status/2135907676269773152",
+      "created_at": "2026-12-24T01:17:27.000Z",
+      "posted_at": "2026-12-24T01:17:27.000Z",
+      "created_local": "23-dic, 19:17 CDMX",
       "media": [
-        {
-          "type": "video"
-        }
+        "video"
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "top10_rank": 2,
+      "draft_en": "Antes de cerrar 2026, el mejor balance no son los aplausos ni las promesas: es lo que sí construiste, los empleos que cuidaste y las cuentas claras que entregaste. Gracias a quienes se levantan cada día a producir, emprender y no esperar nada regalado. En 2027 toca trabajar el doble… y exigir el triple de resultados.",
+      "draft_keywords": [
+        "cierre 2026",
+        "resultados",
+        "cuentas claras",
+        "emprender",
+        "trabajo"
+      ],
+      "video_tip": "Vertical 20–25 s: toma cálida caminando en oficina o terraza al atardecer con subtítulos limpios; frase inicial directa sobre balance de año y cierre mirando a cámara con '2027 se construye trabajando'.",
+      "category": "Otros"
+    },
+    {
+      "id": "2135880997858160783",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2237373,
+      "text": "😂😂😂 https://t.co/fAH9xHbXN7",
+      "original_en": "😂😂😂 https://t.co/fAH9xHbXN7",
+      "views": 44388,
+      "views_label": "44,388",
+      "likes": 801,
+      "reposts": 197,
+      "replies": 45,
+      "quotes": 2,
+      "bookmarks": 15,
+      "url": "https://x.com/RicardoBSalinas/status/2135880997858160783",
+      "status_url": "https://x.com/RicardoBSalinas/status/2135880997858160783",
+      "created_at": "2026-12-23T23:31:27.000Z",
+      "posted_at": "2026-12-23T23:31:27.000Z",
+      "created_local": "23-dic, 17:31 CDMX",
+      "media": [],
+      "ref_types": [
+        "quoted"
+      ],
+      "star": true,
+      "highlight": true,
+      "top10_rank": 3,
+      "category": "Otros"
+    },
+    {
+      "id": "2135912967329734993",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2237373,
+      "text": "🥲 que robo!! https://t.co/s4usZ63zRE",
+      "original_en": "🥲 que robo!! https://t.co/s4usZ63zRE",
+      "views": 40099,
+      "views_label": "40,099",
+      "likes": 648,
+      "reposts": 198,
+      "replies": 56,
+      "quotes": 1,
+      "bookmarks": 9,
+      "url": "https://x.com/RicardoBSalinas/status/2135912967329734993",
+      "status_url": "https://x.com/RicardoBSalinas/status/2135912967329734993",
+      "created_at": "2026-12-24T01:38:29.000Z",
+      "posted_at": "2026-12-24T01:38:29.000Z",
+      "created_local": "23-dic, 19:38 CDMX",
+      "media": [],
+      "ref_types": [
+        "quoted"
+      ],
+      "star": true,
+      "highlight": true,
+      "top10_rank": 4,
+      "draft_en": "Cada año te cobran más por lo mismo… y te lo venden como 'buenas noticias'. 🥲 En cualquier empresa seria, si subes precios y entregas menos, pierdes clientes y te vas a la quiebra. Cuidar el bolsillo de quien trabaja no es ideología: es respeto básico.",
+      "draft_keywords": [
+        "impuestos",
+        "bolsillo",
+        "sentido común",
+        "empresa",
+        "trabajo"
+      ],
+      "video_tip": "Vertical 12–15 s: corte rápido frente a pizarrón o libreta anotando 'Más cobran / Menos entregan', remate seco con media sonrisa y texto grande 'En una empresa esto quiebra'.",
+      "category": "Seguridad"
+    },
+    {
+      "id": "2135927643623321947",
+      "handle": "@Claudiashein",
+      "display_name": "Claudia Sheinbaum Pardo",
+      "name": "Claudia Sheinbaum Pardo",
+      "followers": 5272133,
+      "text": "Hoy en la alcaldía Gustavo A. Madero de la Ciudad de México: Vivienda para el Bienestar. https://t.co/3WWWe9v82J",
+      "original_en": "Hoy en la alcaldía Gustavo A. Madero de la Ciudad de México: Vivienda para el Bienestar. https://t.co/3WWWe9v82J",
+      "views": 35672,
+      "views_label": "35,672",
+      "likes": 1174,
+      "reposts": 390,
+      "replies": 138,
+      "quotes": 9,
+      "bookmarks": 17,
+      "url": "https://x.com/Claudiashein/status/2135927643623321947",
+      "status_url": "https://x.com/Claudiashein/status/2135927643623321947",
+      "created_at": "2026-12-24T02:36:48.000Z",
+      "posted_at": "2026-12-24T02:36:48.000Z",
+      "created_local": "23-dic, 20:36 CDMX",
+      "media": [
+        "video"
       ],
       "ref_types": [],
       "star": true,
@@ -217,31 +204,25 @@
       "handle": "@samuel_garcias",
       "display_name": "Samuel García",
       "name": "Samuel García",
-      "followers": 445577,
+      "followers": 445588,
       "text": "Desde que inicié mi carrera en la política, he tenido como ejemplo a Don @DanteDelgado. Desde entonces tengo el privilegio de llamarlo amigo. \n\nMuchas felicidades por su cumpleaños, don Dante. Espero que la vida nos permita seguir caminando juntos durante muchos años más. https://t.co/L3Be8kfvWJ",
       "original_en": "Desde que inicié mi carrera en la política, he tenido como ejemplo a Don @DanteDelgado. Desde entonces tengo el privilegio de llamarlo amigo. \n\nMuchas felicidades por su cumpleaños, don Dante. Espero que la vida nos permita seguir caminando juntos durante muchos años más. https://t.co/L3Be8kfvWJ",
-      "views": 21954,
-      "views_label": "21,954",
-      "likes": 121,
-      "reposts": 17,
-      "replies": 424,
-      "quotes": 21,
-      "bookmarks": 5,
+      "views": 33279,
+      "views_label": "33,279",
+      "likes": 174,
+      "reposts": 26,
+      "replies": 623,
+      "quotes": 44,
+      "bookmarks": 7,
       "url": "https://x.com/samuel_garcias/status/2135738311025320199",
       "status_url": "https://x.com/samuel_garcias/status/2135738311025320199",
       "created_at": "2026-12-23T14:04:28.000Z",
       "posted_at": "2026-12-23T14:04:28.000Z",
       "created_local": "23-dic, 08:04 CDMX",
       "media": [
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        }
+        "photo",
+        "photo",
+        "photo"
       ],
       "ref_types": [],
       "star": true,
@@ -250,153 +231,127 @@
       "category": "Gobierno y políticas públicas"
     },
     {
-      "id": "2135805856570585279",
-      "handle": "@JorgeRoHe",
-      "display_name": "Jorge Romero Herrera",
-      "name": "Jorge Romero Herrera",
-      "followers": 106118,
-      "text": "¡Todos los votos deben valer lo mismo! La Cámara de Diputados debe reflejar la pluralidad de México y garantizar una representación justa, proporcional a la voluntad expresada por millones de ciudadanos en las urnas.\n\nMorena no puede quedarse con una representación que no https://t.co/YdwLpFuExY",
-      "original_en": "¡Todos los votos deben valer lo mismo! La Cámara de Diputados debe reflejar la pluralidad de México y garantizar una representación justa, proporcional a la voluntad expresada por millones de ciudadanos en las urnas.\n\nMorena no puede quedarse con una representación que no https://t.co/YdwLpFuExY",
-      "views": 17753,
-      "views_label": "17,753",
-      "likes": 363,
-      "reposts": 140,
-      "replies": 117,
-      "quotes": 8,
-      "bookmarks": 2,
-      "url": "https://x.com/JorgeRoHe/status/2135805856570585279",
-      "status_url": "https://x.com/JorgeRoHe/status/2135805856570585279",
-      "created_at": "2026-12-23T18:32:52.000Z",
-      "posted_at": "2026-12-23T18:32:52.000Z",
-      "created_local": "23-dic, 12:32 CDMX",
-      "media": [
-        {
-          "type": "photo"
-        }
-      ],
-      "ref_types": [],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 7,
-      "category": "Gobierno y políticas públicas"
-    },
-    {
       "id": "2135778260504191229",
       "handle": "@LillyTellez",
       "display_name": "Lilly Téllez",
       "name": "Lilly Téllez",
-      "followers": 1130107,
+      "followers": 1130096,
       "text": "Renace la esperanza, te mando un abrazo de Navidad. https://t.co/gjucME5Cnr",
       "original_en": "Renace la esperanza, te mando un abrazo de Navidad. https://t.co/gjucME5Cnr",
-      "views": 14099,
-      "views_label": "14,099",
-      "likes": 915,
-      "reposts": 169,
-      "replies": 213,
-      "quotes": 7,
-      "bookmarks": 10,
+      "views": 33092,
+      "views_label": "33,092",
+      "likes": 2604,
+      "reposts": 449,
+      "replies": 452,
+      "quotes": 12,
+      "bookmarks": 27,
       "url": "https://x.com/LillyTellez/status/2135778260504191229",
       "status_url": "https://x.com/LillyTellez/status/2135778260504191229",
       "created_at": "2026-12-23T16:43:12.000Z",
       "posted_at": "2026-12-23T16:43:12.000Z",
       "created_local": "23-dic, 10:43 CDMX",
       "media": [
-        {
-          "type": "video"
-        }
+        "video"
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "top10_rank": 7,
+      "draft_en": "Que esta Nochebuena renazca lo que de verdad sostiene a un país libre: la familia unida, el valor del esfuerzo propio y unas instituciones que sirvan al ciudadano —nunca al poder en turno—. Feliz Navidad, México. Que nunca nos falten ni la esperanza ni el carácter para defender nuestra libertad.",
+      "draft_keywords": [
+        "Nochebuena",
+        "Feliz Navidad",
+        "libertad",
+        "familia",
+        "instituciones"
+      ],
+      "video_tip": "Vertical 15–20 s: iluminación natural cálida junto al árbol o mesa familiar, audio limpio sin música fuerte, cierre con abrazo o brindis discreto y texto 'Libertad, familia y carácter'.",
+      "category": "Otros"
+    },
+    {
+      "id": "2135930983920628147",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 106110,
+      "text": "La democracia no es propiedad de ningún gobierno ni de ningún partido. Es un derecho que pertenece a todas y todos los mexicanos. Defenderla significa respetar el voto, garantizar la pluralidad y proteger las instituciones que dan voz a la ciudadanía.\n\nMéxico merece una democracia fuerte, libre y sin imposiciones.\n\n#RepudioTotalAlFraudeElectoral",
+      "original_en": "La democracia no es propiedad de ningún gobierno ni de ningún partido. Es un derecho que pertenece a todas y todos los mexicanos. Defenderla significa respetar el voto, garantizar la pluralidad y proteger las instituciones que dan voz a la ciudadanía.\n\nMéxico merece una democracia fuerte, libre y sin imposiciones.\n\n#RepudioTotalAlFraudeElectoral",
+      "views": 27242,
+      "views_label": "27,242",
+      "likes": 374,
+      "reposts": 127,
+      "replies": 274,
+      "quotes": 15,
+      "bookmarks": 2,
+      "url": "https://x.com/JorgeRoHe/status/2135930983920628147",
+      "status_url": "https://x.com/JorgeRoHe/status/2135930983920628147",
+      "created_at": "2026-12-24T02:50:04.000Z",
+      "posted_at": "2026-12-24T02:50:04.000Z",
+      "created_local": "23-dic, 20:50 CDMX",
+      "media": [
+        "photo"
       ],
       "ref_types": [],
       "star": true,
       "highlight": true,
       "top10_rank": 8,
-      "category": "Otros"
+      "category": "Elecciones e INE"
     },
     {
-      "id": "2135525914188325249",
-      "handle": "@samuel_garcias",
-      "display_name": "Samuel García",
-      "name": "Samuel García",
-      "followers": 445577,
-      "text": "Este 2026, AYUDAMOS a todas y todos en Nuevo León\n\nCumplimos UN AÑO con Ayudamos a las Mujeres, sumando a 130 MIL mujeres con sus 2 mil pesos mensuales y transporte gratuito. También AYUDAMOS a las y los estudiantes con su tarjeta para tarifa preferencial en el transporte público y entregamos aparatos de movilidad para personas con discapacidad. Y por si fuera poco, también concluimos los nuevos centros comunitarios de Juárez, Cadereyta Jiménez, la primera etapa del Macrocentro de Allende y el nuevo Centro Cultural Libertad para seguir construyendo juntos más comunidad. ¡Ánimo!",
-      "original_en": "Este 2026, AYUDAMOS a todas y todos en Nuevo León\n\nCumplimos UN AÑO con Ayudamos a las Mujeres, sumando a 130 MIL mujeres con sus 2 mil pesos mensuales y transporte gratuito. También AYUDAMOS a las y los estudiantes con su tarjeta para tarifa preferencial en el transporte público y entregamos aparatos de movilidad para personas con discapacidad. Y por si fuera poco, también concluimos los nuevos centros comunitarios de Juárez, Cadereyta Jiménez, la primera etapa del Macrocentro de Allende y el nuevo Centro Cultural Libertad para seguir construyendo juntos más comunidad. ¡Ánimo!",
-      "views": 12940,
-      "views_label": "12,940",
-      "likes": 84,
-      "reposts": 9,
-      "replies": 167,
-      "quotes": 9,
-      "bookmarks": 1,
-      "url": "https://x.com/samuel_garcias/status/2135525914188325249",
-      "status_url": "https://x.com/samuel_garcias/status/2135525914188325249",
-      "created_at": "2026-12-23T00:00:28.000Z",
-      "posted_at": "2026-12-23T00:00:28.000Z",
-      "created_local": "22-dic, 18:00 CDMX",
+      "id": "2135979524563083533",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2237373,
+      "text": "Querida @cayetanaAT, muchas felicidades por tu elección como presidenta del Congreso de los Diputados de España. 🇪🇸\nCon el respaldo más amplio en 15 años, asumes una responsabilidad enorme con la claridad que siempre te ha distinguido: defender la libertad, la división de poderes y unas instituciones que sirvan a los ciudadanos, no al gobierno en turno.\nQué gusto haberte recibido este año en México y verte hoy al frente de este reto. Todo el éxito en esta nueva etapa por el bien de España y de toda Iberoamérica. ¡Un fuerte abrazo!",
+      "original_en": "Querida @cayetanaAT, muchas felicidades por tu elección como presidenta del Congreso de los Diputados de España. 🇪🇸\nCon el respaldo más amplio en 15 años, asumes una responsabilidad enorme con la claridad que siempre te ha distinguido: defender la libertad, la división de poderes y unas instituciones que sirvan a los ciudadanos, no al gobierno en turno.\nQué gusto haberte recibido este año en México y verte hoy al frente de este reto. Todo el éxito en esta nueva etapa por el bien de España y de toda Iberoamérica. ¡Un fuerte abrazo!",
+      "views": 24182,
+      "views_label": "24,182",
+      "likes": 1389,
+      "reposts": 213,
+      "replies": 45,
+      "quotes": 1,
+      "bookmarks": 11,
+      "url": "https://x.com/RicardoBSalinas/status/2135979524563083533",
+      "status_url": "https://x.com/RicardoBSalinas/status/2135979524563083533",
+      "created_at": "2026-12-24T06:02:57.000Z",
+      "posted_at": "2026-12-24T06:02:57.000Z",
+      "created_local": "24-dic, 00:02 CDMX",
       "media": [
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        }
+        "photo"
       ],
       "ref_types": [],
       "star": true,
       "highlight": true,
       "top10_rank": 9,
-      "category": "Otros"
+      "category": "Elecciones e INE"
     },
     {
-      "id": "2135566786347073758",
-      "handle": "@alitomorenoc",
-      "display_name": "Alejandro Moreno",
-      "name": "Alejandro Moreno",
-      "followers": 251535,
-      "text": "A los cínicos y corruptos de MORENA no hay que tenerles miedo. Hay que enfrentarlos con carácter, firmeza y determinación. A nosotros nadie nos va a intimidar ni nos va a doblar.\n\nEn Colima estamos unidos y tenemos toda la fuerza para dar la batalla. Vamos a defender la democracia, las libertades y el futuro de las familias colimenses. ¡Vamos con todo para ganar! #ColimaMereceMás",
-      "original_en": "A los cínicos y corruptos de MORENA no hay que tenerles miedo. Hay que enfrentarlos con carácter, firmeza y determinación. A nosotros nadie nos va a intimidar ni nos va a doblar.\n\nEn Colima estamos unidos y tenemos toda la fuerza para dar la batalla. Vamos a defender la democracia, las libertades y el futuro de las familias colimenses. ¡Vamos con todo para ganar! #ColimaMereceMás",
-      "views": 8228,
-      "views_label": "8,228",
-      "likes": 571,
-      "reposts": 235,
-      "replies": 271,
-      "quotes": 14,
-      "bookmarks": 8,
-      "url": "https://x.com/alitomorenoc/status/2135566786347073758",
-      "status_url": "https://x.com/alitomorenoc/status/2135566786347073758",
-      "created_at": "2026-12-23T02:42:53.000Z",
-      "posted_at": "2026-12-23T02:42:53.000Z",
-      "created_local": "22-dic, 20:42 CDMX",
+      "id": "2135805856570585279",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 106110,
+      "text": "¡Todos los votos deben valer lo mismo! La Cámara de Diputados debe reflejar la pluralidad de México y garantizar una representación justa, proporcional a la voluntad expresada por millones de ciudadanos en las urnas.\n\nMorena no puede quedarse con una representación que no corresponde al respaldo ciudadano. Las curules pertenecen a las y los mexicanos, no al partido en el poder.\n\n#RepudioTotalAlFraudeElectoral",
+      "original_en": "¡Todos los votos deben valer lo mismo! La Cámara de Diputados debe reflejar la pluralidad de México y garantizar una representación justa, proporcional a la voluntad expresada por millones de ciudadanos en las urnas.\n\nMorena no puede quedarse con una representación que no corresponde al respaldo ciudadano. Las curules pertenecen a las y los mexicanos, no al partido en el poder.\n\n#RepudioTotalAlFraudeElectoral",
+      "views": 19226,
+      "views_label": "19,226",
+      "likes": 400,
+      "reposts": 155,
+      "replies": 251,
+      "quotes": 13,
+      "bookmarks": 3,
+      "url": "https://x.com/JorgeRoHe/status/2135805856570585279",
+      "status_url": "https://x.com/JorgeRoHe/status/2135805856570585279",
+      "created_at": "2026-12-23T18:32:52.000Z",
+      "posted_at": "2026-12-23T18:32:52.000Z",
+      "created_local": "23-dic, 12:32 CDMX",
       "media": [
-        {
-          "type": "video"
-        }
+        "photo"
       ],
       "ref_types": [],
-      "star": false,
-      "highlight": false,
+      "star": true,
+      "highlight": true,
       "top10_rank": 10,
       "category": "Elecciones e INE"
     },
@@ -405,162 +360,105 @@
       "handle": "@m_ebrard",
       "display_name": "Marcelo Ebrard C.",
       "name": "Marcelo Ebrard C.",
-      "followers": 2708682,
+      "followers": 2708632,
       "text": "Apoyar la innovación mexicana es el camino https://t.co/FuMdSI2IpN",
       "original_en": "Apoyar la innovación mexicana es el camino https://t.co/FuMdSI2IpN",
-      "views": 6508,
-      "views_label": "6,508",
-      "likes": 137,
-      "reposts": 51,
-      "replies": 17,
+      "views": 9574,
+      "views_label": "9,574",
+      "likes": 245,
+      "reposts": 84,
+      "replies": 21,
       "quotes": 3,
-      "bookmarks": 2,
+      "bookmarks": 3,
       "url": "https://x.com/m_ebrard/status/2135807278976491996",
       "status_url": "https://x.com/m_ebrard/status/2135807278976491996",
       "created_at": "2026-12-23T18:38:31.000Z",
       "posted_at": "2026-12-23T18:38:31.000Z",
       "created_local": "23-dic, 12:38 CDMX",
       "media": [
-        {
-          "type": "video"
-        }
+        "video"
       ],
       "ref_types": [],
       "star": false,
       "highlight": false,
-      "top10_rank": null,
+      "top10_rank": 11,
       "category": "Otros"
+    },
+    {
+      "id": "2135935385188331670",
+      "handle": "@alitomorenoc",
+      "display_name": "Alejandro Moreno",
+      "name": "Alejandro Moreno",
+      "followers": 251521,
+      "text": "Apreciados @CiroGomezL y @ConFeregrino, mi reconocimiento por estos 26 años de trabajo juntos, ejerciendo el periodismo con profesionalismo, responsabilidad y un profundo compromiso con el derecho de los mexicanos a estar informados. Han sido muchos años de compartir micrófonos y de dar cuenta de momentos trascendentales para la vida de nuestro país.\nManuel, te deseo de corazón el mayor de los éxitos en esta nueva etapa profesional. Ciro, mi reconocimiento a la firmeza y convicción con las que siempre has ejercido tu profesión. A los dos les tengo un gran aprecio y un profundo respeto por su trayectoria y por la labor que desempeñan. México necesita siempre de un periodismo libre, plural e independiente. Mis mejores deseos para ambos, en lo personal y en lo profesional. ¡Les mando un fuerte y fraterno abrazo!",
+      "original_en": "Apreciados @CiroGomezL y @ConFeregrino, mi reconocimiento por estos 26 años de trabajo juntos, ejerciendo el periodismo con profesionalismo, responsabilidad y un profundo compromiso con el derecho de los mexicanos a estar informados. Han sido muchos años de compartir micrófonos y de dar cuenta de momentos trascendentales para la vida de nuestro país.\nManuel, te deseo de corazón el mayor de los éxitos en esta nueva etapa profesional. Ciro, mi reconocimiento a la firmeza y convicción con las que siempre has ejercido tu profesión. A los dos les tengo un gran aprecio y un profundo respeto por su trayectoria y por la labor que desempeñan. México necesita siempre de un periodismo libre, plural e independiente. Mis mejores deseos para ambos, en lo personal y en lo profesional. ¡Les mando un fuerte y fraterno abrazo!",
+      "views": 7346,
+      "views_label": "7,346",
+      "likes": 108,
+      "reposts": 26,
+      "replies": 26,
+      "quotes": 3,
+      "bookmarks": 1,
+      "url": "https://x.com/alitomorenoc/status/2135935385188331670",
+      "status_url": "https://x.com/alitomorenoc/status/2135935385188331670",
+      "created_at": "2026-12-24T03:07:34.000Z",
+      "posted_at": "2026-12-24T03:07:34.000Z",
+      "created_local": "23-dic, 21:07 CDMX",
+      "media": [],
+      "ref_types": [
+        "quoted"
+      ],
+      "star": false,
+      "highlight": false,
+      "top10_rank": 12,
+      "category": "Economía y empleo"
+    },
+    {
+      "id": "2135859944750522514",
+      "handle": "@alitomorenoc",
+      "display_name": "Alejandro Moreno",
+      "name": "Alejandro Moreno",
+      "followers": 251521,
+      "text": "¡Da coraje ver cómo MORENA ha hundido a Campeche con su ineptitud, su soberbia y su irresponsabilidad! Las familias campechanas merecen mucho más que un gobierno mediocre que les ha fallado.\nLa coalición del PRI y el PAN tendrá una GRAN CANDIDATA a la gubernatura de Campeche; con ella vamos a ganar para poner orden y resolver los graves problemas del estado. Las familias campechanas saben que cuando el PRI gobierna, las cosas sí funcionan: hay seguridad, inversión, empleo y desarrollo. Campeche no está para experimentos ni para improvisados. Necesita gente capaz, preparada, con experiencia probada para gobernar y dar resultados, como los priistas sabemos hacerlo.\n¡#CampecheMereceMás! Vamos a sacar a los cínicos y corruptos de MORENA del gobierno y a recuperar la grandeza que estos incompetentes le han arrebatado a nuestra tierra.",
+      "original_en": "¡Da coraje ver cómo MORENA ha hundido a Campeche con su ineptitud, su soberbia y su irresponsabilidad! Las familias campechanas merecen mucho más que un gobierno mediocre que les ha fallado.\nLa coalición del PRI y el PAN tendrá una GRAN CANDIDATA a la gubernatura de Campeche; con ella vamos a ganar para poner orden y resolver los graves problemas del estado. Las familias campechanas saben que cuando el PRI gobierna, las cosas sí funcionan: hay seguridad, inversión, empleo y desarrollo. Campeche no está para experimentos ni para improvisados. Necesita gente capaz, preparada, con experiencia probada para gobernar y dar resultados, como los priistas sabemos hacerlo.\n¡#CampecheMereceMás! Vamos a sacar a los cínicos y corruptos de MORENA del gobierno y a recuperar la grandeza que estos incompetentes le han arrebatado a nuestra tierra.",
+      "views": 6806,
+      "views_label": "6,806",
+      "likes": 279,
+      "reposts": 129,
+      "replies": 123,
+      "quotes": 11,
+      "bookmarks": 2,
+      "url": "https://x.com/alitomorenoc/status/2135859944750522514",
+      "status_url": "https://x.com/alitomorenoc/status/2135859944750522514",
+      "created_at": "2026-12-23T22:07:47.000Z",
+      "posted_at": "2026-12-23T22:07:47.000Z",
+      "created_local": "23-dic, 16:07 CDMX",
+      "media": [
+        "photo"
+      ],
+      "ref_types": [],
+      "star": false,
+      "highlight": false,
+      "top10_rank": 13,
+      "category": "Seguridad"
     }
   ],
   "virals": [
-    {
-      "id": "2135612509373812940",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237482,
-      "text": "Cuánto gana Loret … 🤪 https://t.co/3Dj9s7B6Dt",
-      "original_en": "Cuánto gana Loret … 🤪 https://t.co/3Dj9s7B6Dt",
-      "views": 136069,
-      "views_label": "136,069",
-      "likes": 3962,
-      "reposts": 789,
-      "replies": 92,
-      "quotes": 4,
-      "bookmarks": 22,
-      "url": "https://x.com/RicardoBSalinas/status/2135612509373812940",
-      "status_url": "https://x.com/RicardoBSalinas/status/2135612509373812940",
-      "created_at": "2026-12-23T05:44:34.000Z",
-      "posted_at": "2026-12-23T05:44:34.000Z",
-      "created_local": "22-dic, 23:44 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 1,
-      "draft_en": "Una pregunta incómoda vale más que mil discursos aplaudidos. Cuando la libertad de expresión incomoda, casi siempre es porque el argumento dio en el blanco. Pregunten, cuestionen y exijan resultados: así es como crecen las empresas y así es como despierta un país.",
-      "draft_keywords": [
-        "libertad de expresión",
-        "pregunta incómoda",
-        "resultados",
-        "cuestionar",
-        "empresas"
-      ],
-      "video_tip": "Vertical 12–15 s: plano cerrado directo a cámara en escritorio, pausa breve tras la primera frase, texto grande 'Preguntar incomoda' y cierre seco con media sonrisa."
-    },
-    {
-      "id": "2135541350716375402",
-      "handle": "@Claudiashein",
-      "display_name": "Claudia Sheinbaum Pardo",
-      "name": "Claudia Sheinbaum Pardo",
-      "followers": 5272240,
-      "text": "Un nuevo campus del Instituto Politécnico Nacional en Tlaxcala. Aquí le platico. https://t.co/7f24eudRRr",
-      "original_en": "Un nuevo campus del Instituto Politécnico Nacional en Tlaxcala. Aquí le platico. https://t.co/7f24eudRRr",
-      "views": 86799,
-      "views_label": "86,799",
-      "likes": 2553,
-      "reposts": 781,
-      "replies": 154,
-      "quotes": 26,
-      "bookmarks": 54,
-      "url": "https://x.com/Claudiashein/status/2135541350716375402",
-      "status_url": "https://x.com/Claudiashein/status/2135541350716375402",
-      "created_at": "2026-12-23T01:01:49.000Z",
-      "posted_at": "2026-12-23T01:01:49.000Z",
-      "created_local": "22-dic, 19:01 CDMX",
-      "media": [
-        {
-          "type": "video"
-        }
-      ],
-      "ref_types": [],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 2,
-      "draft_en": "El verdadero orgullo de México no está en el discurso oficial ni en las inauguraciones de foto: está en quien abre la cortina temprano, innova en silencio, crea empleos reales y resuelve problemas sin esperar permiso. Menos palabras, más hechos y libertad para producir.",
-      "draft_keywords": [
-        "orgullo",
-        "innovación",
-        "empleos reales",
-        "hechos",
-        "libertad"
-      ],
-      "video_tip": "Vertical 15–20 s: montaje ágil de 3 tomas en negocios o talleres mexicanos (cortina abriendo, equipo trabajando, entrega a cliente) con subtítulos en alto contraste 'Menos discurso, más hechos'."
-    },
-    {
-      "id": "2135612086738677768",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237482,
-      "text": "Muy de acuerdo ! https://t.co/ZnVXLbPYFv",
-      "original_en": "Muy de acuerdo ! https://t.co/ZnVXLbPYFv",
-      "views": 75010,
-      "views_label": "75,010",
-      "likes": 1011,
-      "reposts": 152,
-      "replies": 24,
-      "quotes": 0,
-      "bookmarks": 10,
-      "url": "https://x.com/RicardoBSalinas/status/2135612086738677768",
-      "status_url": "https://x.com/RicardoBSalinas/status/2135612086738677768",
-      "created_at": "2026-12-23T05:42:53.000Z",
-      "posted_at": "2026-12-23T05:42:53.000Z",
-      "created_local": "22-dic, 23:42 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 3,
-      "draft_en": "Esta Nochebuena, mi respeto a quienes cierran el año trabajando, cuidando a su familia y construyendo con esfuerzo propio. No hace falta pedir permiso para soñar en grande: el futuro se defiende con carácter, libertad y trabajo diario. Feliz Navidad y mucho ánimo para lo que viene.",
-      "draft_keywords": [
-        "Nochebuena",
-        "esfuerzo propio",
-        "libertad",
-        "liderazgo",
-        "ánimo"
-      ],
-      "video_tip": "Vertical 15–18 s: toma cálida con iluminación natural de fin de tarde (sin sobreproducción), tono sereno y cercano, texto discreto 'Gracias a quienes no se rinden' al cierre."
-    },
     {
       "id": "2135730158925431233",
       "handle": "@Claudiashein",
       "display_name": "Claudia Sheinbaum Pardo",
       "name": "Claudia Sheinbaum Pardo",
-      "followers": 5272240,
+      "followers": 5272133,
       "text": "Todos los días rendimos cuentas al pueblo de México. https://t.co/4TPjZDd5Hn",
       "original_en": "Todos los días rendimos cuentas al pueblo de México. https://t.co/4TPjZDd5Hn",
-      "views": 56581,
-      "views_label": "56,581",
-      "likes": 1269,
-      "reposts": 513,
-      "replies": 439,
-      "quotes": 76,
-      "bookmarks": 8,
+      "views": 90988,
+      "views_label": "90,988",
+      "likes": 1799,
+      "reposts": 657,
+      "replies": 581,
+      "quotes": 86,
+      "bookmarks": 15,
       "url": "https://x.com/Claudiashein/status/2135730158925431233",
       "status_url": "https://x.com/Claudiashein/status/2135730158925431233",
       "created_at": "2026-12-23T13:32:04.000Z",
@@ -570,32 +468,132 @@
       "ref_types": [],
       "star": true,
       "highlight": true,
-      "top10_rank": 4
+      "top10_rank": 1
     },
     {
-      "id": "2135563587619783167",
-      "handle": "@JorgeRoHe",
-      "display_name": "Jorge Romero Herrera",
-      "name": "Jorge Romero Herrera",
-      "followers": 106118,
-      "text": "Hoy recordamos la proclama de Manuel J. Clouthier: la voluntad ciudadana debe respetarse y reflejarse en el Congreso, tal como se manifestó en las urnas. \n\nNo permitiremos que una sobrerrepresentación distorsione la representación popular. Defenderemos cada voto y nuestra https://t.co/0JoKikohLj",
-      "original_en": "Hoy recordamos la proclama de Manuel J. Clouthier: la voluntad ciudadana debe respetarse y reflejarse en el Congreso, tal como se manifestó en las urnas. \n\nNo permitiremos que una sobrerrepresentación distorsione la representación popular. Defenderemos cada voto y nuestra https://t.co/0JoKikohLj",
-      "views": 26234,
-      "views_label": "26,234",
-      "likes": 428,
-      "reposts": 176,
-      "replies": 288,
-      "quotes": 14,
-      "bookmarks": 6,
-      "url": "https://x.com/JorgeRoHe/status/2135563587619783167",
-      "status_url": "https://x.com/JorgeRoHe/status/2135563587619783167",
-      "created_at": "2026-12-23T02:30:10.000Z",
-      "posted_at": "2026-12-23T02:30:10.000Z",
-      "created_local": "22-dic, 20:30 CDMX",
+      "id": "2135907676269773152",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 445588,
+      "text": "Antes de que termine el año, quiero tomarme un momento para reflexionar y decirles algo muy sencillo, pero muy importante: gracias por este 2026. https://t.co/FCMQTfZCou",
+      "original_en": "Antes de que termine el año, quiero tomarme un momento para reflexionar y decirles algo muy sencillo, pero muy importante: gracias por este 2026. https://t.co/FCMQTfZCou",
+      "views": 86757,
+      "views_label": "86,757",
+      "likes": 496,
+      "reposts": 47,
+      "replies": 729,
+      "quotes": 45,
+      "bookmarks": 78,
+      "url": "https://x.com/samuel_garcias/status/2135907676269773152",
+      "status_url": "https://x.com/samuel_garcias/status/2135907676269773152",
+      "created_at": "2026-12-24T01:17:27.000Z",
+      "posted_at": "2026-12-24T01:17:27.000Z",
+      "created_local": "23-dic, 19:17 CDMX",
       "media": [
-        {
-          "type": "video"
-        }
+        "video"
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "top10_rank": 2,
+      "draft_en": "Antes de cerrar 2026, el mejor balance no son los aplausos ni las promesas: es lo que sí construiste, los empleos que cuidaste y las cuentas claras que entregaste. Gracias a quienes se levantan cada día a producir, emprender y no esperar nada regalado. En 2027 toca trabajar el doble… y exigir el triple de resultados.",
+      "draft_keywords": [
+        "cierre 2026",
+        "resultados",
+        "cuentas claras",
+        "emprender",
+        "trabajo"
+      ],
+      "video_tip": "Vertical 20–25 s: toma cálida caminando en oficina o terraza al atardecer con subtítulos limpios; frase inicial directa sobre balance de año y cierre mirando a cámara con '2027 se construye trabajando'."
+    },
+    {
+      "id": "2135880997858160783",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2237373,
+      "text": "😂😂😂 https://t.co/fAH9xHbXN7",
+      "original_en": "😂😂😂 https://t.co/fAH9xHbXN7",
+      "views": 44388,
+      "views_label": "44,388",
+      "likes": 801,
+      "reposts": 197,
+      "replies": 45,
+      "quotes": 2,
+      "bookmarks": 15,
+      "url": "https://x.com/RicardoBSalinas/status/2135880997858160783",
+      "status_url": "https://x.com/RicardoBSalinas/status/2135880997858160783",
+      "created_at": "2026-12-23T23:31:27.000Z",
+      "posted_at": "2026-12-23T23:31:27.000Z",
+      "created_local": "23-dic, 17:31 CDMX",
+      "media": [],
+      "ref_types": [
+        "quoted"
+      ],
+      "star": true,
+      "highlight": true,
+      "top10_rank": 3
+    },
+    {
+      "id": "2135912967329734993",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2237373,
+      "text": "🥲 que robo!! https://t.co/s4usZ63zRE",
+      "original_en": "🥲 que robo!! https://t.co/s4usZ63zRE",
+      "views": 40099,
+      "views_label": "40,099",
+      "likes": 648,
+      "reposts": 198,
+      "replies": 56,
+      "quotes": 1,
+      "bookmarks": 9,
+      "url": "https://x.com/RicardoBSalinas/status/2135912967329734993",
+      "status_url": "https://x.com/RicardoBSalinas/status/2135912967329734993",
+      "created_at": "2026-12-24T01:38:29.000Z",
+      "posted_at": "2026-12-24T01:38:29.000Z",
+      "created_local": "23-dic, 19:38 CDMX",
+      "media": [],
+      "ref_types": [
+        "quoted"
+      ],
+      "star": true,
+      "highlight": true,
+      "top10_rank": 4,
+      "draft_en": "Cada año te cobran más por lo mismo… y te lo venden como 'buenas noticias'. 🥲 En cualquier empresa seria, si subes precios y entregas menos, pierdes clientes y te vas a la quiebra. Cuidar el bolsillo de quien trabaja no es ideología: es respeto básico.",
+      "draft_keywords": [
+        "impuestos",
+        "bolsillo",
+        "sentido común",
+        "empresa",
+        "trabajo"
+      ],
+      "video_tip": "Vertical 12–15 s: corte rápido frente a pizarrón o libreta anotando 'Más cobran / Menos entregan', remate seco con media sonrisa y texto grande 'En una empresa esto quiebra'."
+    },
+    {
+      "id": "2135927643623321947",
+      "handle": "@Claudiashein",
+      "display_name": "Claudia Sheinbaum Pardo",
+      "name": "Claudia Sheinbaum Pardo",
+      "followers": 5272133,
+      "text": "Hoy en la alcaldía Gustavo A. Madero de la Ciudad de México: Vivienda para el Bienestar. https://t.co/3WWWe9v82J",
+      "original_en": "Hoy en la alcaldía Gustavo A. Madero de la Ciudad de México: Vivienda para el Bienestar. https://t.co/3WWWe9v82J",
+      "views": 35672,
+      "views_label": "35,672",
+      "likes": 1174,
+      "reposts": 390,
+      "replies": 138,
+      "quotes": 9,
+      "bookmarks": 17,
+      "url": "https://x.com/Claudiashein/status/2135927643623321947",
+      "status_url": "https://x.com/Claudiashein/status/2135927643623321947",
+      "created_at": "2026-12-24T02:36:48.000Z",
+      "posted_at": "2026-12-24T02:36:48.000Z",
+      "created_local": "23-dic, 20:36 CDMX",
+      "media": [
+        "video"
       ],
       "ref_types": [],
       "star": true,
@@ -607,31 +605,25 @@
       "handle": "@samuel_garcias",
       "display_name": "Samuel García",
       "name": "Samuel García",
-      "followers": 445577,
+      "followers": 445588,
       "text": "Desde que inicié mi carrera en la política, he tenido como ejemplo a Don @DanteDelgado. Desde entonces tengo el privilegio de llamarlo amigo. \n\nMuchas felicidades por su cumpleaños, don Dante. Espero que la vida nos permita seguir caminando juntos durante muchos años más. https://t.co/L3Be8kfvWJ",
       "original_en": "Desde que inicié mi carrera en la política, he tenido como ejemplo a Don @DanteDelgado. Desde entonces tengo el privilegio de llamarlo amigo. \n\nMuchas felicidades por su cumpleaños, don Dante. Espero que la vida nos permita seguir caminando juntos durante muchos años más. https://t.co/L3Be8kfvWJ",
-      "views": 21954,
-      "views_label": "21,954",
-      "likes": 121,
-      "reposts": 17,
-      "replies": 424,
-      "quotes": 21,
-      "bookmarks": 5,
+      "views": 33279,
+      "views_label": "33,279",
+      "likes": 174,
+      "reposts": 26,
+      "replies": 623,
+      "quotes": 44,
+      "bookmarks": 7,
       "url": "https://x.com/samuel_garcias/status/2135738311025320199",
       "status_url": "https://x.com/samuel_garcias/status/2135738311025320199",
       "created_at": "2026-12-23T14:04:28.000Z",
       "posted_at": "2026-12-23T14:04:28.000Z",
       "created_local": "23-dic, 08:04 CDMX",
       "media": [
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        }
+        "photo",
+        "photo",
+        "photo"
       ],
       "ref_types": [],
       "star": true,
@@ -639,59 +631,64 @@
       "top10_rank": 6
     },
     {
-      "id": "2135805856570585279",
-      "handle": "@JorgeRoHe",
-      "display_name": "Jorge Romero Herrera",
-      "name": "Jorge Romero Herrera",
-      "followers": 106118,
-      "text": "¡Todos los votos deben valer lo mismo! La Cámara de Diputados debe reflejar la pluralidad de México y garantizar una representación justa, proporcional a la voluntad expresada por millones de ciudadanos en las urnas.\n\nMorena no puede quedarse con una representación que no https://t.co/YdwLpFuExY",
-      "original_en": "¡Todos los votos deben valer lo mismo! La Cámara de Diputados debe reflejar la pluralidad de México y garantizar una representación justa, proporcional a la voluntad expresada por millones de ciudadanos en las urnas.\n\nMorena no puede quedarse con una representación que no https://t.co/YdwLpFuExY",
-      "views": 17753,
-      "views_label": "17,753",
-      "likes": 363,
-      "reposts": 140,
-      "replies": 117,
-      "quotes": 8,
-      "bookmarks": 2,
-      "url": "https://x.com/JorgeRoHe/status/2135805856570585279",
-      "status_url": "https://x.com/JorgeRoHe/status/2135805856570585279",
-      "created_at": "2026-12-23T18:32:52.000Z",
-      "posted_at": "2026-12-23T18:32:52.000Z",
-      "created_local": "23-dic, 12:32 CDMX",
-      "media": [
-        {
-          "type": "photo"
-        }
-      ],
-      "ref_types": [],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 7
-    },
-    {
       "id": "2135778260504191229",
       "handle": "@LillyTellez",
       "display_name": "Lilly Téllez",
       "name": "Lilly Téllez",
-      "followers": 1130107,
+      "followers": 1130096,
       "text": "Renace la esperanza, te mando un abrazo de Navidad. https://t.co/gjucME5Cnr",
       "original_en": "Renace la esperanza, te mando un abrazo de Navidad. https://t.co/gjucME5Cnr",
-      "views": 14099,
-      "views_label": "14,099",
-      "likes": 915,
-      "reposts": 169,
-      "replies": 213,
-      "quotes": 7,
-      "bookmarks": 10,
+      "views": 33092,
+      "views_label": "33,092",
+      "likes": 2604,
+      "reposts": 449,
+      "replies": 452,
+      "quotes": 12,
+      "bookmarks": 27,
       "url": "https://x.com/LillyTellez/status/2135778260504191229",
       "status_url": "https://x.com/LillyTellez/status/2135778260504191229",
       "created_at": "2026-12-23T16:43:12.000Z",
       "posted_at": "2026-12-23T16:43:12.000Z",
       "created_local": "23-dic, 10:43 CDMX",
       "media": [
-        {
-          "type": "video"
-        }
+        "video"
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "top10_rank": 7,
+      "draft_en": "Que esta Nochebuena renazca lo que de verdad sostiene a un país libre: la familia unida, el valor del esfuerzo propio y unas instituciones que sirvan al ciudadano —nunca al poder en turno—. Feliz Navidad, México. Que nunca nos falten ni la esperanza ni el carácter para defender nuestra libertad.",
+      "draft_keywords": [
+        "Nochebuena",
+        "Feliz Navidad",
+        "libertad",
+        "familia",
+        "instituciones"
+      ],
+      "video_tip": "Vertical 15–20 s: iluminación natural cálida junto al árbol o mesa familiar, audio limpio sin música fuerte, cierre con abrazo o brindis discreto y texto 'Libertad, familia y carácter'."
+    },
+    {
+      "id": "2135930983920628147",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 106110,
+      "text": "La democracia no es propiedad de ningún gobierno ni de ningún partido. Es un derecho que pertenece a todas y todos los mexicanos. Defenderla significa respetar el voto, garantizar la pluralidad y proteger las instituciones que dan voz a la ciudadanía.\n\nMéxico merece una democracia fuerte, libre y sin imposiciones.\n\n#RepudioTotalAlFraudeElectoral",
+      "original_en": "La democracia no es propiedad de ningún gobierno ni de ningún partido. Es un derecho que pertenece a todas y todos los mexicanos. Defenderla significa respetar el voto, garantizar la pluralidad y proteger las instituciones que dan voz a la ciudadanía.\n\nMéxico merece una democracia fuerte, libre y sin imposiciones.\n\n#RepudioTotalAlFraudeElectoral",
+      "views": 27242,
+      "views_label": "27,242",
+      "likes": 374,
+      "reposts": 127,
+      "replies": 274,
+      "quotes": 15,
+      "bookmarks": 2,
+      "url": "https://x.com/JorgeRoHe/status/2135930983920628147",
+      "status_url": "https://x.com/JorgeRoHe/status/2135930983920628147",
+      "created_at": "2026-12-24T02:50:04.000Z",
+      "posted_at": "2026-12-24T02:50:04.000Z",
+      "created_local": "23-dic, 20:50 CDMX",
+      "media": [
+        "photo"
       ],
       "ref_types": [],
       "star": true,
@@ -699,56 +696,27 @@
       "top10_rank": 8
     },
     {
-      "id": "2135525914188325249",
-      "handle": "@samuel_garcias",
-      "display_name": "Samuel García",
-      "name": "Samuel García",
-      "followers": 445577,
-      "text": "Este 2026, AYUDAMOS a todas y todos en Nuevo León\n\nCumplimos UN AÑO con Ayudamos a las Mujeres, sumando a 130 MIL mujeres con sus 2 mil pesos mensuales y transporte gratuito. También AYUDAMOS a las y los estudiantes con su tarjeta para tarifa preferencial en el transporte público y entregamos aparatos de movilidad para personas con discapacidad. Y por si fuera poco, también concluimos los nuevos centros comunitarios de Juárez, Cadereyta Jiménez, la primera etapa del Macrocentro de Allende y el nuevo Centro Cultural Libertad para seguir construyendo juntos más comunidad. ¡Ánimo!",
-      "original_en": "Este 2026, AYUDAMOS a todas y todos en Nuevo León\n\nCumplimos UN AÑO con Ayudamos a las Mujeres, sumando a 130 MIL mujeres con sus 2 mil pesos mensuales y transporte gratuito. También AYUDAMOS a las y los estudiantes con su tarjeta para tarifa preferencial en el transporte público y entregamos aparatos de movilidad para personas con discapacidad. Y por si fuera poco, también concluimos los nuevos centros comunitarios de Juárez, Cadereyta Jiménez, la primera etapa del Macrocentro de Allende y el nuevo Centro Cultural Libertad para seguir construyendo juntos más comunidad. ¡Ánimo!",
-      "views": 12940,
-      "views_label": "12,940",
-      "likes": 84,
-      "reposts": 9,
-      "replies": 167,
-      "quotes": 9,
-      "bookmarks": 1,
-      "url": "https://x.com/samuel_garcias/status/2135525914188325249",
-      "status_url": "https://x.com/samuel_garcias/status/2135525914188325249",
-      "created_at": "2026-12-23T00:00:28.000Z",
-      "posted_at": "2026-12-23T00:00:28.000Z",
-      "created_local": "22-dic, 18:00 CDMX",
+      "id": "2135979524563083533",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2237373,
+      "text": "Querida @cayetanaAT, muchas felicidades por tu elección como presidenta del Congreso de los Diputados de España. 🇪🇸\nCon el respaldo más amplio en 15 años, asumes una responsabilidad enorme con la claridad que siempre te ha distinguido: defender la libertad, la división de poderes y unas instituciones que sirvan a los ciudadanos, no al gobierno en turno.\nQué gusto haberte recibido este año en México y verte hoy al frente de este reto. Todo el éxito en esta nueva etapa por el bien de España y de toda Iberoamérica. ¡Un fuerte abrazo!",
+      "original_en": "Querida @cayetanaAT, muchas felicidades por tu elección como presidenta del Congreso de los Diputados de España. 🇪🇸\nCon el respaldo más amplio en 15 años, asumes una responsabilidad enorme con la claridad que siempre te ha distinguido: defender la libertad, la división de poderes y unas instituciones que sirvan a los ciudadanos, no al gobierno en turno.\nQué gusto haberte recibido este año en México y verte hoy al frente de este reto. Todo el éxito en esta nueva etapa por el bien de España y de toda Iberoamérica. ¡Un fuerte abrazo!",
+      "views": 24182,
+      "views_label": "24,182",
+      "likes": 1389,
+      "reposts": 213,
+      "replies": 45,
+      "quotes": 1,
+      "bookmarks": 11,
+      "url": "https://x.com/RicardoBSalinas/status/2135979524563083533",
+      "status_url": "https://x.com/RicardoBSalinas/status/2135979524563083533",
+      "created_at": "2026-12-24T06:02:57.000Z",
+      "posted_at": "2026-12-24T06:02:57.000Z",
+      "created_local": "24-dic, 00:02 CDMX",
       "media": [
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        },
-        {
-          "type": "photo"
-        }
+        "photo"
       ],
       "ref_types": [],
       "star": true,
@@ -756,33 +724,31 @@
       "top10_rank": 9
     },
     {
-      "id": "2135566786347073758",
-      "handle": "@alitomorenoc",
-      "display_name": "Alejandro Moreno",
-      "name": "Alejandro Moreno",
-      "followers": 251535,
-      "text": "A los cínicos y corruptos de MORENA no hay que tenerles miedo. Hay que enfrentarlos con carácter, firmeza y determinación. A nosotros nadie nos va a intimidar ni nos va a doblar.\n\nEn Colima estamos unidos y tenemos toda la fuerza para dar la batalla. Vamos a defender la democracia, las libertades y el futuro de las familias colimenses. ¡Vamos con todo para ganar! #ColimaMereceMás",
-      "original_en": "A los cínicos y corruptos de MORENA no hay que tenerles miedo. Hay que enfrentarlos con carácter, firmeza y determinación. A nosotros nadie nos va a intimidar ni nos va a doblar.\n\nEn Colima estamos unidos y tenemos toda la fuerza para dar la batalla. Vamos a defender la democracia, las libertades y el futuro de las familias colimenses. ¡Vamos con todo para ganar! #ColimaMereceMás",
-      "views": 8228,
-      "views_label": "8,228",
-      "likes": 571,
-      "reposts": 235,
-      "replies": 271,
-      "quotes": 14,
-      "bookmarks": 8,
-      "url": "https://x.com/alitomorenoc/status/2135566786347073758",
-      "status_url": "https://x.com/alitomorenoc/status/2135566786347073758",
-      "created_at": "2026-12-23T02:42:53.000Z",
-      "posted_at": "2026-12-23T02:42:53.000Z",
-      "created_local": "22-dic, 20:42 CDMX",
+      "id": "2135805856570585279",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 106110,
+      "text": "¡Todos los votos deben valer lo mismo! La Cámara de Diputados debe reflejar la pluralidad de México y garantizar una representación justa, proporcional a la voluntad expresada por millones de ciudadanos en las urnas.\n\nMorena no puede quedarse con una representación que no corresponde al respaldo ciudadano. Las curules pertenecen a las y los mexicanos, no al partido en el poder.\n\n#RepudioTotalAlFraudeElectoral",
+      "original_en": "¡Todos los votos deben valer lo mismo! La Cámara de Diputados debe reflejar la pluralidad de México y garantizar una representación justa, proporcional a la voluntad expresada por millones de ciudadanos en las urnas.\n\nMorena no puede quedarse con una representación que no corresponde al respaldo ciudadano. Las curules pertenecen a las y los mexicanos, no al partido en el poder.\n\n#RepudioTotalAlFraudeElectoral",
+      "views": 19226,
+      "views_label": "19,226",
+      "likes": 400,
+      "reposts": 155,
+      "replies": 251,
+      "quotes": 13,
+      "bookmarks": 3,
+      "url": "https://x.com/JorgeRoHe/status/2135805856570585279",
+      "status_url": "https://x.com/JorgeRoHe/status/2135805856570585279",
+      "created_at": "2026-12-23T18:32:52.000Z",
+      "posted_at": "2026-12-23T18:32:52.000Z",
+      "created_local": "23-dic, 12:32 CDMX",
       "media": [
-        {
-          "type": "video"
-        }
+        "photo"
       ],
       "ref_types": [],
-      "star": false,
-      "highlight": false,
+      "star": true,
+      "highlight": true,
       "top10_rank": 10
     }
   ],
@@ -790,251 +756,259 @@
   "outsiders_count": 0,
   "day_roster": [
     {
-      "handle": "@RicardoBSalinas",
-      "name": "Don Ricardo Salinas Pliego",
-      "hits": 2,
-      "best": 136069,
-      "total": 211079,
-      "best_url": "https://x.com/RicardoBSalinas/status/2135612509373812940"
-    },
-    {
       "handle": "@Claudiashein",
       "name": "Claudia Sheinbaum Pardo",
       "hits": 2,
-      "best": 86799,
-      "total": 143380,
-      "best_url": "https://x.com/Claudiashein/status/2135541350716375402"
-    },
-    {
-      "handle": "@JorgeRoHe",
-      "name": "Jorge Romero Herrera",
-      "hits": 2,
-      "best": 26234,
-      "total": 43987,
-      "best_url": "https://x.com/JorgeRoHe/status/2135563587619783167"
+      "best": 90988,
+      "total": 126660,
+      "best_url": "https://x.com/Claudiashein/status/2135730158925431233"
     },
     {
       "handle": "@samuel_garcias",
       "name": "Samuel García",
       "hits": 2,
-      "best": 21954,
-      "total": 34894,
-      "best_url": "https://x.com/samuel_garcias/status/2135738311025320199"
+      "best": 86757,
+      "total": 120036,
+      "best_url": "https://x.com/samuel_garcias/status/2135907676269773152"
+    },
+    {
+      "handle": "@RicardoBSalinas",
+      "name": "Don Ricardo Salinas Pliego",
+      "hits": 3,
+      "best": 44388,
+      "total": 108669,
+      "best_url": "https://x.com/RicardoBSalinas/status/2135880997858160783"
+    },
+    {
+      "handle": "@JorgeRoHe",
+      "name": "Jorge Romero Herrera",
+      "hits": 2,
+      "best": 27242,
+      "total": 46468,
+      "best_url": "https://x.com/JorgeRoHe/status/2135930983920628147"
     },
     {
       "handle": "@LillyTellez",
       "name": "Lilly Téllez",
       "hits": 1,
-      "best": 14099,
-      "total": 14099,
+      "best": 33092,
+      "total": 33092,
       "best_url": "https://x.com/LillyTellez/status/2135778260504191229"
     },
     {
       "handle": "@alitomorenoc",
       "name": "Alejandro Moreno",
-      "hits": 1,
-      "best": 8228,
-      "total": 8228,
-      "best_url": "https://x.com/alitomorenoc/status/2135566786347073758"
+      "hits": 2,
+      "best": 7346,
+      "total": 14152,
+      "best_url": "https://x.com/alitomorenoc/status/2135935385188331670"
     },
     {
       "handle": "@m_ebrard",
       "name": "Marcelo Ebrard C.",
       "hits": 1,
-      "best": 6508,
-      "total": 6508,
+      "best": 9574,
+      "total": 9574,
       "best_url": "https://x.com/m_ebrard/status/2135807278976491996"
     }
   ],
   "you_rank": {
     "handle": "@RicardoBSalinas",
-    "rank": 1,
+    "rank": 3,
     "of": 7,
-    "rank_among_watchlist": 1,
+    "rank_among_watchlist": 3,
     "total_accounts": 7,
-    "hits": 2,
-    "posts": 2,
-    "total_views": 211079,
-    "total": 211079,
-    "best_views": 136069,
-    "best": 136069,
-    "best_url": "https://x.com/RicardoBSalinas/status/2135612509373812940",
+    "hits": 3,
+    "posts": 3,
+    "total_views": 108669,
+    "total": 108669,
+    "best_views": 44388,
+    "best": 44388,
+    "best_url": "https://x.com/RicardoBSalinas/status/2135880997858160783",
     "vs_5k": "done",
     "vs_10k": "done"
   },
   "no_hits": false,
   "previous_day": {
     "date": "2026-12-23",
-    "updated": "2026-12-23T05:50:00-06:00",
-    "hits_count": 13,
-    "total_views": 321697,
-    "you_total": 95922,
-    "you_rank": 2
+    "run_label": "23 dic 17:00 CDMX",
+    "hits_count": 11,
+    "total_views": 462175,
+    "you_total_views": 211079,
+    "you_rank": 1,
+    "you_of": 7
   },
   "trend_input_only_posts": [],
   "trend_input_only": [],
   "drafts_top10": [
     {
       "rank": 1,
-      "ref_handle": "@RicardoBSalinas",
-      "ref_url": "https://x.com/RicardoBSalinas/status/2135612509373812940",
-      "ref_views": 136069,
-      "draft_en": "Una pregunta incómoda vale más que mil discursos aplaudidos. Cuando la libertad de expresión incomoda, casi siempre es porque el argumento dio en el blanco. Pregunten, cuestionen y exijan resultados: así es como crecen las empresas y así es como despierta un país.",
+      "ref_handle": "@samuel_garcias",
+      "ref_url": "https://x.com/samuel_garcias/status/2135907676269773152",
+      "ref_views": 86757,
+      "draft_en": "Antes de cerrar 2026, el mejor balance no son los aplausos ni las promesas: es lo que sí construiste, los empleos que cuidaste y las cuentas claras que entregaste. Gracias a quienes se levantan cada día a producir, emprender y no esperar nada regalado. En 2027 toca trabajar el doble… y exigir el triple de resultados.",
       "draft_keywords": [
-        "libertad de expresión",
-        "pregunta incómoda",
+        "cierre 2026",
         "resultados",
-        "cuestionar",
-        "empresas"
+        "cuentas claras",
+        "emprender",
+        "trabajo"
       ],
-      "video_tip": "Vertical 12–15 s: plano cerrado directo a cámara en escritorio, pausa breve tras la primera frase, texto grande 'Preguntar incomoda' y cierre seco con media sonrisa."
+      "video_tip": "Vertical 20–25 s: toma cálida caminando en oficina o terraza al atardecer con subtítulos limpios; frase inicial directa sobre balance de año y cierre mirando a cámara con '2027 se construye trabajando'."
     },
     {
       "rank": 2,
-      "ref_handle": "@Claudiashein",
-      "ref_url": "https://x.com/Claudiashein/status/2135541350716375402",
-      "ref_views": 86799,
-      "draft_en": "El verdadero orgullo de México no está en el discurso oficial ni en las inauguraciones de foto: está en quien abre la cortina temprano, innova en silencio, crea empleos reales y resuelve problemas sin esperar permiso. Menos palabras, más hechos y libertad para producir.",
+      "ref_handle": "@RicardoBSalinas",
+      "ref_url": "https://x.com/RicardoBSalinas/status/2135912967329734993",
+      "ref_views": 40099,
+      "draft_en": "Cada año te cobran más por lo mismo… y te lo venden como 'buenas noticias'. 🥲 En cualquier empresa seria, si subes precios y entregas menos, pierdes clientes y te vas a la quiebra. Cuidar el bolsillo de quien trabaja no es ideología: es respeto básico.",
       "draft_keywords": [
-        "orgullo",
-        "innovación",
-        "empleos reales",
-        "hechos",
-        "libertad"
+        "impuestos",
+        "bolsillo",
+        "sentido común",
+        "empresa",
+        "trabajo"
       ],
-      "video_tip": "Vertical 15–20 s: montaje ágil de 3 tomas en negocios o talleres mexicanos (cortina abriendo, equipo trabajando, entrega a cliente) con subtítulos en alto contraste 'Menos discurso, más hechos'."
+      "video_tip": "Vertical 12–15 s: corte rápido frente a pizarrón o libreta anotando 'Más cobran / Menos entregan', remate seco con media sonrisa y texto grande 'En una empresa esto quiebra'."
     },
     {
       "rank": 3,
       "ref_handle": "@LillyTellez",
       "ref_url": "https://x.com/LillyTellez/status/2135778260504191229",
-      "ref_views": 14099,
-      "draft_en": "Esta Nochebuena, mi respeto a quienes cierran el año trabajando, cuidando a su familia y construyendo con esfuerzo propio. No hace falta pedir permiso para soñar en grande: el futuro se defiende con carácter, libertad y trabajo diario. Feliz Navidad y mucho ánimo para lo que viene.",
+      "ref_views": 33092,
+      "draft_en": "Que esta Nochebuena renazca lo que de verdad sostiene a un país libre: la familia unida, el valor del esfuerzo propio y unas instituciones que sirvan al ciudadano —nunca al poder en turno—. Feliz Navidad, México. Que nunca nos falten ni la esperanza ni el carácter para defender nuestra libertad.",
       "draft_keywords": [
         "Nochebuena",
-        "esfuerzo propio",
+        "Feliz Navidad",
         "libertad",
-        "liderazgo",
-        "ánimo"
+        "familia",
+        "instituciones"
       ],
-      "video_tip": "Vertical 15–18 s: toma cálida con iluminación natural de fin de tarde (sin sobreproducción), tono sereno y cercano, texto discreto 'Gracias a quienes no se rinden' al cierre."
+      "video_tip": "Vertical 15–20 s: iluminación natural cálida junto al árbol o mesa familiar, audio limpio sin música fuerte, cierre con abrazo o brindis discreto y texto 'Libertad, familia y carácter'."
     }
   ],
   "last24h": {
-    "window": "22 dic 16:48 a 23 dic 16:48 CDMX",
-    "original_posts": 24,
-    "hits_count": 11,
-    "stars_count": 9,
-    "total_views": 462175
+    "window": "23 dic 05:47 a 24 dic 05:47 CDMX",
+    "original_posts": 20,
+    "hits_count": 13,
+    "stars_count": 10,
+    "total_views": 458651
   },
-  "virals_narrative": "En la ventana vespertina del 23 dic (22 dic 16:48 a 23 dic 16:48 CDMX) se detectaron 11 hits (9★) de 24 publicaciones originales, sumando 462,175 vistas (+43.7% vs la corrida de las 06:00). @RicardoBSalinas recuperó el #1 del día con 211,079 vistas en solo 2 citas★ (+120.1% vs 06:00), impulsado por la escalada de 'Cuánto gana Loret … 🤪' (136.1k★, +373.9%) y 'Muy de acuerdo !' (75.0k★, +181.7%). @Claudiashein se colocó #2 con 143,380 vistas en 2 hits★ (video de campus IPN en Tlaxcala 86.8k★ y mensaje de rendición de cuentas 56.6k★). @JorgeRoHe (#3, 44.0k en 2★) y @samuel_garcias (#4, 34.9k en 2★) sostuvieron tracción en agenda legislativa y política local; @LillyTellez sumó 14.1k★ con un mensaje navideño en video.",
+  "virals_narrative": "En la ventana matutina del 24 dic (23 dic 05:47 a 24 dic 05:47 CDMX) se registraron 13 hits (10★) de 20 publicaciones originales, sumando 458,651 vistas (-0.8% vs 23 dic 17:00). @RicardoBSalinas se colocó 3.º de 7 cuentas con hits (108,669 vistas en 3 originales★), detrás de @Claudiashein (126,660) y @samuel_garcias (120,036).",
   "patterns": [
-    "Citas cortas con remate irónico o postura nítida: las 2 citas de @RicardoBSalinas promediaron 105,540 vistas (136.1k★ y 75.0k★), multiplicando por más de 3.7x su alcance desde la mañana.",
-    "Video de obra + rendición de cuentas: @Claudiashein consolidó 143.4k vistas (86.8k★ en video de infraestructura IPN + 56.6k★ en mensaje directo).",
-    "Mensajes navideños y humanos en video: @LillyTellez (14.1k★, 6.5% de tasa de like, la más alta entre los hits★) capitalizó el ánimo de Nochebuena (tendencia en México con 16.7k menciones).",
-    "Agenda de reglas electorales 2027 y reconocimiento político: @JorgeRoHe (44.0k en 2★ sobre sobrerrepresentación) y @samuel_garcias (34.9k en 2★, felicitación a Dante Delgado y balance de apoyos).",
-    "Innovación y tono constructivo: @m_ebrard cerró con 6.5k en video breve sobre innovación mexicana; @alitomorenoc colocó 1 hit (8.2k en video de Colima) entre 13 publicaciones originales."
+    "Citas cortas de reacción + bolsillo ciudadano: las 2 citas mínimas de @RicardoBSalinas ('😂😂😂' y '🥲 que robo!!' sobre alza de IEPS 2027) sumaron 84,487 vistas (44.4k★ y 40.1k★).",
+    "Balance de cierre de año y rendición de cuentas en video: @Claudiashein (91.0k★) y @samuel_garcias (86.8k★) encabezaron el día con mensajes directos de fin de año.",
+    "Clima navideño con alta afinidad: el video de @LillyTellez (33.1k★) registró 2,604 likes (7.9% de tasa de like, la más alta del día), montado en las tendencias MX 'Feliz Navidad' (137.9k) y 'Nochebuena' (36.4k).",
+    "Agenda de reglas electorales y libertad institucional: @JorgeRoHe duplicó alcance (46.5k vistas, 2 hits★) con #RepudioTotalAlFraudeElectoral y @RicardoBSalinas sumó 24.2k★ felicitando a @cayetanaAT en España."
   ],
-  "narrative_synthesis": "Hoy premian los formatos cortos y con postura reconocible: citas de menos de 10 palabras que enmarcan un tema nacional, video breve de hechos concretos, y tono humano de víspera de Nochebuena. Evitar hilos largos o ráfagas (13 tuits de un solo autor apenas generaron 1 hit).",
+  "narrative_synthesis": "El 24 de diciembre ganan tres fórmulas claras: (1) balance de año / rendición de cuentas en video breve, (2) reacción corta con humor seco al bolsillo ciudadano e impuestos, y (3) mensaje navideño cercano anclado en familia, trabajo y libertad institucional. Cuidar el tono en víspera de Navidad: firmeza en ideas, cero ataques personales.",
   "trend_keywords": [
-    "libertad de expresión",
-    "sobrerrepresentación",
-    "rendición de cuentas",
-    "innovación",
+    "Feliz Navidad",
     "Nochebuena",
-    "resultados",
-    "orgullo",
-    "trabajo",
+    "libertad",
+    "impuestos",
+    "cierre 2026",
+    "rendición de cuentas",
+    "democracia",
     "vivienda",
-    "democracia"
+    "innovación",
+    "resultados"
   ],
   "trend_radar": {
-    "date": "2026-12-23",
-    "title": "Radar de tendencias — 23 dic 2026 (17:00 CDMX)",
-    "window": "22 dic 16:48 a 23 dic 16:48 CDMX",
-    "corpus": "24 originales de lista a vigilar + tendencias MX",
-    "summary": "Temas con mayor tracción hoy: debate político y libertad de expresión, obra e infraestructura educativa, reglas electorales rumbo a 2027 y clima de Nochebuena (tendencia MX).",
+    "date": "2026-12-24",
+    "title": "Radar de tendencias — 24 dic 2026 (06:00 CDMX)",
+    "window": "23 dic 05:47 a 24 dic 05:47 CDMX",
+    "corpus": "20 originales de lista a vigilar + tendencias MX",
+    "summary": "Temas con mayor tracción hoy: rendición de cuentas y vivienda, cierre de año 2026, citas breves de humor/impuestos (IEPS), mensajes navideños y debate por reglas electorales.",
     "topics": [
       {
-        "topic": "Debate político y libertad de expresión",
-        "views": 211079,
-        "note": "2 citas★ de @RicardoBSalinas (136.1k★ y 75.0k★)."
+        "topic": "Rendición de cuentas y vivienda",
+        "views": 126660,
+        "note": "2 hits★ de @Claudiashein (91.0k★ y 35.7k★ en GAM)."
       },
       {
-        "topic": "Infraestructura educativa y rendición de cuentas",
-        "views": 143380,
-        "note": "2 hits★ de @Claudiashein (86.8k★ video IPN y 56.6k★)."
+        "topic": "Cierre de año y agradecimientos 2026",
+        "views": 120036,
+        "note": "2 hits★ de @samuel_garcias (86.8k★ video y 33.3k★ a Dante Delgado)."
       },
       {
-        "topic": "Reglas electorales y pluralidad 2027",
-        "views": 43987,
-        "note": "Doble hit★ de @JorgeRoHe sobre voto proporcional."
+        "topic": "Citas breves: humor e impuestos (IEPS) + libertad",
+        "views": 108669,
+        "note": "3 hits★ de @RicardoBSalinas (44.4k★, 40.1k★ y 24.2k★)."
       },
       {
-        "topic": "Cierre de año, apoyos locales y Nochebuena",
-        "views": 48993,
-        "note": "@samuel_garcias (34.9k★) + @LillyTellez (14.1k★); 'Nochebuena' en tendencias MX (16.7k)."
+        "topic": "Democracia y representación proporcional",
+        "views": 46468,
+        "note": "2 hits★ de @JorgeRoHe (+131.4% vs ayer)."
       },
       {
-        "topic": "Innovación y presencia regional",
-        "views": 14736,
-        "note": "@alitomorenoc en Colima (8.2k) y @m_ebrard sobre innovación mexicana (6.5k)."
+        "topic": "Clima navideño y reconocimientos",
+        "views": 40438,
+        "note": "@LillyTellez (33.1k★, 7.9% like rate) + @alitomorenoc a Ciro/Feregrino (7.3k)."
       }
     ],
     "mx_trends": [
       {
-        "name": "San Juan de Aragón",
-        "volume": null
+        "name": "Clint Eastwood",
+        "volume": 690228
       },
       {
-        "name": "Gustavo A. Madero",
-        "volume": null
+        "name": "Feliz Navidad",
+        "volume": 137924
       },
       {
-        "name": "Av. 608",
-        "volume": null
+        "name": "Christmas",
+        "volume": 4717631
       },
       {
         "name": "#btsbestband",
-        "volume": 270045
+        "volume": 329784
       },
       {
-        "name": "Russo",
-        "volume": 109774
+        "name": "Rauw",
+        "volume": 18980
       },
       {
-        "name": "Cristiano Ronaldo",
-        "volume": 166189
+        "name": "San Juan de Aragón",
+        "volume": 2627
       },
       {
-        "name": "Al Nassr",
-        "volume": 83220
+        "name": "Nochebuena",
+        "volume": 36436
       },
       {
-        "name": "#FueraPirma",
-        "volume": null
+        "name": "Rosalía",
+        "volume": 28626
       },
       {
-        "name": "Rodolfo Huerta",
-        "volume": null
+        "name": "Sergio Jesús Rodríguez",
+        "volume": 10424
       },
       {
-        "name": "Nealtican",
+        "name": "Jalisco",
+        "volume": 30954
+      },
+      {
+        "name": "#EllasEnTUDN",
+        "volume": 1442
+      },
+      {
+        "name": "#mexicalitwt",
         "volume": null
       }
     ]
   },
   "leaderboards": {
-    "as_of": "2026-12-23T16:48:00-06:00",
+    "as_of": "2026-12-24T05:47:00-06:00",
     "tracking_start": "2026-10-26",
     "days_included": [
-      "2026-12-17",
       "2026-12-18",
       "2026-12-19",
       "2026-12-20",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "month_days_included": [
       "2026-12-01",
@@ -1059,51 +1033,62 @@
       "2026-12-20",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "week": {
       "label": "Semana",
-      "range": "17–23 dic 2026",
+      "title": "Semana móvil · 18–24 dic",
+      "window": "18–24 dic 2026",
+      "days": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
       "entries": [
         {
           "rank": 1,
-          "handle": "@samuel_garcias",
-          "name": "Samuel García",
-          "hits": 13,
-          "days": 5,
-          "views": 2305146,
-          "best": 1440580,
-          "best_url": "https://x.com/samuel_garcias/status/2133369575672881662"
-        },
-        {
-          "rank": 2,
           "handle": "@ricardobsalinas",
           "name": "Ricardo B. Salinas",
           "hits": 24,
           "days": 7,
-          "views": 1805172,
+          "views": 1619548,
           "best": 401189,
           "best_url": "https://x.com/RicardoBSalinas/status/2134804401264922968"
         },
         {
-          "rank": 3,
+          "rank": 2,
           "handle": "@Claudiashein",
           "name": "Claudia Sheinbaum Pardo",
           "hits": 12,
           "days": 7,
-          "views": 843355,
+          "views": 845235,
           "best": 154583,
           "best_url": "https://x.com/Claudiashein/status/2134801066633924939"
+        },
+        {
+          "rank": 3,
+          "handle": "@samuel_garcias",
+          "name": "Samuel García",
+          "hits": 13,
+          "days": 5,
+          "views": 803894,
+          "best": 387132,
+          "best_url": "https://x.com/samuel_garcias/status/2133675600921440600"
         },
         {
           "rank": 4,
           "handle": "@JorgeRoHe",
           "name": "Jorge Romero Herrera",
-          "hits": 29,
+          "hits": 18,
           "days": 7,
-          "views": 554693,
-          "best": 41357,
-          "best_url": "https://x.com/JorgeRoHe/status/2133359906946535903"
+          "views": 341096,
+          "best": 27434,
+          "best_url": "https://x.com/JorgeRoHe/status/2135156116405535205"
         },
         {
           "rank": 5,
@@ -1111,7 +1096,7 @@
           "name": "Lilly Téllez",
           "hits": 7,
           "days": 6,
-          "views": 239137,
+          "views": 263169,
           "best": 100623,
           "best_url": "https://x.com/LillyTellez/status/2134149373638439087"
         },
@@ -1119,9 +1104,9 @@
           "rank": 6,
           "handle": "@alitomorenoc",
           "name": "Alejandro Moreno",
-          "hits": 6,
+          "hits": 7,
           "days": 5,
-          "views": 132703,
+          "views": 124273,
           "best": 63346,
           "best_url": "https://x.com/alitomorenoc/status/2133674531940143233"
         },
@@ -1129,19 +1114,19 @@
           "rank": 7,
           "handle": "@m_ebrard",
           "name": "Marcelo Ebrard C.",
-          "hits": 7,
+          "hits": 8,
           "days": 6,
-          "views": 69043,
-          "best": 13859,
-          "best_url": "https://x.com/m_ebrard/status/2133422747799695561"
+          "views": 87554,
+          "best": 15687,
+          "best_url": "https://x.com/m_ebrard/status/2135475555198022082"
         },
         {
           "rank": 8,
           "handle": "@acostanaranjo",
           "name": "Guadalupe Acosta Naranjo",
-          "hits": 2,
-          "days": 2,
-          "views": 60637,
+          "hits": 1,
+          "days": 1,
+          "views": 43537,
           "best": 43537,
           "best_url": "https://x.com/acostanaranjo/status/2134306741286297938"
         }
@@ -1149,15 +1134,42 @@
     },
     "month": {
       "label": "Mes",
-      "range": "1–23 dic 2026",
+      "title": "Diciembre 2026 · 1–24 dic",
+      "window": "1–24 dic 2026",
+      "days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
       "entries": [
         {
           "rank": 1,
           "handle": "@ricardobsalinas",
           "name": "Ricardo B. Salinas",
-          "hits": 101,
-          "days": 22,
-          "views": 8002956,
+          "hits": 105,
+          "days": 23,
+          "views": 7996468,
           "best": 401189,
           "best_url": "https://x.com/RicardoBSalinas/status/2134804401264922968"
         },
@@ -1165,9 +1177,9 @@
           "rank": 2,
           "handle": "@Claudiashein",
           "name": "Claudia Sheinbaum Pardo",
-          "hits": 65,
-          "days": 23,
-          "views": 7406239,
+          "hits": 67,
+          "days": 24,
+          "views": 7509779,
           "best": 1621441,
           "best_url": "https://x.com/Claudiashein/status/2130075146199445789"
         },
@@ -1175,9 +1187,9 @@
           "rank": 3,
           "handle": "@samuel_garcias",
           "name": "Samuel García",
-          "hits": 57,
-          "days": 21,
-          "views": 4959814,
+          "hits": 59,
+          "days": 22,
+          "views": 5063774,
           "best": 1440580,
           "best_url": "https://x.com/samuel_garcias/status/2133369575672881662"
         },
@@ -1185,9 +1197,9 @@
           "rank": 4,
           "handle": "@JorgeRoHe",
           "name": "Jorge Romero Herrera",
-          "hits": 161,
-          "days": 23,
-          "views": 3016331,
+          "hits": 162,
+          "days": 24,
+          "views": 3038894,
           "best": 46584,
           "best_url": "https://x.com/JorgeRoHe/status/2127542748076966316"
         },
@@ -1195,9 +1207,9 @@
           "rank": 5,
           "handle": "@alitomorenoc",
           "name": "Alejandro Moreno",
-          "hits": 69,
-          "days": 19,
-          "views": 1203696,
+          "hits": 72,
+          "days": 20,
+          "views": 1224108,
           "best": 85580,
           "best_url": "https://x.com/alitomorenoc/status/2127773046781956404"
         },
@@ -1205,9 +1217,9 @@
           "rank": 6,
           "handle": "@LillyTellez",
           "name": "Lilly Téllez",
-          "hits": 34,
-          "days": 18,
-          "views": 1075920,
+          "hits": 35,
+          "days": 19,
+          "views": 1117736,
           "best": 125252,
           "best_url": "https://x.com/LillyTellez/status/2127562324282155434"
         },
@@ -1225,9 +1237,9 @@
           "rank": 8,
           "handle": "@m_ebrard",
           "name": "Marcelo Ebrard C.",
-          "hits": 40,
-          "days": 18,
-          "views": 480212,
+          "hits": 42,
+          "days": 19,
+          "views": 512582,
           "best": 43387,
           "best_url": "https://x.com/m_ebrard/status/2127774580546892124"
         },
@@ -1255,219 +1267,228 @@
     }
   },
   "imagen_rsp": {
-    "fecha": "2026-12-23 (17:00)",
+    "fecha": "2026-12-24 (06:00)",
     "parcial": false,
-    "ventana": "2026-12-22T22:48:00Z a 2026-12-23T22:48:00Z (22 dic 16:48 a 23 dic 16:48 CDMX)",
+    "ventana": "2026-12-23T11:47:00Z a 2026-12-24T11:47:00Z (23 dic 05:47 a 24 dic 05:47 CDMX)",
     "posts_propios": {
-      "originales": 2,
-      "vistas": 211079,
-      "likes": 4973,
-      "reposts": 941,
-      "respuestas": 116,
+      "originales": 3,
+      "vistas": 108669,
+      "likes": 2838,
+      "reposts": 608,
+      "respuestas": 146,
       "citas": 4,
       "top": {
-        "url": "https://x.com/RicardoBSalinas/status/2135612509373812940",
-        "vistas": 136069
+        "url": "https://x.com/RicardoBSalinas/status/2135880997858160783",
+        "vistas": 44388
       },
-      "delta_vs_run_previo_06h": {
+      "delta_vs_run_previo_17h": {
+        "vistas_prev": 211079,
+        "vistas_pct": -48.5,
+        "likes_prev": 4973,
+        "likes_pct": -42.9,
+        "reposts_prev": 941,
+        "reposts_pct": -35.4,
+        "respuestas_prev": 116,
+        "respuestas_pct": 25.9
+      },
+      "delta_vs_manana_previa_06h": {
         "vistas_prev": 95922,
-        "vistas_pct": 120.1,
+        "vistas_pct": 13.3,
         "likes_prev": 2895,
-        "likes_pct": 71.8,
+        "likes_pct": -2,
         "reposts_prev": 673,
-        "reposts_pct": 39.8,
+        "reposts_pct": -9.7,
         "respuestas_prev": 183,
-        "respuestas_pct": -36.6
-      },
-      "delta_vs_tarde_previa_17h": {
-        "vistas_prev": 410902,
-        "vistas_pct": -48.6,
-        "likes_prev": 25304,
-        "likes_pct": -80.3,
-        "reposts_prev": 6012,
-        "reposts_pct": -84.3,
-        "respuestas_prev": 1716,
-        "respuestas_pct": -93.2
+        "respuestas_pct": -20.2
       },
       "posts": [
         {
-          "url": "https://x.com/RicardoBSalinas/status/2135612509373812940",
-          "vistas": 136069,
-          "likes": 3962,
-          "reposts": 789,
-          "respuestas": 92,
-          "citas": 4,
-          "nota": "Cuánto gana Loret … 🤪 https://t.co/3Dj9s7B6Dt"
+          "url": "https://x.com/RicardoBSalinas/status/2135880997858160783",
+          "vistas": 44388,
+          "likes": 801,
+          "reposts": 197,
+          "respuestas": 45,
+          "citas": 2,
+          "nota": "😂😂😂 https://t.co/fAH9xHbXN7"
         },
         {
-          "url": "https://x.com/RicardoBSalinas/status/2135612086738677768",
-          "vistas": 75010,
-          "likes": 1011,
-          "reposts": 152,
-          "respuestas": 24,
-          "citas": 0,
-          "nota": "Muy de acuerdo ! https://t.co/ZnVXLbPYFv"
+          "url": "https://x.com/RicardoBSalinas/status/2135912967329734993",
+          "vistas": 40099,
+          "likes": 648,
+          "reposts": 198,
+          "respuestas": 56,
+          "citas": 1,
+          "nota": "🥲 que robo!! https://t.co/s4usZ63zRE"
+        },
+        {
+          "url": "https://x.com/RicardoBSalinas/status/2135979524563083533",
+          "vistas": 24182,
+          "likes": 1389,
+          "reposts": 213,
+          "respuestas": 45,
+          "citas": 1,
+          "nota": "Querida @cayetanaAT, muchas felicidades por tu elección como presidenta del Congreso de los Diputados de España. 🇪🇸 Con el respaldo más am"
         }
       ]
     },
     "conversacion": {
-      "menciones_24h": 3537,
-      "menciones_24h_previas": 5509,
-      "cambio_pct": -35.8,
+      "menciones_24h": 2437,
+      "menciones_24h_previas": 4762,
+      "cambio_pct": -48.8,
+      "menciones_17h": 3537,
+      "cambio_vs_17h_pct": -31.1,
       "menciones_06h": 4751,
-      "cambio_vs_06h_pct": -25.6,
-      "nota_ventana_conteo": "3,537 cubre 23.8 h (22 dic 17:00 a 23 dic 16:48 CDMX); el corte 22:00–23:00Z del 22 dic sumó 233 menciones. Estimado prorrateado 24h: 3,584 vs 5,491 (−34.7%).",
-      "muestra_revisada": 158,
+      "cambio_vs_06h_pct": -48.7,
+      "nota_ventana_conteo": "Conteo exacto getPostsCountsRecent (-is:retweet) para 23 dic 05:48 a 24 dic 05:47 CDMX (2437 menciones) vs 24 h previas alineadas hora por hora (4762 menciones).",
+      "muestra_revisada": 145,
       "excluidas": {
-        "bots_o_copypaste": 68,
-        "pro_morena": 5,
-        "ruido_no_verificadas_insultos": 48
+        "bots_o_copypaste": 50,
+        "pro_morena": 10,
+        "ruido_no_verificadas_insultos": 74
       },
-      "validas": 37,
+      "validas": 11,
       "tono": {
         "favorables": 2,
         "informativas": 5,
-        "criticas": 30
+        "criticas": 4
       },
       "temas": [
-        "Reacción irónica y crítica sobre su exposición mediática (top mención válida: @Maks_Humano, 22.8k vistas).",
-        "Cobertura periodística de medio establecido (@SinEmbargoMX, 1.5k vistas) sobre presuntos vínculos políticos/mediáticos tras una detención en Bolivia; registrada solo como nota publicada, sin dar por hechos los señalamientos.",
-        "Debate sobre contenidos de TV Azteca desde el Congreso CDMX (@DianaSanchezBar, 1.2k vistas), impuestos y escenario rumbo a 2030.",
-        "Notas informativas y clips de entrevista (@TheNewInsightMX, 494 vistas; @zarateaz1, 86 vistas sobre presidenciables 2026)."
+        "Debate fiscal sobre impuestos (mención válida con mayor alcance: @MrOofXD, 1.8k vistas).",
+        "Cobertura crítica de medios/columnas sobre entorno electoral 2027 (@SinEmbargoMX, 891 vistas; registrada solo como nota publicada, sin dar por hechos los señalamientos) y vencimiento de contrato estatal de 338.4 mdp en Edomex (@ADNoticiasMex, 333 vistas).",
+        "Menciones informativas internacionales sobre su mensaje navideño de 2021 respecto a Bitcoin (@hi2morrow_x, @iWish_2zmun y @grok).",
+        "Especulación periodística tras la salida de Manuel Feregrino de Grupo Fórmula (@maribelnucruz, 152 vistas) y mensajes puntuales de apoyo (@CarlosJiromex, @ccnancyy)."
       ],
       "top_menciones": [
         {
-          "handle": "@Maks_Humano",
-          "url": "https://x.com/Maks_Humano/status/2135584170642464904",
-          "vistas": 22787,
-          "likes": 238,
-          "reposts": 40,
+          "handle": "@MrOofXD",
+          "url": "https://x.com/MrOofXD/status/2135769392516563049",
+          "vistas": 1766,
+          "likes": 50,
+          "reposts": 0,
           "tono": "critica",
-          "nota": "Ironía sobre supuesta campaña mediática y exposición de RSP."
+          "nota": "Debate sobre críticas a RSP enfocadas en el tema fiscal."
         },
         {
           "handle": "@SinEmbargoMX",
-          "url": "https://x.com/SinEmbargoMX/status/2135845400515137574",
-          "vistas": 1475,
-          "likes": 3,
+          "url": "https://x.com/SinEmbargoMX/status/2136009374741184744",
+          "vistas": 891,
+          "likes": 2,
           "reposts": 0,
-          "tono": "informativa",
-          "nota": "Nota periodística sobre presuntos vínculos políticos y mediáticos (medio verificado, 1.59M seguidores)."
-        },
-        {
-          "handle": "@DianaSanchezBar",
-          "url": "https://x.com/DianaSanchezBar/status/2135579212773781894",
-          "vistas": 1161,
-          "likes": 26,
-          "reposts": 4,
           "tono": "critica",
-          "nota": "Crítica de diputada local CDMX sobre contenidos de TV Azteca."
+          "nota": "Nota periodística (1.59M seguidores) sobre narrativa de 'fraude electoral' y campañas en Meta rumbo a 2027; registrada sin asumir como hechos los señalamientos."
         },
         {
-          "handle": "@TheNewInsightMX",
-          "url": "https://x.com/TheNewInsightMX/status/2135515992516145536",
-          "vistas": 494,
-          "likes": 10,
+          "handle": "@ADNoticiasMex",
+          "url": "https://x.com/ADNoticiasMex/status/2135919213562757590",
+          "vistas": 333,
+          "likes": 0,
           "reposts": 0,
-          "tono": "informativa",
-          "nota": "Clip sobre declaraciones de RSP respecto a lealtades y traiciones."
+          "tono": "critica",
+          "nota": "Columna sobre contrato de 338.4 mdp de empresas de RSP con Edomex próximo a vencer en marzo."
         },
         {
-          "handle": "@ladelaplayamx",
-          "url": "https://x.com/ladelaplayamx/status/2135784348368408687",
-          "vistas": 398,
-          "likes": 6,
-          "reposts": 1,
+          "handle": "@CelesteSaenzM",
+          "url": "https://x.com/CelesteSaenzM/status/2135708111575069148",
+          "vistas": 317,
+          "likes": 8,
+          "reposts": 10,
           "tono": "critica",
-          "nota": "Rechazo a perfilarlo como opción presidencial para 2030."
+          "nota": "Crítica en video publicada por periodista."
+        },
+        {
+          "handle": "@maribelnucruz",
+          "url": "https://x.com/maribelnucruz/status/2135930928065101879",
+          "vistas": 152,
+          "likes": 4,
+          "reposts": 2,
+          "tono": "informativa",
+          "nota": "Comentario sobre salida de Manuel Feregrino de Grupo Fórmula y posible llegada a TV Azteca."
+        },
+        {
+          "handle": "@CarlosJiromex",
+          "url": "https://x.com/CarlosJiromex/status/2135829763310985377",
+          "vistas": 48,
+          "likes": 2,
+          "reposts": 0,
+          "tono": "favorable",
+          "nota": "Defiende el perfil trabajador de RSP en contraste con críticos políticos."
         }
       ]
     }
   },
   "rivales": {
-    "fecha": "2026-12-23 (06:00)",
-    "ventana_vs": "vs 22 dic 06:00 CDMX",
+    "fecha": "2026-12-24 (06:00)",
+    "ventana_vs": "vs 23 dic 06:00 CDMX",
     "con_cambios": [
       {
-        "nombre": "Claudia Sheinbaum",
-        "handle": "@Claudiashein",
-        "cambio": "Subió de 111.1k a 120.3k vistas (+8.3%) en 2 hits★ y tomó el 1.º del día. En su mañanera del 22 dic evitó fijar fecha para un acuerdo arancelario con EE. UU., rechazó que México tenga sobrecapacidad manufacturera y anunció el nuevo campus del IPN en Tlaxcala (57.0k) además de balance de turismo (63.3k).",
+        "nombre": "Samuel García",
+        "handle": "@samuel_garcias",
+        "cambio": "Se disparó +537.9% en X: pasó de 18.8k (0★) a 120.0k vistas en 2 hits★ (86.8k video de cierre de año y 33.3k felicitación a Dante Delgado). En prensa (23 dic), las fiscalías General y Anticorrupción de NL rechazaron haberlo exonerado y juez revocó el cierre de 5 carpetas por desvíos; además, la SCJN rechazó obligarlo a reabrir oficinas en vacaciones.",
         "links": [
-          "https://x.com/Claudiashein/status/2135370451987615866",
-          "https://x.com/Claudiashein/status/2135541350716375402",
-          "https://elindependiente.mx/nacional/2026/12/23/eu-presiona-a-mexico-y-complica-acuerdo-arancelario-sheinbaum/"
+          "https://x.com/samuel_garcias/status/2135907676269773152",
+          "https://x.com/samuel_garcias/status/2135738311025320199",
+          "https://lasillarota.com/estados/2026/12/23/fiscalias-de-nl-niegan-exoneracion-de-samuel-garcia-por-desvios-542972.html",
+          "https://www.jornada.com.mx/2026/12/23/politica/006n1pol"
         ]
       },
       {
-        "nombre": "Marcelo Ebrard",
-        "handle": "@m_ebrard",
-        "cambio": "Más que duplicó alcance: de 12.4k (1 hit) a 29.3k en 2 hits★ (+135.6%): foto 'Vamos bien !!' (15.7k) y video sobre el ciclista Anders Grandien (13.6k). En prensa, El Imparcial destacó que México cerró el G20 sin alivio arancelario automotriz mientras Economía busca reducir excepciones al T-MEC.",
+        "nombre": "Claudia Sheinbaum",
+        "handle": "@Claudiashein",
+        "cambio": "Subió +5.3% en X (120.3k → 126.7k vistas, 2 hits★) y se mantuvo 1.ª entre rivales. En prensa (23–24 dic), negó que las exigencias de EE. UU. sean de seguridad, defendió la ayuda a Cuba y entregó 1,112 escrituras en la GAM (La Razón); reaccionó al caso Manelick de la Parra y perfila propuesta de Ley de Seguridad Interior para el Ejército después de 2028 (El Financiero / El País).",
         "links": [
-          "https://x.com/m_ebrard/status/2135475555198022082",
-          "https://x.com/m_ebrard/status/2135425521442078876",
-          "https://www.elimparcial.com/dinero/2026/12/22/aunque-la-participacion-de-sheinbaum-en-el-g20-permitio-avanzar-en-acercamientos-y-acuerdos-con-brasil-y-canada-mexico-salio-de-la-cumbre-sin-un-alivio-arancelario-automotriz-bajo-la-seccion-232-y-la-301-por-presunto-trabajo-forzoso-supuesta-sobrecapacidad-manufacturera-y-uso-de-insumos-de-china-lo-que-podria-prolongar-la-cautela-economica-durante-casi-todo-2027-mientras-marcelo-ebrard-busca-reducir-esas-excepciones-al-t-mec/"
+          "https://x.com/Claudiashein/status/2135730158925431233",
+          "https://x.com/Claudiashein/status/2135927643623321947",
+          "https://www.razon.com.mx/mexico/2026/12/24/csp-niega-que-exigencias-de-eu-sean-de-seguridad/",
+          "https://www.elfinanciero.com.mx/nacional/2026/12/23/conferencia-claudia-sheinbaum-23-de-diciembre-de-2026-ultimas-noticias-en-vivo/"
+        ]
+      },
+      {
+        "nombre": "Jorge Romero",
+        "handle": "@JorgeRoHe",
+        "cambio": "Más que duplicó alcance en X: pasó de 20.1k (1★) a 46.5k vistas (2★, +131.4%) reforzando #RepudioTotalAlFraudeElectoral y representación proporcional; Político MX recogió su advertencia de movilizaciones ('Vamos a tomar las calles').",
+        "links": [
+          "https://x.com/JorgeRoHe/status/2135930983920628147",
+          "https://x.com/JorgeRoHe/status/2135805856570585279",
+          "https://x.com/politicomx/status/2135948458196398396"
         ]
       },
       {
         "nombre": "Lilly Téllez",
         "handle": "@LillyTellez",
-        "cambio": "Bajó de 79.1k (2 hits★) a 22.8k (1 hit★): cita breve '¡Qué maravilla!' (22.8k) respaldando la solicitud de información de Pablo Lemus a la Fiscalía de Jalisco sobre la detención del escritor Sergio Jesús Rodríguez.",
+        "cambio": "Subió +45.0% en X (22.8k → 33.1k vistas, 1 hit★) con video navideño ('Renace la esperanza') que registró 7.9% de tasa de like, la más alta de todos los hits★ del día.",
         "links": [
-          "https://x.com/LillyTellez/status/2135483148586901903"
+          "https://x.com/LillyTellez/status/2135778260504191229"
         ]
       },
       {
-        "nombre": "Jorge Romero Herrera",
-        "handle": "@JorgeRoHe",
-        "cambio": "Bajó de 45.3k (2 hits★) a 20.1k (1 hit★) con video recordando la proclama de Clouthier contra la sobrerrepresentación (#RepudioTotalAlFraudeElectoral). El PAN anunció que llevará el caso ante foros internacionales (El Independiente) y hoy publicó columna de opinión en El Universal sobre el proceso electoral.",
-        "links": [
-          "https://x.com/JorgeRoHe/status/2135563587619783167",
-          "https://elindependiente.mx/geopolitica/2026/12/22/va-pan-a-foros-internacionales-por-sobrerepresentacion/",
-          "https://www.eluniversal.com.mx/opinion/jorge-romero-herrera/para-defender-tu-libertad-en-accion-nacional-estamos-listos/"
-        ]
-      },
-      {
-        "nombre": "Alejandro Moreno",
+        "nombre": "Alejandro 'Alito' Moreno",
         "handle": "@alitomorenoc",
-        "cambio": "Mantuvo alta cadencia (11 originales, 39.3k totales; 2 hits de 8.4k y 6.1k, 0★ vs 1★ ayer). Se lanzó contra Jorge Álvarez Máynez llamándolo 'esquirol de Morena' (Infobae) y acompañó a Adrián de la Garza en su registro en Nuevo León (Telediario); también registró la coalición PAN-PRI en Colima.",
+        "cambio": "Cayó −64.0% en X (39.3k → 14.2k vistas en 2 hits, 0★, 8 originales): homenaje a Ciro Gómez Leyva y Manuel Feregrino por 26 años juntos en Grupo Fórmula (7.3k) y ataque a Morena en Campeche adelantando candidata de coalición PRI-PAN (6.8k).",
         "links": [
-          "https://x.com/alitomorenoc/status/2135495298017354043",
-          "https://x.com/alitomorenoc/status/2135459739870048451",
-          "https://www.infobae.com/mexico/2026/12/22/alito-moreno-se-lanza-contra-maynez-lo-tacha-de-esquirol-de-morena-por-negarse-a-formar-bloque-opositor/"
+          "https://x.com/alitomorenoc/status/2135935385188331670",
+          "https://x.com/alitomorenoc/status/2135859944750522514"
         ]
       },
       {
-        "nombre": "Samuel García",
-        "handle": "@samuel_garcias",
-        "cambio": "Reactivó su cuenta: pasó de 0 a 2 hits (18.8k vistas, sin★) con balance de gira internacional y primer año de 'Ayudamos a las Mujeres'. En frentes legales, un juez federal que trabajó en su gobierno se excusó de resolver la suspensión definitiva de su amparo (Telediario) y la SCJN negó al Congreso de NL suspensión para obligar a reabrir oficinas estatales (La Jornada / Gobernantes).",
+        "nombre": "Marcelo Ebrard",
+        "handle": "@m_ebrard",
+        "cambio": "Cayó −67.3% en X (29.3k con 2★ → 9.6k en 1 hit, 0★) con video breve de innovación mexicana; sin novedades confirmadas en prensa nacional en las últimas 24 h.",
         "links": [
-          "https://x.com/samuel_garcias/status/2135502295437922506",
-          "https://x.com/samuel_garcias/status/2135525914188325249",
-          "https://www.telediario.mx/politica/juez-federal-excusa-resolver-amparo-samuel-garcia",
-          "https://www.gobernantes.com/vernota.php?id=538379"
+          "https://x.com/m_ebrard/status/2135807278976491996"
         ]
       },
       {
-        "nombre": "Maru Campos",
-        "handle": "@MaruCampos_G",
-        "cambio": "Bajó de 4.4k (2 orig) a 1.6k (1 video navideño). En lo jurídico-electoral, la Sala Superior del TEPJF confirmó el 22 dic que el Instituto Estatal Electoral de Chihuahua —y no el INE— debe conocer las denuncias de Ariadna Montiel y Morena en su contra (MVS Noticias).",
+        "nombre": "Omar García Harfuch",
+        "handle": "@OHarfuch",
+        "cambio": "Sin originales en X (0). Única mención reciente confirmada en prensa (El Heraldo de México, columna Sacapuntas 24 dic): operativo preventivo de la SSPC contra fraudes en paquetería decembrina.",
         "links": [
-          "https://x.com/MaruCampos_G/status/2135450718337114127",
-          "https://mvsnoticias.com/nacional/2026/12/22/confirma-tepjf-competencia-electoral-de-chihuahua-en-denuncias-contra-maru-campos-757766.html"
-        ]
-      },
-      {
-        "nombre": "Guadalupe Acosta Naranjo",
-        "handle": "@acostanaranjo",
-        "cambio": "Sin originales en X (0 vs 1 ayer), pero concretó la reunión con la gobernadora Margarita González Saravia en Morelos y entregó un documento con cinco peticiones, incluyendo protección a la familia de Oswaldo Castañeda y un mapa de riesgos electorales rumbo a 2027 (Infobae / El Universal).",
-        "links": [
-          "https://www.infobae.com/mexico/2026/12/23/somos-pide-al-gobierno-de-morelos-proteger-a-la-familia-de-oswaldo-castaneda-y-realizar-un-mapa-de-riesgos-electorales/",
-          "https://www.eluniversal.com.mx/nacion/somos-exige-a-morelos-garantizar-elecciones-libres-y-pacificas-en-2027-pide-proteccion-para-familiares-de-dirigente-asesinado/"
+          "https://heraldodemexico.com.mx/opinion/2026/12/24/sacapuntas-2937803.html"
         ]
       }
     ],
     "sin_cambios": [
-      "Omar García Harfuch (@OHarfuch): 0 originales en X y sin novedades confirmadas en prensa nacional en las últimas 24 h (los resultados recientes corresponden a notas previas o de archivo)."
+      "Maru Campos (@MaruCampos_G): solo 1 video navideño local en X (1.2k vistas, 0 hits; ayer 1.6k) y sin novedades confirmadas en prensa tras el fallo del TEPJF.",
+      "Guadalupe Acosta Naranjo (@acostanaranjo): 0 originales en X y sin hechos nuevos confirmados en prensa en las últimas 24 h (solo columna de opinión en La Crónica de Morelos sobre su reunión del martes)."
     ]
   }
 }

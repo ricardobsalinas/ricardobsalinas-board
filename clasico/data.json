@@ -30,271 +30,88 @@
     "experiment": true,
     "self_quote_badge": true
   },
-  "virals_window": "24 dic 05:52 a 25 dic 05:52 CDMX",
+  "virals_window": "24 dic 16:47 a 25 dic 16:47 CDMX",
   "virals_target": 5000,
   "timezone": "America/Mexico_City",
-  "title": "Digest de viralidad en X — 25 dic 2026 (06:00 CDMX)",
+  "title": "Score de viralidad en X · 25 dic 2026 (17:00 CDMX)",
   "date": "2026-12-25",
-  "updated": "2026-12-25T05:56:02-06:00",
-  "hits_count": 11,
+  "updated": "25 dic 16:47 CDMX",
+  "hits_count": 6,
   "hits": [
-    {
-      "id": "2136214904029999388",
-      "handle": "@Claudiashein",
-      "display_name": "Claudia Sheinbaum Pardo",
-      "name": "Claudia Sheinbaum Pardo",
-      "followers": 5272189,
-      "text": "Feliz Navidad a todas y todos los mexicanos. https://t.co/EmgmckROIX",
-      "original_en": "Feliz Navidad a todas y todos los mexicanos. https://t.co/EmgmckROIX",
-      "views": 543591,
-      "views_label": "543,591",
-      "likes": 20978,
-      "reposts": 3548,
-      "replies": 1647,
-      "quotes": 217,
-      "bookmarks": 451,
-      "url": "https://x.com/Claudiashein/status/2136214904029999388",
-      "status_url": "https://x.com/Claudiashein/status/2136214904029999388",
-      "created_at": "2026-12-24T21:38:16.000Z",
-      "posted_at": "2026-12-24T21:38:16.000Z",
-      "created_local": "24-dic, 15:38 CDMX",
-      "media": [
-        "video"
-      ],
-      "ref_types": [],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 1,
-      "draft_en": "Feliz Navidad a todas las familias que hoy se sientan a la mesa después de un año de chambear duro. Gracias a quienes construyen, emprenden y no se rinden. Que el 2027 los encuentre con salud, libertad y más ganas de crecer. ¡Un abrazo fuerte! 🎄🇲🇽",
-      "draft_keywords": [
-        "Navidad",
-        "familia",
-        "libertad",
-        "emprender",
-        "2027"
-      ],
-      "video_tip": "Video vertical de 20–30 s en tono sereno y cálido (plano medio, luz natural o sobremesa familiar), mirando a cámara sin leer; cierra con una sonrisa y pausa de 1 s.",
-      "category": "Otros"
-    },
-    {
-      "id": "2136177514456195522",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237313,
-      "text": "Ella es Mentirosa y Corrupta.\n\nSabe perfectamente que el régimen Stalinisita Cubano es lo que no funciona en la isla … Pero insiste en desviar la responsabilidad del fracaso económico y politico hacia el supuesto “bloqueo que sufre” la isla. https://t.co/4TAb6z0mI8",
-      "original_en": "Ella es Mentirosa y Corrupta.\n\nSabe perfectamente que el régimen Stalinisita Cubano es lo que no funciona en la isla … Pero insiste en desviar la responsabilidad del fracaso económico y politico hacia el supuesto “bloqueo que sufre” la isla. https://t.co/4TAb6z0mI8",
-      "views": 97407,
-      "views_label": "97,407",
-      "likes": 5397,
-      "reposts": 1654,
-      "replies": 441,
-      "quotes": 25,
-      "bookmarks": 44,
-      "url": "https://x.com/RicardoBSalinas/status/2136177514456195522",
-      "status_url": "https://x.com/RicardoBSalinas/status/2136177514456195522",
-      "created_at": "2026-12-24T19:09:42.000Z",
-      "posted_at": "2026-12-24T19:09:42.000Z",
-      "created_local": "24-dic, 13:09 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 2,
-      "category": "Economía y empleo"
-    },
     {
       "id": "2136258579124334702",
       "handle": "@RicardoBSalinas",
       "display_name": "Don Ricardo Salinas Pliego",
       "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237313,
+      "followers": 2237330,
       "text": "Antes de que sea Navidad… no olvidemos quien arruinó al país con pura corrupción y alianzas con él crimen organizado. https://t.co/0xgUWmHs0M",
       "original_en": "Antes de que sea Navidad… no olvidemos quien arruinó al país con pura corrupción y alianzas con él crimen organizado. https://t.co/0xgUWmHs0M",
-      "views": 44495,
-      "views_label": "44,495",
-      "likes": 2606,
-      "reposts": 889,
-      "replies": 112,
-      "quotes": 7,
-      "bookmarks": 24,
+      "views": 73281,
+      "views_label": "73.3k",
+      "likes": 4683,
+      "reposts": 1673,
+      "replies": 185,
+      "quotes": 8,
+      "bookmarks": 42,
       "url": "https://x.com/RicardoBSalinas/status/2136258579124334702",
       "status_url": "https://x.com/RicardoBSalinas/status/2136258579124334702",
       "created_at": "2026-12-25T00:31:49.000Z",
       "posted_at": "2026-12-25T00:31:49.000Z",
-      "created_local": "24-dic, 18:31 CDMX",
+      "created_local": "24 dic 18:31 CDMX",
       "media": [],
       "ref_types": [
         "quoted"
       ],
       "star": true,
       "highlight": true,
-      "top10_rank": 3,
-      "category": "Corrupción y justicia"
-    },
-    {
-      "id": "2136226593320403054",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237313,
-      "text": "¿Y el tinto? https://t.co/yekzOKZlbJ",
-      "original_en": "¿Y el tinto? https://t.co/yekzOKZlbJ",
-      "views": 37886,
-      "views_label": "37,886",
-      "likes": 1089,
-      "reposts": 265,
-      "replies": 33,
-      "quotes": 2,
-      "bookmarks": 7,
-      "url": "https://x.com/RicardoBSalinas/status/2136226593320403054",
-      "status_url": "https://x.com/RicardoBSalinas/status/2136226593320403054",
-      "created_at": "2026-12-24T22:24:43.000Z",
-      "posted_at": "2026-12-24T22:24:43.000Z",
-      "created_local": "24-dic, 16:24 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 4,
-      "category": "Otros"
-    },
-    {
-      "id": "2136225926069555583",
-      "handle": "@m_ebrard",
-      "display_name": "Marcelo Ebrard C.",
-      "name": "Marcelo Ebrard C.",
-      "followers": 2708607,
-      "text": "Felicidades !! https://t.co/FUvVRS5xw6",
-      "original_en": "Felicidades !! https://t.co/FUvVRS5xw6",
-      "views": 33931,
-      "views_label": "33,931",
-      "likes": 876,
-      "reposts": 140,
-      "replies": 200,
-      "quotes": 17,
-      "bookmarks": 12,
-      "url": "https://x.com/m_ebrard/status/2136225926069555583",
-      "status_url": "https://x.com/m_ebrard/status/2136225926069555583",
-      "created_at": "2026-12-24T22:22:04.000Z",
-      "posted_at": "2026-12-24T22:22:04.000Z",
-      "created_local": "24-dic, 16:22 CDMX",
-      "media": [
-        "video"
-      ],
-      "ref_types": [],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 5,
-      "category": "Otros"
-    },
-    {
-      "id": "2136176278894199137",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237313,
-      "text": "¡Está genial esto! … La riqueza está en tu cabeza … 👍 https://t.co/xT8LcjdTN0",
-      "original_en": "¡Está genial esto! … La riqueza está en tu cabeza … 👍 https://t.co/xT8LcjdTN0",
-      "views": 28175,
-      "views_label": "28,175",
-      "likes": 477,
-      "reposts": 112,
-      "replies": 41,
-      "quotes": 0,
-      "bookmarks": 12,
-      "url": "https://x.com/RicardoBSalinas/status/2136176278894199137",
-      "status_url": "https://x.com/RicardoBSalinas/status/2136176278894199137",
-      "created_at": "2026-12-24T19:04:47.000Z",
-      "posted_at": "2026-12-24T19:04:47.000Z",
-      "created_local": "24-dic, 13:04 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 6,
-      "draft_en": "En un país libre, el mejor regalo de Navidad no cabe debajo del árbol: es la mentalidad para crear valor, resolver problemas y no pedir permiso para salir adelante. La riqueza empieza en tu cabeza.",
+      "top10_rank": 1,
+      "draft_en": "Antes de que termine el año, vale la pena hacernos una pregunta honesta: ¿qué construimos con nuestro propio esfuerzo y qué seguimos esperando que alguien más resuelva?\n\nLa libertad no llega por decreto. Se defiende todos los días trabajando, emprendiendo y cuidando a la familia.\n\nQue el 2027 nos encuentre más fuertes, más libres y con menos excusas.",
       "draft_keywords": [
         "libertad",
-        "mentalidad",
-        "crear valor",
-        "riqueza",
-        "emprender"
+        "esfuerzo",
+        "emprender",
+        "familia",
+        "México"
       ],
-      "video_tip": "Clip de 12–18 s de corte limpio con subtítulos grandes en alto contraste; arranca directo en la primera frase (gancho en 2 s) y remata con gesto firme.",
-      "category": "Otros"
+      "video_tip": "Clip vertical 20–30 s, plano medio con luz cálida, subtítulos grandes palabra por palabra y pausa breve antes de «La libertad no llega por decreto».",
+      "category": "Corrupción y justicia"
     },
     {
       "id": "2136298270116757880",
       "handle": "@RicardoBSalinas",
       "display_name": "Don Ricardo Salinas Pliego",
       "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237313,
-      "text": "Mis queridos sobrinos, en estas vísperas de Navidad quiero aprovechar para mandarles un fuerte abrazo y desearles unas muy felices fiestas en compañía de sus seres queridos. \n\nY para cerrar el año con arte de primer nivel, fíjense en esta verdadera obra maestra del Renacimiento que resguardamos en @ColeccionesRSP: Adán y Eva, un grabado de 1504 del genio alemán Alberto Durero.\n\nDurero pasó años obsesionado buscando la fórmula matemática de la belleza perfecta, y este grabado fue su primera gran respuesta. ¿Por qué eligió a Adán y Eva? Porque antes del pecado original representaban la creación humana en su estado más puro: la oportunidad ideal para plasmar el cuerpo humano sin los estragos del tiempo ni la enfermedad.\n\nY pongan atención al detalle en el árbol: en una tablilla colgada se lee «Albert Dvrer Noricvs Faciebat 1504» (Durero el de Núremberg lo hizo en 1504). Es la única vez en toda su obra en la que firmó con su nombre completo en latín. Así de orgulloso estaba del resultado, y con toda razón.\n\nLa búsqueda de la excelencia y la perfección siempre vale la pena. \n\nSigan descubriendo nuestro acervo artístico y documental en el micrositio de la biblioteca: https://t.co/BnOwsroYC3\n\n¡Feliz Navidad a todos!\n\n#AlbertoDurero \n#AdánYEva #GrabadoHistórico \n#Renacimiento \n#HistoriaDelArte",
-      "original_en": "Mis queridos sobrinos, en estas vísperas de Navidad quiero aprovechar para mandarles un fuerte abrazo y desearles unas muy felices fiestas en compañía de sus seres queridos. \n\nY para cerrar el año con arte de primer nivel, fíjense en esta verdadera obra maestra del Renacimiento que resguardamos en @ColeccionesRSP: Adán y Eva, un grabado de 1504 del genio alemán Alberto Durero.\n\nDurero pasó años obsesionado buscando la fórmula matemática de la belleza perfecta, y este grabado fue su primera gran respuesta. ¿Por qué eligió a Adán y Eva? Porque antes del pecado original representaban la creación humana en su estado más puro: la oportunidad ideal para plasmar el cuerpo humano sin los estragos del tiempo ni la enfermedad.\n\nY pongan atención al detalle en el árbol: en una tablilla colgada se lee «Albert Dvrer Noricvs Faciebat 1504» (Durero el de Núremberg lo hizo en 1504). Es la única vez en toda su obra en la que firmó con su nombre completo en latín. Así de orgulloso estaba del resultado, y con toda razón.\n\nLa búsqueda de la excelencia y la perfección siempre vale la pena. \n\nSigan descubriendo nuestro acervo artístico y documental en el micrositio de la biblioteca: https://t.co/BnOwsroYC3\n\n¡Feliz Navidad a todos!\n\n#AlbertoDurero \n#AdánYEva #GrabadoHistórico \n#Renacimiento \n#HistoriaDelArte",
-      "views": 25695,
-      "views_label": "25,695",
-      "likes": 645,
-      "reposts": 85,
-      "replies": 55,
-      "quotes": 1,
-      "bookmarks": 19,
+      "followers": 2237330,
+      "text": "Mis queridos sobrinos, en estas vísperas de Navidad quiero aprovechar para mandarles un fuerte abrazo y desearles unas muy felices fiestas en compañía de sus seres queridos. \n\nY para cerrar el año con arte de primer nivel, fíjense en esta verdadera obra maestra del Renacimiento https://t.co/kgL2DneRUT",
+      "original_en": "Mis queridos sobrinos, en estas vísperas de Navidad quiero aprovechar para mandarles un fuerte abrazo y desearles unas muy felices fiestas en compañía de sus seres queridos. \n\nY para cerrar el año con arte de primer nivel, fíjense en esta verdadera obra maestra del Renacimiento https://t.co/kgL2DneRUT",
+      "views": 43903,
+      "views_label": "43.9k",
+      "likes": 1227,
+      "reposts": 183,
+      "replies": 86,
+      "quotes": 3,
+      "bookmarks": 27,
       "url": "https://x.com/RicardoBSalinas/status/2136298270116757880",
       "status_url": "https://x.com/RicardoBSalinas/status/2136298270116757880",
       "created_at": "2026-12-25T03:09:32.000Z",
       "posted_at": "2026-12-25T03:09:32.000Z",
-      "created_local": "24-dic, 21:09 CDMX",
+      "created_local": "24 dic 21:09 CDMX",
       "media": [
         "photo"
       ],
       "ref_types": [],
       "star": true,
       "highlight": true,
-      "top10_rank": 7,
-      "draft_en": "Las grandes obras —en el arte y en los negocios— no nacen de la prisa ni del atajo. Nacen de la obsesión por hacerlo bien, aprender todos los días y poner tu nombre con orgullo en lo que entregas. Ese es el verdadero liderazgo.",
+      "top10_rank": 2,
+      "draft_en": "Los grandes maestros del Renacimiento no buscaban lo fácil: buscaban la excelencia, incluso en los detalles que casi nadie ve.\n\nEn los negocios y en el liderazgo pasa igual. Cualquiera improvisa un buen mes; construir algo que dure décadas exige disciplina, carácter y amor por hacer las cosas bien.\n\nHoy, rodeados de quienes queremos, toca agradecer lo logrado y fijar la vara todavía más alta para el año que viene.",
       "draft_keywords": [
-        "liderazgo",
         "excelencia",
+        "liderazgo",
         "negocios",
         "disciplina",
-        "orgullo"
+        "legado"
       ],
-      "video_tip": "Video de 30–40 s con B-roll rápido (manos trabajando, escritorio ordenado, detalle de obra) y voz en off pausada; termina con texto fijo: «La excelencia siempre paga».",
-      "category": "Motivación y liderazgo"
-    },
-    {
-      "id": "2136206657495388528",
-      "handle": "@JorgeRoHe",
-      "display_name": "Jorge Romero Herrera",
-      "name": "Jorge Romero Herrera",
-      "followers": 106112,
-      "text": "En esta Navidad quiero desearles, de corazón, que en cada hogar de México haya amor, unión y esperanza.\n\nQue nunca perdamos la fuerza para salir adelante, la solidaridad para tender la mano a quien más lo necesita y la convicción de construir un México donde nuestras familias puedan vivir en paz, con libertad y oportunidades.\n\nSigamos defendiendo lo que más importa: nuestra Patria, nuestras familias y nuestros valores.\n\n¡Les mando un abrazo con mucho cariño y les deseo una muy feliz Navidad!\n\n#PatriaFamiliaYLibertad #SomosAccionNacional",
-      "original_en": "En esta Navidad quiero desearles, de corazón, que en cada hogar de México haya amor, unión y esperanza.\n\nQue nunca perdamos la fuerza para salir adelante, la solidaridad para tender la mano a quien más lo necesita y la convicción de construir un México donde nuestras familias puedan vivir en paz, con libertad y oportunidades.\n\nSigamos defendiendo lo que más importa: nuestra Patria, nuestras familias y nuestros valores.\n\n¡Les mando un abrazo con mucho cariño y les deseo una muy feliz Navidad!\n\n#PatriaFamiliaYLibertad #SomosAccionNacional",
-      "views": 16797,
-      "views_label": "16,797",
-      "likes": 356,
-      "reposts": 125,
-      "replies": 109,
-      "quotes": 1,
-      "bookmarks": 1,
-      "url": "https://x.com/JorgeRoHe/status/2136206657495388528",
-      "status_url": "https://x.com/JorgeRoHe/status/2136206657495388528",
-      "created_at": "2026-12-24T21:05:30.000Z",
-      "posted_at": "2026-12-24T21:05:30.000Z",
-      "created_local": "24-dic, 15:05 CDMX",
-      "media": [
-        "video"
-      ],
-      "ref_types": [],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 8,
+      "video_tip": "Video 25–35 s mostrando una pieza artesanal o de arte con acercamiento lento y voz en off; cerrar a cuadro con «Hacer las cosas bien no pasa de moda».",
       "category": "Otros"
     },
     {
@@ -302,231 +119,287 @@
       "handle": "@alitomorenoc",
       "display_name": "Alejandro Moreno",
       "name": "Alejandro Moreno",
-      "followers": 251524,
+      "followers": 251543,
       "text": "En esta Nochebuena quiero desearles de todo corazón una feliz Navidad a todas las familias mexicanas. Que esta noche sea un momento para abrazar a quienes más queremos, agradecer la dicha de estar juntos y disfrutar la alegría y la ilusión de nuestros hijos, que son nuestra mayor motivación para salir adelante.\n\nLa grandeza de México está en sus familias, en su gente buena, noble, trabajadora y solidaria. Que nunca nos falten la salud, el amor, la unidad y la esperanza de construir un mejor futuro. De mi familia a la tuya, te mandamos un fuerte y cariñoso abrazo. ¡Feliz Navidad! 🎄",
       "original_en": "En esta Nochebuena quiero desearles de todo corazón una feliz Navidad a todas las familias mexicanas. Que esta noche sea un momento para abrazar a quienes más queremos, agradecer la dicha de estar juntos y disfrutar la alegría y la ilusión de nuestros hijos, que son nuestra mayor motivación para salir adelante.\n\nLa grandeza de México está en sus familias, en su gente buena, noble, trabajadora y solidaria. Que nunca nos falten la salud, el amor, la unidad y la esperanza de construir un mejor futuro. De mi familia a la tuya, te mandamos un fuerte y cariñoso abrazo. ¡Feliz Navidad! 🎄",
-      "views": 16449,
-      "views_label": "16,449",
-      "likes": 736,
-      "reposts": 131,
-      "replies": 193,
-      "quotes": 8,
-      "bookmarks": 5,
+      "views": 32539,
+      "views_label": "32.5k",
+      "likes": 1256,
+      "reposts": 218,
+      "replies": 434,
+      "quotes": 18,
+      "bookmarks": 12,
       "url": "https://x.com/alitomorenoc/status/2136294130737086807",
       "status_url": "https://x.com/alitomorenoc/status/2136294130737086807",
       "created_at": "2026-12-25T02:53:05.000Z",
       "posted_at": "2026-12-25T02:53:05.000Z",
-      "created_local": "24-dic, 20:53 CDMX",
+      "created_local": "24 dic 20:53 CDMX",
       "media": [
         "photo"
       ],
       "ref_types": [],
       "star": true,
       "highlight": true,
-      "top10_rank": 9,
+      "top10_rank": 3,
+      "draft_en": "Hoy no es día de ruido ni de pleitos. Es día de la mesa llena, del abrazo largo y de recordar por qué trabajamos tan duro todo el año.\n\nLa grandeza de México no está en las oficinas ni en los discursos: está en cada familia que se levanta temprano, en cada negocio que abre su cortina y en el respeto a pensar distinto sin dejar de querernos.\n\n¡Feliz Navidad, sobrinos! Que nunca nos falten salud, trabajo y libertad.",
+      "draft_keywords": [
+        "Navidad",
+        "familia",
+        "México",
+        "libertad",
+        "trabajo"
+      ],
+      "video_tip": "Toma cercana 15–25 s con fondo navideño natural y tono sereno; subtítulos limpios y cierre con saludo directo a cámara.",
       "category": "Economía y empleo"
+    },
+    {
+      "id": "2136524120666104196",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 106113,
+      "text": "¡Muchas felicidades, hermano @EnriqueVargasdV! \n\nTe deseo un gran día, rodeado de tus seres queridos, y que vengan muchos éxitos y buenos momentos.\n\n ¡Un fuerte abrazo! https://t.co/WPfOqKPmIa",
+      "original_en": "¡Muchas felicidades, hermano @EnriqueVargasdV! \n\nTe deseo un gran día, rodeado de tus seres queridos, y que vengan muchos éxitos y buenos momentos.\n\n ¡Un fuerte abrazo! https://t.co/WPfOqKPmIa",
+      "views": 18766,
+      "views_label": "18.8k",
+      "likes": 265,
+      "reposts": 97,
+      "replies": 59,
+      "quotes": 1,
+      "bookmarks": 0,
+      "url": "https://x.com/JorgeRoHe/status/2136524120666104196",
+      "status_url": "https://x.com/JorgeRoHe/status/2136524120666104196",
+      "created_at": "2026-12-25T18:06:59.000Z",
+      "posted_at": "2026-12-25T18:06:59.000Z",
+      "created_local": "25 dic 12:06 CDMX",
+      "media": [
+        "photo"
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "top10_rank": 4,
+      "category": "Motivación y liderazgo"
     },
     {
       "id": "2136259684961071179",
       "handle": "@acostanaranjo",
       "display_name": "Guadalupe Acosta Naranjo",
       "name": "Guadalupe Acosta Naranjo",
-      "followers": 189144,
+      "followers": 189143,
       "text": "Como exclaman algunos compatriotas desde el poder absoluto en su demagógica retórica…\n\n¡Que se oiga fuerte!\n¡Que se oiga lejos…!\n\nSí\nQue se oiga en Palacio, San Lázaro y Palenque.\n\nEl valor insustituible de la democracia, la división de poderes, la pluralidad, aunque gobiernes. https://t.co/EfVDZ1qkG7",
       "original_en": "Como exclaman algunos compatriotas desde el poder absoluto en su demagógica retórica…\n\n¡Que se oiga fuerte!\n¡Que se oiga lejos…!\n\nSí\nQue se oiga en Palacio, San Lázaro y Palenque.\n\nEl valor insustituible de la democracia, la división de poderes, la pluralidad, aunque gobiernes. https://t.co/EfVDZ1qkG7",
-      "views": 5810,
-      "views_label": "5,810",
-      "likes": 494,
-      "reposts": 186,
-      "replies": 39,
-      "quotes": 6,
-      "bookmarks": 8,
+      "views": 16591,
+      "views_label": "16.6k",
+      "likes": 989,
+      "reposts": 415,
+      "replies": 106,
+      "quotes": 21,
+      "bookmarks": 18,
       "url": "https://x.com/acostanaranjo/status/2136259684961071179",
       "status_url": "https://x.com/acostanaranjo/status/2136259684961071179",
       "created_at": "2026-12-25T00:36:13.000Z",
       "posted_at": "2026-12-25T00:36:13.000Z",
-      "created_local": "24-dic, 18:36 CDMX",
+      "created_local": "24 dic 18:36 CDMX",
       "media": [
         "video"
       ],
       "ref_types": [],
-      "star": false,
-      "highlight": false,
-      "top10_rank": 10,
+      "star": true,
+      "highlight": true,
+      "top10_rank": 5,
       "category": "Elecciones e INE"
     },
     {
-      "id": "2136190259104743720",
-      "handle": "@MaruCampos_G",
-      "display_name": "Maru Campos",
-      "name": "Maru Campos",
-      "followers": 79787,
-      "text": "Hoy quiero mandarles un abrazo con mucho cariño a todas las familias chihuahuenses. 💙🎄\n\nDeseo de todo corazón que disfruten de estas fiestas junto a quienes más quieren y que nunca nos falten motivos para estar unidos y mirar al futuro con ilusión.\n\n¡Feliz Navidad para todas y todos!",
-      "original_en": "Hoy quiero mandarles un abrazo con mucho cariño a todas las familias chihuahuenses. 💙🎄\n\nDeseo de todo corazón que disfruten de estas fiestas junto a quienes más quieren y que nunca nos falten motivos para estar unidos y mirar al futuro con ilusión.\n\n¡Feliz Navidad para todas y todos!",
-      "views": 5454,
-      "views_label": "5,454",
-      "likes": 386,
-      "reposts": 51,
-      "replies": 73,
-      "quotes": 3,
-      "bookmarks": 4,
-      "url": "https://x.com/MaruCampos_G/status/2136190259104743720",
-      "status_url": "https://x.com/MaruCampos_G/status/2136190259104743720",
-      "created_at": "2026-12-24T20:00:20.000Z",
-      "posted_at": "2026-12-24T20:00:20.000Z",
-      "created_local": "24-dic, 14:00 CDMX",
+      "id": "2136477279291093461",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 445601,
+      "text": "Feliz Navidad. Disfruten mucho a su familia, y bendiciones para todos. 🙏🏼🎄 https://t.co/gEsbLXHjO4",
+      "original_en": "Feliz Navidad. Disfruten mucho a su familia, y bendiciones para todos. 🙏🏼🎄 https://t.co/gEsbLXHjO4",
+      "views": 12417,
+      "views_label": "12.4k",
+      "likes": 181,
+      "reposts": 6,
+      "replies": 174,
+      "quotes": 6,
+      "bookmarks": 1,
+      "url": "https://x.com/samuel_garcias/status/2136477279291093461",
+      "status_url": "https://x.com/samuel_garcias/status/2136477279291093461",
+      "created_at": "2026-12-25T15:00:51.000Z",
+      "posted_at": "2026-12-25T15:00:51.000Z",
+      "created_local": "25 dic 09:00 CDMX",
       "media": [
         "photo"
       ],
       "ref_types": [],
-      "star": false,
-      "highlight": false,
-      "top10_rank": null,
+      "star": true,
+      "highlight": true,
+      "top10_rank": 6,
       "category": "Otros"
     }
   ],
   "virals": [
     {
-      "id": "2136214904029999388",
-      "handle": "@Claudiashein",
-      "display_name": "Claudia Sheinbaum Pardo",
-      "name": "Claudia Sheinbaum Pardo",
-      "followers": 5272189,
-      "text": "Feliz Navidad a todas y todos los mexicanos. https://t.co/EmgmckROIX",
-      "original_en": "Feliz Navidad a todas y todos los mexicanos. https://t.co/EmgmckROIX",
-      "views": 543591,
-      "views_label": "543,591",
-      "likes": 20978,
-      "reposts": 3548,
-      "replies": 1647,
-      "quotes": 217,
-      "bookmarks": 451,
-      "url": "https://x.com/Claudiashein/status/2136214904029999388",
-      "status_url": "https://x.com/Claudiashein/status/2136214904029999388",
-      "created_at": "2026-12-24T21:38:16.000Z",
-      "posted_at": "2026-12-24T21:38:16.000Z",
-      "created_local": "24-dic, 15:38 CDMX",
-      "media": [
-        "video"
-      ],
-      "ref_types": [],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 1,
-      "draft_en": "Feliz Navidad a todas las familias que hoy se sientan a la mesa después de un año de chambear duro. Gracias a quienes construyen, emprenden y no se rinden. Que el 2027 los encuentre con salud, libertad y más ganas de crecer. ¡Un abrazo fuerte! 🎄🇲🇽",
-      "draft_keywords": [
-        "Navidad",
-        "familia",
-        "libertad",
-        "emprender",
-        "2027"
-      ],
-      "video_tip": "Video vertical de 20–30 s en tono sereno y cálido (plano medio, luz natural o sobremesa familiar), mirando a cámara sin leer; cierra con una sonrisa y pausa de 1 s."
-    },
-    {
-      "id": "2136177514456195522",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237313,
-      "text": "Ella es Mentirosa y Corrupta.\n\nSabe perfectamente que el régimen Stalinisita Cubano es lo que no funciona en la isla … Pero insiste en desviar la responsabilidad del fracaso económico y politico hacia el supuesto “bloqueo que sufre” la isla. https://t.co/4TAb6z0mI8",
-      "original_en": "Ella es Mentirosa y Corrupta.\n\nSabe perfectamente que el régimen Stalinisita Cubano es lo que no funciona en la isla … Pero insiste en desviar la responsabilidad del fracaso económico y politico hacia el supuesto “bloqueo que sufre” la isla. https://t.co/4TAb6z0mI8",
-      "views": 97407,
-      "views_label": "97,407",
-      "likes": 5397,
-      "reposts": 1654,
-      "replies": 441,
-      "quotes": 25,
-      "bookmarks": 44,
-      "url": "https://x.com/RicardoBSalinas/status/2136177514456195522",
-      "status_url": "https://x.com/RicardoBSalinas/status/2136177514456195522",
-      "created_at": "2026-12-24T19:09:42.000Z",
-      "posted_at": "2026-12-24T19:09:42.000Z",
-      "created_local": "24-dic, 13:09 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 2
-    },
-    {
       "id": "2136258579124334702",
       "handle": "@RicardoBSalinas",
       "display_name": "Don Ricardo Salinas Pliego",
       "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237313,
+      "followers": 2237330,
       "text": "Antes de que sea Navidad… no olvidemos quien arruinó al país con pura corrupción y alianzas con él crimen organizado. https://t.co/0xgUWmHs0M",
       "original_en": "Antes de que sea Navidad… no olvidemos quien arruinó al país con pura corrupción y alianzas con él crimen organizado. https://t.co/0xgUWmHs0M",
-      "views": 44495,
-      "views_label": "44,495",
-      "likes": 2606,
-      "reposts": 889,
-      "replies": 112,
-      "quotes": 7,
-      "bookmarks": 24,
+      "views": 73281,
+      "views_label": "73.3k",
+      "likes": 4683,
+      "reposts": 1673,
+      "replies": 185,
+      "quotes": 8,
+      "bookmarks": 42,
       "url": "https://x.com/RicardoBSalinas/status/2136258579124334702",
       "status_url": "https://x.com/RicardoBSalinas/status/2136258579124334702",
       "created_at": "2026-12-25T00:31:49.000Z",
       "posted_at": "2026-12-25T00:31:49.000Z",
-      "created_local": "24-dic, 18:31 CDMX",
+      "created_local": "24 dic 18:31 CDMX",
       "media": [],
       "ref_types": [
         "quoted"
       ],
       "star": true,
       "highlight": true,
-      "top10_rank": 3
+      "top10_rank": 1,
+      "draft_en": "Antes de que termine el año, vale la pena hacernos una pregunta honesta: ¿qué construimos con nuestro propio esfuerzo y qué seguimos esperando que alguien más resuelva?\n\nLa libertad no llega por decreto. Se defiende todos los días trabajando, emprendiendo y cuidando a la familia.\n\nQue el 2027 nos encuentre más fuertes, más libres y con menos excusas.",
+      "draft_keywords": [
+        "libertad",
+        "esfuerzo",
+        "emprender",
+        "familia",
+        "México"
+      ],
+      "video_tip": "Clip vertical 20–30 s, plano medio con luz cálida, subtítulos grandes palabra por palabra y pausa breve antes de «La libertad no llega por decreto»."
     },
     {
-      "id": "2136226593320403054",
+      "id": "2136298270116757880",
       "handle": "@RicardoBSalinas",
       "display_name": "Don Ricardo Salinas Pliego",
       "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237313,
-      "text": "¿Y el tinto? https://t.co/yekzOKZlbJ",
-      "original_en": "¿Y el tinto? https://t.co/yekzOKZlbJ",
-      "views": 37886,
-      "views_label": "37,886",
-      "likes": 1089,
-      "reposts": 265,
-      "replies": 33,
-      "quotes": 2,
-      "bookmarks": 7,
-      "url": "https://x.com/RicardoBSalinas/status/2136226593320403054",
-      "status_url": "https://x.com/RicardoBSalinas/status/2136226593320403054",
-      "created_at": "2026-12-24T22:24:43.000Z",
-      "posted_at": "2026-12-24T22:24:43.000Z",
-      "created_local": "24-dic, 16:24 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
+      "followers": 2237330,
+      "text": "Mis queridos sobrinos, en estas vísperas de Navidad quiero aprovechar para mandarles un fuerte abrazo y desearles unas muy felices fiestas en compañía de sus seres queridos. \n\nY para cerrar el año con arte de primer nivel, fíjense en esta verdadera obra maestra del Renacimiento https://t.co/kgL2DneRUT",
+      "original_en": "Mis queridos sobrinos, en estas vísperas de Navidad quiero aprovechar para mandarles un fuerte abrazo y desearles unas muy felices fiestas en compañía de sus seres queridos. \n\nY para cerrar el año con arte de primer nivel, fíjense en esta verdadera obra maestra del Renacimiento https://t.co/kgL2DneRUT",
+      "views": 43903,
+      "views_label": "43.9k",
+      "likes": 1227,
+      "reposts": 183,
+      "replies": 86,
+      "quotes": 3,
+      "bookmarks": 27,
+      "url": "https://x.com/RicardoBSalinas/status/2136298270116757880",
+      "status_url": "https://x.com/RicardoBSalinas/status/2136298270116757880",
+      "created_at": "2026-12-25T03:09:32.000Z",
+      "posted_at": "2026-12-25T03:09:32.000Z",
+      "created_local": "24 dic 21:09 CDMX",
+      "media": [
+        "photo"
       ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "top10_rank": 2,
+      "draft_en": "Los grandes maestros del Renacimiento no buscaban lo fácil: buscaban la excelencia, incluso en los detalles que casi nadie ve.\n\nEn los negocios y en el liderazgo pasa igual. Cualquiera improvisa un buen mes; construir algo que dure décadas exige disciplina, carácter y amor por hacer las cosas bien.\n\nHoy, rodeados de quienes queremos, toca agradecer lo logrado y fijar la vara todavía más alta para el año que viene.",
+      "draft_keywords": [
+        "excelencia",
+        "liderazgo",
+        "negocios",
+        "disciplina",
+        "legado"
+      ],
+      "video_tip": "Video 25–35 s mostrando una pieza artesanal o de arte con acercamiento lento y voz en off; cerrar a cuadro con «Hacer las cosas bien no pasa de moda»."
+    },
+    {
+      "id": "2136294130737086807",
+      "handle": "@alitomorenoc",
+      "display_name": "Alejandro Moreno",
+      "name": "Alejandro Moreno",
+      "followers": 251543,
+      "text": "En esta Nochebuena quiero desearles de todo corazón una feliz Navidad a todas las familias mexicanas. Que esta noche sea un momento para abrazar a quienes más queremos, agradecer la dicha de estar juntos y disfrutar la alegría y la ilusión de nuestros hijos, que son nuestra mayor motivación para salir adelante.\n\nLa grandeza de México está en sus familias, en su gente buena, noble, trabajadora y solidaria. Que nunca nos falten la salud, el amor, la unidad y la esperanza de construir un mejor futuro. De mi familia a la tuya, te mandamos un fuerte y cariñoso abrazo. ¡Feliz Navidad! 🎄",
+      "original_en": "En esta Nochebuena quiero desearles de todo corazón una feliz Navidad a todas las familias mexicanas. Que esta noche sea un momento para abrazar a quienes más queremos, agradecer la dicha de estar juntos y disfrutar la alegría y la ilusión de nuestros hijos, que son nuestra mayor motivación para salir adelante.\n\nLa grandeza de México está en sus familias, en su gente buena, noble, trabajadora y solidaria. Que nunca nos falten la salud, el amor, la unidad y la esperanza de construir un mejor futuro. De mi familia a la tuya, te mandamos un fuerte y cariñoso abrazo. ¡Feliz Navidad! 🎄",
+      "views": 32539,
+      "views_label": "32.5k",
+      "likes": 1256,
+      "reposts": 218,
+      "replies": 434,
+      "quotes": 18,
+      "bookmarks": 12,
+      "url": "https://x.com/alitomorenoc/status/2136294130737086807",
+      "status_url": "https://x.com/alitomorenoc/status/2136294130737086807",
+      "created_at": "2026-12-25T02:53:05.000Z",
+      "posted_at": "2026-12-25T02:53:05.000Z",
+      "created_local": "24 dic 20:53 CDMX",
+      "media": [
+        "photo"
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "top10_rank": 3,
+      "draft_en": "Hoy no es día de ruido ni de pleitos. Es día de la mesa llena, del abrazo largo y de recordar por qué trabajamos tan duro todo el año.\n\nLa grandeza de México no está en las oficinas ni en los discursos: está en cada familia que se levanta temprano, en cada negocio que abre su cortina y en el respeto a pensar distinto sin dejar de querernos.\n\n¡Feliz Navidad, sobrinos! Que nunca nos falten salud, trabajo y libertad.",
+      "draft_keywords": [
+        "Navidad",
+        "familia",
+        "México",
+        "libertad",
+        "trabajo"
+      ],
+      "video_tip": "Toma cercana 15–25 s con fondo navideño natural y tono sereno; subtítulos limpios y cierre con saludo directo a cámara."
+    },
+    {
+      "id": "2136524120666104196",
+      "handle": "@JorgeRoHe",
+      "display_name": "Jorge Romero Herrera",
+      "name": "Jorge Romero Herrera",
+      "followers": 106113,
+      "text": "¡Muchas felicidades, hermano @EnriqueVargasdV! \n\nTe deseo un gran día, rodeado de tus seres queridos, y que vengan muchos éxitos y buenos momentos.\n\n ¡Un fuerte abrazo! https://t.co/WPfOqKPmIa",
+      "original_en": "¡Muchas felicidades, hermano @EnriqueVargasdV! \n\nTe deseo un gran día, rodeado de tus seres queridos, y que vengan muchos éxitos y buenos momentos.\n\n ¡Un fuerte abrazo! https://t.co/WPfOqKPmIa",
+      "views": 18766,
+      "views_label": "18.8k",
+      "likes": 265,
+      "reposts": 97,
+      "replies": 59,
+      "quotes": 1,
+      "bookmarks": 0,
+      "url": "https://x.com/JorgeRoHe/status/2136524120666104196",
+      "status_url": "https://x.com/JorgeRoHe/status/2136524120666104196",
+      "created_at": "2026-12-25T18:06:59.000Z",
+      "posted_at": "2026-12-25T18:06:59.000Z",
+      "created_local": "25 dic 12:06 CDMX",
+      "media": [
+        "photo"
+      ],
+      "ref_types": [],
       "star": true,
       "highlight": true,
       "top10_rank": 4
     },
     {
-      "id": "2136225926069555583",
-      "handle": "@m_ebrard",
-      "display_name": "Marcelo Ebrard C.",
-      "name": "Marcelo Ebrard C.",
-      "followers": 2708607,
-      "text": "Felicidades !! https://t.co/FUvVRS5xw6",
-      "original_en": "Felicidades !! https://t.co/FUvVRS5xw6",
-      "views": 33931,
-      "views_label": "33,931",
-      "likes": 876,
-      "reposts": 140,
-      "replies": 200,
-      "quotes": 17,
-      "bookmarks": 12,
-      "url": "https://x.com/m_ebrard/status/2136225926069555583",
-      "status_url": "https://x.com/m_ebrard/status/2136225926069555583",
-      "created_at": "2026-12-24T22:22:04.000Z",
-      "posted_at": "2026-12-24T22:22:04.000Z",
-      "created_local": "24-dic, 16:22 CDMX",
+      "id": "2136259684961071179",
+      "handle": "@acostanaranjo",
+      "display_name": "Guadalupe Acosta Naranjo",
+      "name": "Guadalupe Acosta Naranjo",
+      "followers": 189143,
+      "text": "Como exclaman algunos compatriotas desde el poder absoluto en su demagógica retórica…\n\n¡Que se oiga fuerte!\n¡Que se oiga lejos…!\n\nSí\nQue se oiga en Palacio, San Lázaro y Palenque.\n\nEl valor insustituible de la democracia, la división de poderes, la pluralidad, aunque gobiernes. https://t.co/EfVDZ1qkG7",
+      "original_en": "Como exclaman algunos compatriotas desde el poder absoluto en su demagógica retórica…\n\n¡Que se oiga fuerte!\n¡Que se oiga lejos…!\n\nSí\nQue se oiga en Palacio, San Lázaro y Palenque.\n\nEl valor insustituible de la democracia, la división de poderes, la pluralidad, aunque gobiernes. https://t.co/EfVDZ1qkG7",
+      "views": 16591,
+      "views_label": "16.6k",
+      "likes": 989,
+      "reposts": 415,
+      "replies": 106,
+      "quotes": 21,
+      "bookmarks": 18,
+      "url": "https://x.com/acostanaranjo/status/2136259684961071179",
+      "status_url": "https://x.com/acostanaranjo/status/2136259684961071179",
+      "created_at": "2026-12-25T00:36:13.000Z",
+      "posted_at": "2026-12-25T00:36:13.000Z",
+      "created_local": "24 dic 18:36 CDMX",
       "media": [
         "video"
       ],
@@ -536,451 +409,284 @@
       "top10_rank": 5
     },
     {
-      "id": "2136176278894199137",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237313,
-      "text": "¡Está genial esto! … La riqueza está en tu cabeza … 👍 https://t.co/xT8LcjdTN0",
-      "original_en": "¡Está genial esto! … La riqueza está en tu cabeza … 👍 https://t.co/xT8LcjdTN0",
-      "views": 28175,
-      "views_label": "28,175",
-      "likes": 477,
-      "reposts": 112,
-      "replies": 41,
-      "quotes": 0,
-      "bookmarks": 12,
-      "url": "https://x.com/RicardoBSalinas/status/2136176278894199137",
-      "status_url": "https://x.com/RicardoBSalinas/status/2136176278894199137",
-      "created_at": "2026-12-24T19:04:47.000Z",
-      "posted_at": "2026-12-24T19:04:47.000Z",
-      "created_local": "24-dic, 13:04 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 6,
-      "draft_en": "En un país libre, el mejor regalo de Navidad no cabe debajo del árbol: es la mentalidad para crear valor, resolver problemas y no pedir permiso para salir adelante. La riqueza empieza en tu cabeza.",
-      "draft_keywords": [
-        "libertad",
-        "mentalidad",
-        "crear valor",
-        "riqueza",
-        "emprender"
-      ],
-      "video_tip": "Clip de 12–18 s de corte limpio con subtítulos grandes en alto contraste; arranca directo en la primera frase (gancho en 2 s) y remata con gesto firme."
-    },
-    {
-      "id": "2136298270116757880",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237313,
-      "text": "Mis queridos sobrinos, en estas vísperas de Navidad quiero aprovechar para mandarles un fuerte abrazo y desearles unas muy felices fiestas en compañía de sus seres queridos. \n\nY para cerrar el año con arte de primer nivel, fíjense en esta verdadera obra maestra del Renacimiento que resguardamos en @ColeccionesRSP: Adán y Eva, un grabado de 1504 del genio alemán Alberto Durero.\n\nDurero pasó años obsesionado buscando la fórmula matemática de la belleza perfecta, y este grabado fue su primera gran respuesta. ¿Por qué eligió a Adán y Eva? Porque antes del pecado original representaban la creación humana en su estado más puro: la oportunidad ideal para plasmar el cuerpo humano sin los estragos del tiempo ni la enfermedad.\n\nY pongan atención al detalle en el árbol: en una tablilla colgada se lee «Albert Dvrer Noricvs Faciebat 1504» (Durero el de Núremberg lo hizo en 1504). Es la única vez en toda su obra en la que firmó con su nombre completo en latín. Así de orgulloso estaba del resultado, y con toda razón.\n\nLa búsqueda de la excelencia y la perfección siempre vale la pena. \n\nSigan descubriendo nuestro acervo artístico y documental en el micrositio de la biblioteca: https://t.co/BnOwsroYC3\n\n¡Feliz Navidad a todos!\n\n#AlbertoDurero \n#AdánYEva #GrabadoHistórico \n#Renacimiento \n#HistoriaDelArte",
-      "original_en": "Mis queridos sobrinos, en estas vísperas de Navidad quiero aprovechar para mandarles un fuerte abrazo y desearles unas muy felices fiestas en compañía de sus seres queridos. \n\nY para cerrar el año con arte de primer nivel, fíjense en esta verdadera obra maestra del Renacimiento que resguardamos en @ColeccionesRSP: Adán y Eva, un grabado de 1504 del genio alemán Alberto Durero.\n\nDurero pasó años obsesionado buscando la fórmula matemática de la belleza perfecta, y este grabado fue su primera gran respuesta. ¿Por qué eligió a Adán y Eva? Porque antes del pecado original representaban la creación humana en su estado más puro: la oportunidad ideal para plasmar el cuerpo humano sin los estragos del tiempo ni la enfermedad.\n\nY pongan atención al detalle en el árbol: en una tablilla colgada se lee «Albert Dvrer Noricvs Faciebat 1504» (Durero el de Núremberg lo hizo en 1504). Es la única vez en toda su obra en la que firmó con su nombre completo en latín. Así de orgulloso estaba del resultado, y con toda razón.\n\nLa búsqueda de la excelencia y la perfección siempre vale la pena. \n\nSigan descubriendo nuestro acervo artístico y documental en el micrositio de la biblioteca: https://t.co/BnOwsroYC3\n\n¡Feliz Navidad a todos!\n\n#AlbertoDurero \n#AdánYEva #GrabadoHistórico \n#Renacimiento \n#HistoriaDelArte",
-      "views": 25695,
-      "views_label": "25,695",
-      "likes": 645,
-      "reposts": 85,
-      "replies": 55,
-      "quotes": 1,
-      "bookmarks": 19,
-      "url": "https://x.com/RicardoBSalinas/status/2136298270116757880",
-      "status_url": "https://x.com/RicardoBSalinas/status/2136298270116757880",
-      "created_at": "2026-12-25T03:09:32.000Z",
-      "posted_at": "2026-12-25T03:09:32.000Z",
-      "created_local": "24-dic, 21:09 CDMX",
-      "media": [
-        "photo"
-      ],
-      "ref_types": [],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 7,
-      "draft_en": "Las grandes obras —en el arte y en los negocios— no nacen de la prisa ni del atajo. Nacen de la obsesión por hacerlo bien, aprender todos los días y poner tu nombre con orgullo en lo que entregas. Ese es el verdadero liderazgo.",
-      "draft_keywords": [
-        "liderazgo",
-        "excelencia",
-        "negocios",
-        "disciplina",
-        "orgullo"
-      ],
-      "video_tip": "Video de 30–40 s con B-roll rápido (manos trabajando, escritorio ordenado, detalle de obra) y voz en off pausada; termina con texto fijo: «La excelencia siempre paga»."
-    },
-    {
-      "id": "2136206657495388528",
-      "handle": "@JorgeRoHe",
-      "display_name": "Jorge Romero Herrera",
-      "name": "Jorge Romero Herrera",
-      "followers": 106112,
-      "text": "En esta Navidad quiero desearles, de corazón, que en cada hogar de México haya amor, unión y esperanza.\n\nQue nunca perdamos la fuerza para salir adelante, la solidaridad para tender la mano a quien más lo necesita y la convicción de construir un México donde nuestras familias puedan vivir en paz, con libertad y oportunidades.\n\nSigamos defendiendo lo que más importa: nuestra Patria, nuestras familias y nuestros valores.\n\n¡Les mando un abrazo con mucho cariño y les deseo una muy feliz Navidad!\n\n#PatriaFamiliaYLibertad #SomosAccionNacional",
-      "original_en": "En esta Navidad quiero desearles, de corazón, que en cada hogar de México haya amor, unión y esperanza.\n\nQue nunca perdamos la fuerza para salir adelante, la solidaridad para tender la mano a quien más lo necesita y la convicción de construir un México donde nuestras familias puedan vivir en paz, con libertad y oportunidades.\n\nSigamos defendiendo lo que más importa: nuestra Patria, nuestras familias y nuestros valores.\n\n¡Les mando un abrazo con mucho cariño y les deseo una muy feliz Navidad!\n\n#PatriaFamiliaYLibertad #SomosAccionNacional",
-      "views": 16797,
-      "views_label": "16,797",
-      "likes": 356,
-      "reposts": 125,
-      "replies": 109,
-      "quotes": 1,
-      "bookmarks": 1,
-      "url": "https://x.com/JorgeRoHe/status/2136206657495388528",
-      "status_url": "https://x.com/JorgeRoHe/status/2136206657495388528",
-      "created_at": "2026-12-24T21:05:30.000Z",
-      "posted_at": "2026-12-24T21:05:30.000Z",
-      "created_local": "24-dic, 15:05 CDMX",
-      "media": [
-        "video"
-      ],
-      "ref_types": [],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 8
-    },
-    {
-      "id": "2136294130737086807",
-      "handle": "@alitomorenoc",
-      "display_name": "Alejandro Moreno",
-      "name": "Alejandro Moreno",
-      "followers": 251524,
-      "text": "En esta Nochebuena quiero desearles de todo corazón una feliz Navidad a todas las familias mexicanas. Que esta noche sea un momento para abrazar a quienes más queremos, agradecer la dicha de estar juntos y disfrutar la alegría y la ilusión de nuestros hijos, que son nuestra mayor motivación para salir adelante.\n\nLa grandeza de México está en sus familias, en su gente buena, noble, trabajadora y solidaria. Que nunca nos falten la salud, el amor, la unidad y la esperanza de construir un mejor futuro. De mi familia a la tuya, te mandamos un fuerte y cariñoso abrazo. ¡Feliz Navidad! 🎄",
-      "original_en": "En esta Nochebuena quiero desearles de todo corazón una feliz Navidad a todas las familias mexicanas. Que esta noche sea un momento para abrazar a quienes más queremos, agradecer la dicha de estar juntos y disfrutar la alegría y la ilusión de nuestros hijos, que son nuestra mayor motivación para salir adelante.\n\nLa grandeza de México está en sus familias, en su gente buena, noble, trabajadora y solidaria. Que nunca nos falten la salud, el amor, la unidad y la esperanza de construir un mejor futuro. De mi familia a la tuya, te mandamos un fuerte y cariñoso abrazo. ¡Feliz Navidad! 🎄",
-      "views": 16449,
-      "views_label": "16,449",
-      "likes": 736,
-      "reposts": 131,
-      "replies": 193,
-      "quotes": 8,
-      "bookmarks": 5,
-      "url": "https://x.com/alitomorenoc/status/2136294130737086807",
-      "status_url": "https://x.com/alitomorenoc/status/2136294130737086807",
-      "created_at": "2026-12-25T02:53:05.000Z",
-      "posted_at": "2026-12-25T02:53:05.000Z",
-      "created_local": "24-dic, 20:53 CDMX",
-      "media": [
-        "photo"
-      ],
-      "ref_types": [],
-      "star": true,
-      "highlight": true,
-      "top10_rank": 9
-    },
-    {
-      "id": "2136259684961071179",
-      "handle": "@acostanaranjo",
-      "display_name": "Guadalupe Acosta Naranjo",
-      "name": "Guadalupe Acosta Naranjo",
-      "followers": 189144,
-      "text": "Como exclaman algunos compatriotas desde el poder absoluto en su demagógica retórica…\n\n¡Que se oiga fuerte!\n¡Que se oiga lejos…!\n\nSí\nQue se oiga en Palacio, San Lázaro y Palenque.\n\nEl valor insustituible de la democracia, la división de poderes, la pluralidad, aunque gobiernes. https://t.co/EfVDZ1qkG7",
-      "original_en": "Como exclaman algunos compatriotas desde el poder absoluto en su demagógica retórica…\n\n¡Que se oiga fuerte!\n¡Que se oiga lejos…!\n\nSí\nQue se oiga en Palacio, San Lázaro y Palenque.\n\nEl valor insustituible de la democracia, la división de poderes, la pluralidad, aunque gobiernes. https://t.co/EfVDZ1qkG7",
-      "views": 5810,
-      "views_label": "5,810",
-      "likes": 494,
-      "reposts": 186,
-      "replies": 39,
+      "id": "2136477279291093461",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 445601,
+      "text": "Feliz Navidad. Disfruten mucho a su familia, y bendiciones para todos. 🙏🏼🎄 https://t.co/gEsbLXHjO4",
+      "original_en": "Feliz Navidad. Disfruten mucho a su familia, y bendiciones para todos. 🙏🏼🎄 https://t.co/gEsbLXHjO4",
+      "views": 12417,
+      "views_label": "12.4k",
+      "likes": 181,
+      "reposts": 6,
+      "replies": 174,
       "quotes": 6,
-      "bookmarks": 8,
-      "url": "https://x.com/acostanaranjo/status/2136259684961071179",
-      "status_url": "https://x.com/acostanaranjo/status/2136259684961071179",
-      "created_at": "2026-12-25T00:36:13.000Z",
-      "posted_at": "2026-12-25T00:36:13.000Z",
-      "created_local": "24-dic, 18:36 CDMX",
-      "media": [
-        "video"
-      ],
-      "ref_types": [],
-      "star": false,
-      "highlight": false,
-      "top10_rank": 10
-    },
-    {
-      "id": "2136190259104743720",
-      "handle": "@MaruCampos_G",
-      "display_name": "Maru Campos",
-      "name": "Maru Campos",
-      "followers": 79787,
-      "text": "Hoy quiero mandarles un abrazo con mucho cariño a todas las familias chihuahuenses. 💙🎄\n\nDeseo de todo corazón que disfruten de estas fiestas junto a quienes más quieren y que nunca nos falten motivos para estar unidos y mirar al futuro con ilusión.\n\n¡Feliz Navidad para todas y todos!",
-      "original_en": "Hoy quiero mandarles un abrazo con mucho cariño a todas las familias chihuahuenses. 💙🎄\n\nDeseo de todo corazón que disfruten de estas fiestas junto a quienes más quieren y que nunca nos falten motivos para estar unidos y mirar al futuro con ilusión.\n\n¡Feliz Navidad para todas y todos!",
-      "views": 5454,
-      "views_label": "5,454",
-      "likes": 386,
-      "reposts": 51,
-      "replies": 73,
-      "quotes": 3,
-      "bookmarks": 4,
-      "url": "https://x.com/MaruCampos_G/status/2136190259104743720",
-      "status_url": "https://x.com/MaruCampos_G/status/2136190259104743720",
-      "created_at": "2026-12-24T20:00:20.000Z",
-      "posted_at": "2026-12-24T20:00:20.000Z",
-      "created_local": "24-dic, 14:00 CDMX",
+      "bookmarks": 1,
+      "url": "https://x.com/samuel_garcias/status/2136477279291093461",
+      "status_url": "https://x.com/samuel_garcias/status/2136477279291093461",
+      "created_at": "2026-12-25T15:00:51.000Z",
+      "posted_at": "2026-12-25T15:00:51.000Z",
+      "created_local": "25 dic 09:00 CDMX",
       "media": [
         "photo"
       ],
       "ref_types": [],
-      "star": false,
-      "highlight": false,
-      "top10_rank": null
+      "star": true,
+      "highlight": true,
+      "top10_rank": 6
     }
   ],
   "outsiders": [],
   "outsiders_count": 0,
   "day_roster": [
     {
-      "handle": "@Claudiashein",
-      "name": "Claudia Sheinbaum Pardo",
-      "hits": 1,
-      "best": 543591,
-      "total": 543591,
-      "best_url": "https://x.com/Claudiashein/status/2136214904029999388"
-    },
-    {
+      "rank": 1,
       "handle": "@RicardoBSalinas",
       "name": "Don Ricardo Salinas Pliego",
-      "hits": 5,
-      "best": 97407,
-      "total": 233658,
-      "best_url": "https://x.com/RicardoBSalinas/status/2136177514456195522"
+      "hits": 2,
+      "stars": 2,
+      "total_views": 117184,
+      "best_views": 73281,
+      "best_url": "https://x.com/RicardoBSalinas/status/2136258579124334702",
+      "is_you": true
     },
     {
-      "handle": "@m_ebrard",
-      "name": "Marcelo Ebrard C.",
-      "hits": 1,
-      "best": 33931,
-      "total": 33931,
-      "best_url": "https://x.com/m_ebrard/status/2136225926069555583"
-    },
-    {
-      "handle": "@JorgeRoHe",
-      "name": "Jorge Romero Herrera",
-      "hits": 1,
-      "best": 16797,
-      "total": 16797,
-      "best_url": "https://x.com/JorgeRoHe/status/2136206657495388528"
-    },
-    {
+      "rank": 2,
       "handle": "@alitomorenoc",
       "name": "Alejandro Moreno",
       "hits": 1,
-      "best": 16449,
-      "total": 16449,
-      "best_url": "https://x.com/alitomorenoc/status/2136294130737086807"
+      "stars": 1,
+      "total_views": 32539,
+      "best_views": 32539,
+      "best_url": "https://x.com/alitomorenoc/status/2136294130737086807",
+      "is_you": false
     },
     {
+      "rank": 3,
+      "handle": "@JorgeRoHe",
+      "name": "Jorge Romero Herrera",
+      "hits": 1,
+      "stars": 1,
+      "total_views": 18766,
+      "best_views": 18766,
+      "best_url": "https://x.com/JorgeRoHe/status/2136524120666104196",
+      "is_you": false
+    },
+    {
+      "rank": 4,
       "handle": "@acostanaranjo",
       "name": "Guadalupe Acosta Naranjo",
       "hits": 1,
-      "best": 5810,
-      "total": 5810,
-      "best_url": "https://x.com/acostanaranjo/status/2136259684961071179"
+      "stars": 1,
+      "total_views": 16591,
+      "best_views": 16591,
+      "best_url": "https://x.com/acostanaranjo/status/2136259684961071179",
+      "is_you": false
     },
     {
-      "handle": "@MaruCampos_G",
-      "name": "Maru Campos",
+      "rank": 5,
+      "handle": "@samuel_garcias",
+      "name": "Samuel García",
       "hits": 1,
-      "best": 5454,
-      "total": 5454,
-      "best_url": "https://x.com/MaruCampos_G/status/2136190259104743720"
+      "stars": 1,
+      "total_views": 12417,
+      "best_views": 12417,
+      "best_url": "https://x.com/samuel_garcias/status/2136477279291093461",
+      "is_you": false
     }
   ],
   "you_rank": {
     "handle": "@RicardoBSalinas",
-    "rank": 2,
-    "of": 7,
-    "rank_among_watchlist": 2,
-    "total_accounts": 7,
-    "hits": 5,
-    "posts": 5,
-    "total_views": 233658,
-    "total": 233658,
-    "best_views": 97407,
-    "best": 97407,
-    "best_url": "https://x.com/RicardoBSalinas/status/2136177514456195522",
+    "rank": 1,
+    "of": 5,
+    "rank_among_watchlist": 1,
+    "total_accounts": 5,
+    "hits": 2,
+    "posts": 2,
+    "total_views": 117184,
+    "total": 117184,
+    "best_views": 73281,
+    "best": 73281,
+    "best_url": "https://x.com/RicardoBSalinas/status/2136258579124334702",
     "vs_5k": "done",
     "vs_10k": "done"
   },
-  "no_hits": [
-    "@LillyTellez",
-    "@OHarfuch",
-    "@samuel_garcias"
-  ],
+  "no_hits": false,
   "previous_day": {
-    "date": "2026-12-24",
-    "run_label": "24 dic 17:00 CDMX",
-    "hits_count": 12,
-    "total_views": 646026,
-    "you_total_views": 275045,
-    "you_rank": 1,
-    "you_of": 5
+    "date": "2026-12-25",
+    "run_label": "25 dic 06:00 CDMX",
+    "hits_count": 11,
+    "total_views": 855690,
+    "you_total_views": 233658,
+    "you_rank": 2,
+    "you_of": 7
   },
   "trend_input_only_posts": [],
   "trend_input_only": [],
   "drafts_top10": [
     {
       "rank": 1,
-      "ref_handle": "@Claudiashein",
-      "ref_url": "https://x.com/Claudiashein/status/2136214904029999388",
-      "ref_views": 543591,
-      "draft_en": "Feliz Navidad a todas las familias que hoy se sientan a la mesa después de un año de chambear duro. Gracias a quienes construyen, emprenden y no se rinden. Que el 2027 los encuentre con salud, libertad y más ganas de crecer. ¡Un abrazo fuerte! 🎄🇲🇽",
+      "draft_en": "Antes de que termine el año, vale la pena hacernos una pregunta honesta: ¿qué construimos con nuestro propio esfuerzo y qué seguimos esperando que alguien más resuelva?\n\nLa libertad no llega por decreto. Se defiende todos los días trabajando, emprendiendo y cuidando a la familia.\n\nQue el 2027 nos encuentre más fuertes, más libres y con menos excusas.",
       "draft_keywords": [
-        "Navidad",
-        "familia",
         "libertad",
+        "esfuerzo",
         "emprender",
-        "2027"
+        "familia",
+        "México"
       ],
-      "video_tip": "Video vertical de 20–30 s en tono sereno y cálido (plano medio, luz natural o sobremesa familiar), mirando a cámara sin leer; cierra con una sonrisa y pausa de 1 s."
+      "video_tip": "Clip vertical 20–30 s, plano medio con luz cálida, subtítulos grandes palabra por palabra y pausa breve antes de «La libertad no llega por decreto»."
     },
     {
       "rank": 2,
-      "ref_handle": "@RicardoBSalinas",
-      "ref_url": "https://x.com/RicardoBSalinas/status/2136176278894199137",
-      "ref_views": 28175,
-      "draft_en": "En un país libre, el mejor regalo de Navidad no cabe debajo del árbol: es la mentalidad para crear valor, resolver problemas y no pedir permiso para salir adelante. La riqueza empieza en tu cabeza.",
+      "draft_en": "Los grandes maestros del Renacimiento no buscaban lo fácil: buscaban la excelencia, incluso en los detalles que casi nadie ve.\n\nEn los negocios y en el liderazgo pasa igual. Cualquiera improvisa un buen mes; construir algo que dure décadas exige disciplina, carácter y amor por hacer las cosas bien.\n\nHoy, rodeados de quienes queremos, toca agradecer lo logrado y fijar la vara todavía más alta para el año que viene.",
       "draft_keywords": [
-        "libertad",
-        "mentalidad",
-        "crear valor",
-        "riqueza",
-        "emprender"
+        "excelencia",
+        "liderazgo",
+        "negocios",
+        "disciplina",
+        "legado"
       ],
-      "video_tip": "Clip de 12–18 s de corte limpio con subtítulos grandes en alto contraste; arranca directo en la primera frase (gancho en 2 s) y remata con gesto firme."
+      "video_tip": "Video 25–35 s mostrando una pieza artesanal o de arte con acercamiento lento y voz en off; cerrar a cuadro con «Hacer las cosas bien no pasa de moda»."
     },
     {
       "rank": 3,
-      "ref_handle": "@RicardoBSalinas",
-      "ref_url": "https://x.com/RicardoBSalinas/status/2136298270116757880",
-      "ref_views": 25695,
-      "draft_en": "Las grandes obras —en el arte y en los negocios— no nacen de la prisa ni del atajo. Nacen de la obsesión por hacerlo bien, aprender todos los días y poner tu nombre con orgullo en lo que entregas. Ese es el verdadero liderazgo.",
+      "draft_en": "Hoy no es día de ruido ni de pleitos. Es día de la mesa llena, del abrazo largo y de recordar por qué trabajamos tan duro todo el año.\n\nLa grandeza de México no está en las oficinas ni en los discursos: está en cada familia que se levanta temprano, en cada negocio que abre su cortina y en el respeto a pensar distinto sin dejar de querernos.\n\n¡Feliz Navidad, sobrinos! Que nunca nos falten salud, trabajo y libertad.",
       "draft_keywords": [
-        "liderazgo",
-        "excelencia",
-        "negocios",
-        "disciplina",
-        "orgullo"
+        "Navidad",
+        "familia",
+        "México",
+        "libertad",
+        "trabajo"
       ],
-      "video_tip": "Video de 30–40 s con B-roll rápido (manos trabajando, escritorio ordenado, detalle de obra) y voz en off pausada; termina con texto fijo: «La excelencia siempre paga»."
+      "video_tip": "Toma cercana 15–25 s con fondo navideño natural y tono sereno; subtítulos limpios y cierre con saludo directo a cámara."
     }
   ],
   "last24h": {
-    "window": "24 dic 05:52 a 25 dic 05:52 CDMX",
-    "originals": 12,
-    "hits": 11,
-    "stars": 9,
-    "total_views": 855690
+    "window": "24 dic 16:47 a 25 dic 16:47 CDMX",
+    "originals": 7,
+    "hits_5k": 6,
+    "stars_10k": 6,
+    "total_views": 197497
   },
-  "virals_narrative": "En Nochebuena/Navidad dominaron los videos cortos de felicitación con tono cercano (Sheinbaum 543.6k★, Ebrard 33.9k★, Romero 16.8k★) y los mensajes breves/citas de alto contraste de @RicardoBSalinas (5 de 5 posts en estrella, sumando 233.7k vistas). También destacaron el cierre cultural de Durero (25.7k★) y el mensaje breve de @alitomorenoc (16.4k★).",
+  "virals_narrative": "Día de Navidad con actividad mínima en la lista a vigilar: solo 7 originales en las últimas 24 h (24 dic 16:47 a 25 dic 16:47 CDMX), pero 6 de 7 cruzaron 10,000 vistas (100% de efectividad entre quienes publicaron salvo un video local de @MaruCampos_G con 823 vistas). @RicardoBSalinas lideró el día (1.º de 5 con publicaciones destacadas) con 117,184 vistas en 2 originales★: la cita de contraste previa a Navidad (73,281 vistas, 4,683 likes, 1,673 RT) y el hilo cultural de Navidad sobre Alberto Durero (43,903 vistas).",
   "patterns": [
-    "Video navideño corto y cálido: lideró el alcance total con @Claudiashein (543.6k★, 20,978 likes) y @m_ebrard (33.9k★).",
-    "Citas directas y frases cortas: @RicardoBSalinas metió 4 citas/posts cortos todos en estrella (97.4k★, 44.5k★, 37.9k★, 28.2k★).",
-    "Aforismo + valor personal: 'La riqueza está en tu cabeza' logró 28.2k★ con apenas una línea.",
-    "Narrativa cultural/excelencia: el grabado de Alberto Durero (1504) alcanzó 25.7k★ con 645 likes en un formato largo."
+    "Gancho temporal + cita breve (73.3k★): mayor alcance y mejor tasa de RT (2.3%) del bloque.",
+    "Cultura + excelencia en fecha festiva (43.9k★): narrativa sobre el grabado Adán y Eva de Durero (1504) sostuvo alcance alto en vísperas de Navidad.",
+    "Saludos familiares con foto (63.7k combinadas): @alitomorenoc (32.5k★), @JorgeRoHe (18.8k★) y @samuel_garcias (12.4k★); los mensajes emotivos más largos duplicaron a los ultracortos.",
+    "Video de principios democráticos (16.6k★): @acostanaranjo logró la tasa de RT más alta fuera de RBS (2.5% RT)."
   ],
-  "narrative_synthesis": "El 25 dic (06:00) registró 855,690 vistas en 11 hits (9★) de 12 originales (+32.5% vs la tarde de ayer). @RicardoBSalinas colocó 5 de 5 originales arriba de 25k vistas (2.º de 7), con +115% vs la mañana del 24 dic y +30.0% en RT vs ayer por la tarde; solo el video navideño masivo de @Claudiashein lo superó en vistas. Para hoy funcionan mejor los saludos cálidos en video breve, los aforismos sobre libertad/mentalidad y las historias cortas de excelencia sin atacar a nadie.",
+  "narrative_synthesis": "En la corrida vespertina de Navidad (24 dic 16:48 a 25 dic 16:48 CDMX), el alcance agregado de los 6 hits cayó 76.9% frente a la mañana (197,497 vs 855,690 vistas) porque 4 de los 9 rivales (@Claudiashein, @LillyTellez, @OHarfuch y @m_ebrard) no publicaron en esta ventana. @RicardoBSalinas conservó el 1.er lugar del día con 59.3% de todas las vistas del bloque. En conversación, las menciones subieron 31.5% vs las 24 h previas (3,026 vs 2,301), empujadas por la difusión viral del '77.1%' de México Elige (acotado por @MXelige al subgrupo que pide un candidato empresario en 2030).",
   "trend_keywords": [
     "Navidad",
     "familia",
     "libertad",
-    "esperanza",
-    "riqueza",
     "excelencia",
     "democracia",
-    "Nochebuena",
-    "Cuba",
-    "Renacimiento"
+    "Renacimiento",
+    "México",
+    "esperanza",
+    "pluralidad",
+    "trabajo"
   ],
   "trend_radar": {
     "date": "2026-12-25",
-    "title": "Radar de tendencias — 25 dic 2026 (06:00 CDMX)",
-    "window": "24 dic 05:52 a 25 dic 05:52 CDMX",
-    "corpus": "12 originales de lista a vigilar + tendencias MX",
-    "summary": "Navidad concentra la conversación nacional (Feliz Navidad 1.01M, Jesús 762k, Santa Claus 111k, Cayetana 52.9k). Entre las cuentas vigiladas, los videos navideños breves y las citas cortas de contraste llevaron el 85%+ del alcance.",
+    "title": "Radar de tendencias — 25 dic 2026 (17:00 CDMX)",
+    "window": "24 dic 16:47 a 25 dic 16:47 CDMX",
+    "corpus": "7 originales de lista a vigilar + tendencias MX",
+    "summary": "Las tendencias en México hoy giran en torno a entretenimiento y deportes navideños (Harry Potter 242k, Packers 123k, Bears 113k). En la lista a vigilar, el contraste político breve y la narrativa cultural/familiar dominaron con bajo volumen de publicación.",
     "topics": [
       {
-        "topic": "Navidad y familia (videos/fotos)",
-        "views": 616222,
-        "note": "@Claudiashein (543.6k★), @m_ebrard (33.9k★), @JorgeRoHe (16.8k★), @alitomorenoc (16.4k★), @MaruCampos_G (5.5k)."
+        "topic": "Cita de contraste previa a Navidad",
+        "views": 73281,
+        "note": "@RicardoBSalinas (73.3k★, 4,683 L, 1,673 RT)."
       },
       {
-        "topic": "Citas de contraste y humor breve",
-        "views": 179788,
-        "note": "3 citas de @RicardoBSalinas (97.4k★ Cuba, 44.5k★, 37.9k★)."
+        "topic": "Mensajes familiares con foto (Navidad)",
+        "views": 63722,
+        "note": "@alitomorenoc (32.5k★), @JorgeRoHe (18.8k★), @samuel_garcias (12.4k★)."
       },
       {
-        "topic": "Mentalidad / libertad económica",
-        "views": 28175,
-        "note": "@RicardoBSalinas 'La riqueza está en tu cabeza' (28.2k★)."
+        "topic": "Cultura y excelencia (Durero / Navidad)",
+        "views": 43903,
+        "note": "@RicardoBSalinas grabado de 1504 @ColeccionesRSP (43.9k★)."
       },
       {
-        "topic": "Cultura y excelencia (Durero)",
-        "views": 25695,
-        "note": "@RicardoBSalinas grabado de 1504 @ColeccionesRSP (25.7k★)."
-      },
-      {
-        "topic": "Democracia y contrapesos",
-        "views": 5810,
-        "note": "@acostanaranjo video crítico (5.8k, 0★)."
+        "topic": "Democracia y contrapesos (video)",
+        "views": 16591,
+        "note": "@acostanaranjo (16.6k★, 415 RT)."
       }
     ],
     "mx_trends": [
       {
-        "name": "Feliz Navidad",
-        "count": 1011218,
-        "url": "https://x.com/search?q=Feliz%20Navidad"
+        "name": "Harry Potter",
+        "count": 242168,
+        "url": "https://x.com/search?q=Harry%20Potter"
       },
       {
-        "name": "Jesús",
-        "count": 761948,
-        "url": "https://x.com/search?q=Jes%C3%BAs"
+        "name": "Packers",
+        "count": 122900,
+        "url": "https://x.com/search?q=Packers"
       },
       {
-        "name": "#HarryPotter",
-        "count": 17306,
-        "url": "https://x.com/search?q=%23HarryPotter"
+        "name": "Green Bay",
+        "count": 17281,
+        "url": "https://x.com/search?q=Green%20Bay"
       },
       {
         "name": "#SecretoMillonario",
-        "count": null,
+        "count": 2250,
         "url": "https://x.com/search?q=%23SecretoMillonario"
       },
       {
-        "name": "Santa Claus",
-        "count": 110924,
-        "url": "https://x.com/search?q=Santa%20Claus"
+        "name": "Bears",
+        "count": 112815,
+        "url": "https://x.com/search?q=Bears"
       },
       {
-        "name": "#btsbestband",
-        "count": 168080,
-        "url": "https://x.com/search?q=%23btsbestband"
+        "name": "#GoPackGo",
+        "count": 5842,
+        "url": "https://x.com/search?q=%23GoPackGo"
       },
       {
-        "name": "Dominic",
-        "count": 19231,
-        "url": "https://x.com/search?q=Dominic"
+        "name": "Garay",
+        "count": 2570,
+        "url": "https://x.com/search?q=Garay"
       },
       {
-        "name": "Happy Holidays",
-        "count": 660045,
-        "url": "https://x.com/search?q=Happy%20Holidays"
+        "name": "Broncos",
+        "count": 29440,
+        "url": "https://x.com/search?q=Broncos"
       },
       {
-        "name": "Merry Xmas",
-        "count": 282275,
-        "url": "https://x.com/search?q=Merry%20Xmas"
+        "name": "Bills",
+        "count": 59653,
+        "url": "https://x.com/search?q=Bills"
       },
       {
-        "name": "Grecia Quiroz",
-        "count": 6330,
-        "url": "https://x.com/search?q=Grecia%20Quiroz"
+        "name": "LaFleur",
+        "count": 9701,
+        "url": "https://x.com/search?q=LaFleur"
       },
       {
-        "name": "san juan de aragón",
-        "count": 1623,
-        "url": "https://x.com/search?q=san%20juan%20de%20arag%C3%B3n"
+        "name": "Chicago",
+        "count": 61052,
+        "url": "https://x.com/search?q=Chicago"
       },
       {
-        "name": "Esta Navidad",
-        "count": 89461,
-        "url": "https://x.com/search?q=Esta%20Navidad"
+        "name": "Snape",
+        "count": 41575,
+        "url": "https://x.com/search?q=Snape"
+      },
+      {
+        "name": "Lupita",
+        "count": 9346,
+        "url": "https://x.com/search?q=Lupita"
+      },
+      {
+        "name": "Caleb Williams",
+        "count": 23999,
+        "url": "https://x.com/search?q=Caleb%20Williams"
       }
     ]
   },
@@ -1025,8 +731,15 @@
     ],
     "week": {
       "label": "Semana",
-      "range": [
+      "title": "Semana móvil · 19–25 dic",
+      "window": "19–25 dic 2026",
+      "days": [
         "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
         "2026-12-25"
       ],
       "entries": [
@@ -1035,9 +748,12 @@
           "name": "Ricardo B. Salinas",
           "hits": 27,
           "days": 7,
-          "views": 1764881,
+          "views": 1811875,
+          "total": 1811875,
           "best": 401189,
-          "best_url": "https://x.com/RicardoBSalinas/status/2134804401264922968"
+          "best_url": "https://x.com/RicardoBSalinas/status/2134804401264922968",
+          "is_you": true,
+          "rank": 1
         },
         {
           "handle": "@Claudiashein",
@@ -1045,17 +761,35 @@
           "hits": 12,
           "days": 7,
           "views": 1331898,
+          "total": 1331898,
           "best": 543591,
-          "best_url": "https://x.com/Claudiashein/status/2136214904029999388"
+          "best_url": "https://x.com/Claudiashein/status/2136214904029999388",
+          "is_you": false,
+          "rank": 2
         },
         {
           "handle": "@samuel_garcias",
           "name": "Samuel García",
-          "hits": 8,
-          "days": 4,
-          "views": 283856,
+          "hits": 9,
+          "days": 5,
+          "views": 296273,
+          "total": 296273,
           "best": 166783,
-          "best_url": "https://x.com/samuel_garcias/status/2135907676269773152"
+          "best_url": "https://x.com/samuel_garcias/status/2135907676269773152",
+          "is_you": false,
+          "rank": 3
+        },
+        {
+          "handle": "@JorgeRoHe",
+          "name": "Jorge Romero Herrera",
+          "hits": 12,
+          "days": 7,
+          "views": 236273,
+          "total": 236273,
+          "best": 35579,
+          "best_url": "https://x.com/JorgeRoHe/status/2135930983920628147",
+          "is_you": false,
+          "rank": 4
         },
         {
           "handle": "@LillyTellez",
@@ -1063,17 +797,11 @@
           "hits": 6,
           "days": 5,
           "views": 230077,
+          "total": 230077,
           "best": 100623,
-          "best_url": "https://x.com/LillyTellez/status/2134149373638439087"
-        },
-        {
-          "handle": "@JorgeRoHe",
-          "name": "Jorge Romero Herrera",
-          "hits": 11,
-          "days": 7,
-          "views": 217507,
-          "best": 35579,
-          "best_url": "https://x.com/JorgeRoHe/status/2135930983920628147"
+          "best_url": "https://x.com/LillyTellez/status/2134149373638439087",
+          "is_you": false,
+          "rank": 5
         },
         {
           "handle": "@m_ebrard",
@@ -1081,26 +809,35 @@
           "hits": 7,
           "days": 5,
           "views": 98728,
+          "total": 98728,
           "best": 33931,
-          "best_url": "https://x.com/m_ebrard/status/2136225926069555583"
+          "best_url": "https://x.com/m_ebrard/status/2136225926069555583",
+          "is_you": false,
+          "rank": 6
         },
         {
           "handle": "@alitomorenoc",
           "name": "Alejandro Moreno",
           "hits": 6,
           "days": 5,
-          "views": 74664,
-          "best": 22724,
-          "best_url": "https://x.com/alitomorenoc/status/2135093388949258309"
+          "views": 90754,
+          "total": 90754,
+          "best": 32539,
+          "best_url": "https://x.com/alitomorenoc/status/2136294130737086807",
+          "is_you": false,
+          "rank": 7
         },
         {
           "handle": "@acostanaranjo",
           "name": "Guadalupe Acosta Naranjo",
           "hits": 2,
           "days": 2,
-          "views": 49347,
+          "views": 60128,
+          "total": 60128,
           "best": 43537,
-          "best_url": "https://x.com/acostanaranjo/status/2134306741286297938"
+          "best_url": "https://x.com/acostanaranjo/status/2134306741286297938",
+          "is_you": false,
+          "rank": 8
         },
         {
           "handle": "@MaruCampos_G",
@@ -1108,17 +845,43 @@
           "hits": 1,
           "days": 1,
           "views": 5454,
+          "total": 5454,
           "best": 5454,
-          "best_url": "https://x.com/MaruCampos_G/status/2136190259104743720"
+          "best_url": "https://x.com/MaruCampos_G/status/2136190259104743720",
+          "is_you": false,
+          "rank": 9
         }
-      ],
-      "title": "Ranking semanal (19–25 dic 2026)",
-      "window": "19–25 dic 2026"
+      ]
     },
     "month": {
       "label": "Mes",
-      "range": [
+      "title": "Diciembre 2026 · 1–25 dic",
+      "window": "1–25 dic 2026",
+      "days": [
         "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
         "2026-12-25"
       ],
       "entries": [
@@ -1127,9 +890,12 @@
           "name": "Ricardo B. Salinas",
           "hits": 113,
           "days": 24,
-          "views": 8396502,
+          "views": 8443496,
+          "total": 8443496,
           "best": 401189,
-          "best_url": "https://x.com/RicardoBSalinas/status/2134804401264922968"
+          "best_url": "https://x.com/RicardoBSalinas/status/2134804401264922968",
+          "is_you": true,
+          "rank": 1
         },
         {
           "handle": "@Claudiashein",
@@ -1137,35 +903,47 @@
           "hits": 68,
           "days": 25,
           "views": 8068816,
+          "total": 8068816,
           "best": 1621441,
-          "best_url": "https://x.com/Claudiashein/status/2130075146199445789"
+          "best_url": "https://x.com/Claudiashein/status/2130075146199445789",
+          "is_you": false,
+          "rank": 2
         },
         {
           "handle": "@samuel_garcias",
           "name": "Samuel García",
-          "hits": 58,
-          "days": 22,
-          "views": 5110521,
+          "hits": 59,
+          "days": 23,
+          "views": 5122938,
+          "total": 5122938,
           "best": 1440580,
-          "best_url": "https://x.com/samuel_garcias/status/2133369575672881662"
+          "best_url": "https://x.com/samuel_garcias/status/2133369575672881662",
+          "is_you": false,
+          "rank": 3
         },
         {
           "handle": "@JorgeRoHe",
           "name": "Jorge Romero Herrera",
-          "hits": 163,
+          "hits": 164,
           "days": 25,
-          "views": 3059875,
+          "views": 3078641,
+          "total": 3078641,
           "best": 46584,
-          "best_url": "https://x.com/JorgeRoHe/status/2127542748076966316"
+          "best_url": "https://x.com/JorgeRoHe/status/2127542748076966316",
+          "is_you": false,
+          "rank": 4
         },
         {
           "handle": "@alitomorenoc",
           "name": "Alejandro Moreno",
           "hits": 72,
           "days": 21,
-          "views": 1237845,
+          "views": 1253935,
+          "total": 1253935,
           "best": 85580,
-          "best_url": "https://x.com/alitomorenoc/status/2127773046781956404"
+          "best_url": "https://x.com/alitomorenoc/status/2127773046781956404",
+          "is_you": false,
+          "rank": 5
         },
         {
           "handle": "@LillyTellez",
@@ -1173,8 +951,11 @@
           "hits": 34,
           "days": 18,
           "views": 1084644,
+          "total": 1084644,
           "best": 125252,
-          "best_url": "https://x.com/LillyTellez/status/2127562324282155434"
+          "best_url": "https://x.com/LillyTellez/status/2127562324282155434",
+          "is_you": false,
+          "rank": 6
         },
         {
           "handle": "@OHarfuch",
@@ -1182,8 +963,11 @@
           "hits": 9,
           "days": 5,
           "views": 601016,
+          "total": 601016,
           "best": 212654,
-          "best_url": "https://x.com/OHarfuch/status/2128479340732051472"
+          "best_url": "https://x.com/OHarfuch/status/2128479340732051472",
+          "is_you": false,
+          "rank": 7
         },
         {
           "handle": "@m_ebrard",
@@ -1191,17 +975,23 @@
           "hits": 42,
           "days": 19,
           "views": 536939,
+          "total": 536939,
           "best": 43387,
-          "best_url": "https://x.com/m_ebrard/status/2127774580546892124"
+          "best_url": "https://x.com/m_ebrard/status/2127774580546892124",
+          "is_you": false,
+          "rank": 8
         },
         {
           "handle": "@acostanaranjo",
           "name": "Guadalupe Acosta Naranjo",
           "hits": 9,
           "days": 9,
-          "views": 132379,
+          "views": 143160,
+          "total": 143160,
           "best": 43537,
-          "best_url": "https://x.com/acostanaranjo/status/2134306741286297938"
+          "best_url": "https://x.com/acostanaranjo/status/2134306741286297938",
+          "is_you": false,
+          "rank": 9
         },
         {
           "handle": "@MaruCampos_G",
@@ -1209,176 +999,160 @@
           "hits": 5,
           "days": 5,
           "views": 48494,
+          "total": 48494,
           "best": 16242,
-          "best_url": "https://x.com/MaruCampos_G/status/2129708000692588923"
+          "best_url": "https://x.com/MaruCampos_G/status/2129708000692588923",
+          "is_you": false,
+          "rank": 10
         }
-      ],
-      "title": "Ranking mensual (diciembre 2026)",
-      "window": "1–25 dic 2026"
+      ]
     }
   },
   "imagen_rsp": {
-    "fecha": "2026-12-25 (06:00)",
+    "fecha": "2026-12-25 (17:00)",
     "parcial": false,
-    "ventana": "2026-12-24T11:51:59.858Z a 2026-12-25T11:51:59.858Z (24 dic 05:52 a 25 dic 05:52 CDMX)",
+    "ventana": "2026-12-24T22:47:53.042Z a 2026-12-25T22:47:53.042Z (24 dic 16:47 a 25 dic 16:47 CDMX)",
     "posts_propios": {
-      "originales": 5,
-      "vistas": 233658,
-      "likes": 10214,
-      "reposts": 3005,
-      "respuestas": 682,
-      "citas": 35,
-      "guardados": 106,
+      "originales": 2,
+      "vistas": 117184,
+      "likes": 5910,
+      "reposts": 1856,
+      "respuestas": 271,
+      "citas": 11,
+      "guardados": 69,
       "top": {
-        "url": "https://x.com/RicardoBSalinas/status/2136177514456195522",
-        "vistas": 97407
+        "url": "https://x.com/RicardoBSalinas/status/2136258579124334702",
+        "vistas": 73281
       },
-      "delta_vs_run_previo_17h": {
+      "delta_vs_run_previo_06h": {
+        "vistas_prev": 233658,
+        "vistas_pct": -49.8,
+        "likes_prev": 10214,
+        "likes_pct": -42.1,
+        "reposts_prev": 3005,
+        "reposts_pct": -38.2,
+        "respuestas_prev": 682,
+        "respuestas_pct": -60.3,
+        "citas_prev": 35,
+        "citas_pct": -68.6
+      },
+      "delta_vs_tarde_previa_17h": {
         "vistas_prev": 275045,
-        "vistas_pct": -15,
+        "vistas_pct": -57.4,
         "likes_prev": 10037,
-        "likes_pct": 1.8,
+        "likes_pct": -41.1,
         "reposts_prev": 2311,
-        "reposts_pct": 30,
+        "reposts_pct": -19.7,
         "respuestas_prev": 538,
-        "respuestas_pct": 26.8,
+        "respuestas_pct": -49.6,
         "citas_prev": 26,
-        "citas_pct": 34.6
-      },
-      "delta_vs_manana_previa_06h": {
-        "vistas_prev": 108669,
-        "vistas_pct": 115,
-        "likes_prev": 2838,
-        "likes_pct": 259.9,
-        "reposts_prev": 608,
-        "reposts_pct": 394.2,
-        "respuestas_prev": 146,
-        "respuestas_pct": 367.1
+        "citas_pct": -57.7
       },
       "posts": [
         {
-          "url": "https://x.com/RicardoBSalinas/status/2136177514456195522",
-          "vistas": 97407,
-          "likes": 5397,
-          "reposts": 1654,
-          "respuestas": 441,
-          "citas": 25,
-          "nota": "Ella es Mentirosa y Corrupta. Sabe perfectamente que el régimen Stalinisita Cubano es lo que no funciona en la isla … Pero insiste en desvia"
-        },
-        {
           "url": "https://x.com/RicardoBSalinas/status/2136258579124334702",
-          "vistas": 44495,
-          "likes": 2606,
-          "reposts": 889,
-          "respuestas": 112,
-          "citas": 7,
+          "vistas": 73281,
+          "likes": 4683,
+          "reposts": 1673,
+          "respuestas": 185,
+          "citas": 8,
           "nota": "Antes de que sea Navidad… no olvidemos quien arruinó al país con pura corrupción y alianzas con él crimen organizado. https://t.co/0xgUWmHs0"
         },
         {
-          "url": "https://x.com/RicardoBSalinas/status/2136226593320403054",
-          "vistas": 37886,
-          "likes": 1089,
-          "reposts": 265,
-          "respuestas": 33,
-          "citas": 2,
-          "nota": "¿Y el tinto? https://t.co/yekzOKZlbJ"
-        },
-        {
-          "url": "https://x.com/RicardoBSalinas/status/2136176278894199137",
-          "vistas": 28175,
-          "likes": 477,
-          "reposts": 112,
-          "respuestas": 41,
-          "citas": 0,
-          "nota": "¡Está genial esto! … La riqueza está en tu cabeza … 👍 https://t.co/xT8LcjdTN0"
-        },
-        {
           "url": "https://x.com/RicardoBSalinas/status/2136298270116757880",
-          "vistas": 25695,
-          "likes": 645,
-          "reposts": 85,
-          "respuestas": 55,
-          "citas": 1,
+          "vistas": 43903,
+          "likes": 1227,
+          "reposts": 183,
+          "respuestas": 86,
+          "citas": 3,
           "nota": "Mis queridos sobrinos, en estas vísperas de Navidad quiero aprovechar para mandarles un fuerte abrazo y desearles unas muy felices fiestas e"
         }
       ]
     },
     "conversacion": {
-      "menciones_24h": 3239,
-      "menciones_24h_previas": 2478,
-      "cambio_pct": 30.7,
+      "menciones_24h": 3026,
+      "menciones_24h_previas": 2301,
+      "cambio_pct": 31.5,
+      "menciones_06h_prev": 3239,
+      "cambio_vs_06h_pct": -6.6,
       "menciones_17h_prev": 2264,
-      "cambio_vs_17h_pct": 43.1,
-      "menciones_06h_prev": 2437,
-      "cambio_vs_06h_pct": 32.9,
-      "nota_ventana_conteo": "Conteo horario X ((@RicardoBSalinas OR \"Salinas Pliego\" OR \"Ricardo Salinas\") -is:retweet): 3,239 cubre los últimos 24 bloques horarios (24 dic 06:00 a 25 dic 05:52 CDMX) vs 2,478 en las 24 h previas alineadas (23 dic 06:00 a 24 dic 06:00 CDMX).",
-      "muestra_analizada": 157,
+      "cambio_vs_17h_pct": 33.7,
+      "nota_ventana_conteo": "Conteo horario X ((@RicardoBSalinas OR \"Salinas Pliego\" OR \"Ricardo Salinas\") -is:retweet): 3026 en las últimas 24 h alineadas por punto medio (24 dic 16:47 a 25 dic 16:47 CDMX) vs 2301 en las 24 h previas.",
+      "muestra_analizada": 166,
       "filtros": {
-        "bots_o_copypaste": 86,
-        "pro_morena_4t": 4,
-        "ruido_no_verif_o_insultos": 58,
-        "validas": 9
+        "bots_o_copypaste": 59,
+        "pro_morena_4t": 8,
+        "ruido_no_verif_o_insultos": 84,
+        "validas": 15
       },
       "tono": {
         "favorable": 3,
-        "informativa": 4,
-        "critica": 2
+        "informativa": 5,
+        "critica": 7
       },
       "temas_principales": [
-        "Cruce con Sheinbaum por Cuba (nota de Político MX)",
-        "Felicitación a Cayetana Álvarez de Toledo y eco crítico sobre España",
-        "Discusión sobre fortuna/patrimonio citando estimación Forbes 2026",
-        "Sondeos rumbo a 2027/2030 y menciones favorables de simpatizantes",
-        "Recuento informativo de fallo judicial sobre spot de Morena y menciones cripto"
+        "Encuesta México Elige del 23 dic sobre 2030: difusión viral del '77.1%' (aclaración: @MXelige midió esa cifra solo entre quienes quieren un candidato empresario, no en población abierta; en careos 2030 registró 23.9% vs Harfuch y 30.2% vs Ebrard)",
+        "Reacción crítica a la felicitación de RSP a Cayetana Álvarez de Toledo (Temoris Grecko)",
+        "Estimación patrimonial Forbes 2026 (confirmada en El Informador) retomada en debate crítico",
+        "Eco de acusaciones de RSP sobre pactos con el crimen organizado y choque sobre Cuba",
+        "Mención de negocio/prensa especializada (Revista Fortuna)"
       ],
       "menciones_destacadas": [
         {
-          "handle": "@temoris",
-          "url": "https://x.com/temoris/status/2136232709051576712",
-          "vistas": 2324,
-          "likes": 139,
-          "tono": "critica",
-          "resumen": "Crítica irónica sobre la felicitación y vínculo político con Cayetana Álvarez de Toledo"
+          "handle": "@DatosAme24",
+          "url": "https://x.com/DatosAme24/status/2136520173318271399",
+          "vistas": 19218,
+          "likes": 590,
+          "tono": "informativa",
+          "resumen": "Difunde cifra de 77.1% de México Elige como si fuera del total de mexicanos; el post primario de @MXelige (23 dic) acota esa cifra solo al subgrupo que quiere un candidato empresario en 2030 (68.8% entre simpatizantes independientes)."
         },
         {
-          "handle": "@politicomx",
-          "url": "https://x.com/politicomx/status/2136220118128504884",
-          "vistas": 1118,
-          "likes": 18,
-          "tono": "informativa",
-          "resumen": "Cobertura del cruce de RSP con Sheinbaum por la postura del gobierno ante Cuba"
+          "handle": "@temoris",
+          "url": "https://x.com/temoris/status/2136232709051576712",
+          "vistas": 4396,
+          "likes": 271,
+          "tono": "critica",
+          "resumen": "Columna/crítica irónica del periodista Temoris Grecko cuestionando la felicitación y cercanía de RSP con Cayetana Álvarez de Toledo."
         },
         {
           "handle": "@OpinaEnX",
           "url": "https://x.com/OpinaEnX/status/2136245013633814701",
-          "vistas": 1034,
-          "likes": 9,
+          "vistas": 1607,
+          "likes": 14,
           "tono": "critica",
-          "resumen": "Crítica basada en estimación Forbes 2026 sobre caída patrimonial de RSP (confirmado reporte en El Informador)"
-        },
-        {
-          "handle": "@CarlosValerioAI",
-          "url": "https://x.com/CarlosValerioAI/status/2136071373466268070",
-          "vistas": 457,
-          "likes": 2,
-          "tono": "favorable",
-          "resumen": "Saludo navideño favorable en respuesta a la felicitación a Cayetana Álvarez de Toledo"
+          "resumen": "Crítica basada en estimación de caída patrimonial (reportada por Forbes / El Informador 2026) sobre su perfil como eventual candidato."
         },
         {
           "handle": "@evodio33",
-          "url": "https://x.com/evodio33/status/2136289449252114769",
-          "vistas": 175,
-          "likes": 0,
-          "tono": "informativa",
-          "resumen": "Análisis de encuesta que circula en redes sobre RSP como eventual candidato"
+          "url": "https://x.com/evodio33/status/2136252921238950344",
+          "vistas": 1332,
+          "likes": 47,
+          "tono": "critica",
+          "resumen": "El comunicador Evodio (@evodio33) cuestiona con sarcasmo la difusión del '77.1%' de México Elige como candidato presidencial."
         },
         {
-          "handle": "@FerMoctezumaO",
-          "url": "https://x.com/FerMoctezumaO/status/2136114688169812462",
-          "vistas": 106,
-          "likes": 2,
+          "handle": "@MT_enMEXICO",
+          "url": "https://x.com/MT_enMEXICO/status/2136235476700799336",
+          "vistas": 716,
+          "likes": 24,
           "tono": "informativa",
-          "resumen": "Recuento de noticias 2026 recordando la orden judicial contra spot de Morena sobre RSP"
+          "resumen": "Nota breve recogiendo las acusaciones de RSP contra Morena por presuntos pactos con el crimen organizado."
+        },
+        {
+          "handle": "@montiel_yo",
+          "url": "https://x.com/montiel_yo/status/2136245584985981160",
+          "vistas": 136,
+          "likes": 0,
+          "tono": "critica",
+          "resumen": "Opinión crítica breve señalando que 'RSP es la mejor oposición de RSP'."
+        },
+        {
+          "handle": "@RevistaFortuna",
+          "url": "https://x.com/RevistaFortuna/status/2136237328243024144",
+          "vistas": 112,
+          "likes": 1,
+          "tono": "informativa",
+          "resumen": "Publicación de la revista de negocios Fortuna enlazando cobertura/mención sobre Ricardo Salinas."
         }
       ]
     }

@@ -34,8 +34,8 @@
   "virals_target": 5000,
   "timezone": "America/Mexico_City",
   "title": "Score de viralidad en X · 26 dic 2026 (06:00 CDMX)",
-  "date": "2026-12-25",
-  "updated": "2026-12-26T05:57:45-06:00",
+  "date": "2026-12-26",
+  "updated": "26 dic 05:54 CDMX",
   "hits_count": 4,
   "hits": [
     {
@@ -484,16 +484,16 @@
     ]
   },
   "leaderboards": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "tracking_start": "2026-10-26",
     "days_included": [
-      "2026-12-19",
       "2026-12-20",
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
       "2026-12-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "month_days_included": [
       "2026-12-01",
@@ -520,21 +520,22 @@
       "2026-12-22",
       "2026-12-23",
       "2026-12-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "week": {
       "label": "Semana",
       "range": [
-        "2026-12-19",
-        "2026-12-25"
+        "2026-12-20",
+        "2026-12-26"
       ],
       "entries": [
         {
           "handle": "@ricardobsalinas",
           "name": "Ricardo B. Salinas",
-          "hits": 27,
-          "days": 7,
-          "views": 1764881,
+          "hits": 24,
+          "days": 6,
+          "views": 1692622,
           "best": 401189,
           "best_url": "https://x.com/RicardoBSalinas/status/2134804401264922968"
         },
@@ -543,43 +544,43 @@
           "name": "Claudia Sheinbaum Pardo",
           "hits": 12,
           "days": 7,
-          "views": 1331898,
+          "views": 1477613,
           "best": 543591,
           "best_url": "https://x.com/Claudiashein/status/2136214904029999388"
         },
         {
           "handle": "@samuel_garcias",
           "name": "Samuel García",
-          "hits": 8,
-          "days": 4,
-          "views": 283856,
+          "hits": 9,
+          "days": 5,
+          "views": 300165,
           "best": 166783,
           "best_url": "https://x.com/samuel_garcias/status/2135907676269773152"
         },
         {
-          "handle": "@LillyTellez",
-          "name": "Lilly Téllez",
-          "hits": 6,
-          "days": 5,
-          "views": 230077,
-          "best": 100623,
-          "best_url": "https://x.com/LillyTellez/status/2134149373638439087"
-        },
-        {
           "handle": "@JorgeRoHe",
           "name": "Jorge Romero Herrera",
-          "hits": 11,
+          "hits": 10,
           "days": 7,
-          "views": 217507,
+          "views": 202434,
           "best": 35579,
           "best_url": "https://x.com/JorgeRoHe/status/2135930983920628147"
         },
         {
+          "handle": "@LillyTellez",
+          "name": "Lilly Téllez",
+          "hits": 5,
+          "days": 4,
+          "views": 129454,
+          "best": 41330,
+          "best_url": "https://x.com/LillyTellez/status/2135083462302540255"
+        },
+        {
           "handle": "@m_ebrard",
           "name": "Marcelo Ebrard C.",
-          "hits": 7,
-          "days": 5,
-          "views": 98728,
+          "hits": 6,
+          "days": 4,
+          "views": 89135,
           "best": 33931,
           "best_url": "https://x.com/m_ebrard/status/2136225926069555583"
         },
@@ -595,11 +596,11 @@
         {
           "handle": "@acostanaranjo",
           "name": "Guadalupe Acosta Naranjo",
-          "hits": 2,
-          "days": 2,
-          "views": 49347,
-          "best": 43537,
-          "best_url": "https://x.com/acostanaranjo/status/2134306741286297938"
+          "hits": 1,
+          "days": 1,
+          "views": 5810,
+          "best": 5810,
+          "best_url": "https://x.com/acostanaranjo/status/2136259684961071179"
         },
         {
           "handle": "@MaruCampos_G",
@@ -616,7 +617,7 @@
       "label": "Mes",
       "range": [
         "2026-12-01",
-        "2026-12-25"
+        "2026-12-26"
       ],
       "entries": [
         {
@@ -631,27 +632,27 @@
         {
           "handle": "@Claudiashein",
           "name": "Claudia Sheinbaum Pardo",
-          "hits": 68,
-          "days": 25,
-          "views": 8068816,
+          "hits": 70,
+          "days": 26,
+          "views": 8338775,
           "best": 1621441,
           "best_url": "https://x.com/Claudiashein/status/2130075146199445789"
         },
         {
           "handle": "@samuel_garcias",
           "name": "Samuel García",
-          "hits": 58,
-          "days": 22,
-          "views": 5110521,
+          "hits": 59,
+          "days": 23,
+          "views": 5126830,
           "best": 1440580,
           "best_url": "https://x.com/samuel_garcias/status/2133369575672881662"
         },
         {
           "handle": "@JorgeRoHe",
           "name": "Jorge Romero Herrera",
-          "hits": 163,
-          "days": 25,
-          "views": 3059875,
+          "hits": 164,
+          "days": 26,
+          "views": 3080723,
           "best": 46584,
           "best_url": "https://x.com/JorgeRoHe/status/2127542748076966316"
         },

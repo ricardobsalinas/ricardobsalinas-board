@@ -30,29 +30,29 @@
     "experiment": true,
     "self_quote_badge": true
   },
-  "virals_window": "30 dic 16:54 a 31 dic 16:54 CDMX",
+  "virals_window": "31 dic 05:50 a 1 ene 05:50 CDMX",
   "virals_target": 5000,
   "timezone": "America/Mexico_City",
-  "title": "Score de viralidad en X · 31 dic 2026 (17:00 CDMX)",
-  "date": "2026-12-31",
-  "updated": "2026-12-31T16:56:45-06:00",
-  "hits_count": 11,
+  "title": "Score de viralidad en X · 1 ene 2027 (06:00 CDMX)",
+  "date": "2027-01-01",
+  "updated": "2027-01-01T05:54:45-06:00",
+  "hits_count": 15,
   "hits": [
     {
       "id": "2138696895807549507",
       "handle": "@Claudiashein",
       "display_name": "Claudia Sheinbaum Pardo",
       "name": "Claudia Sheinbaum Pardo",
-      "followers": 5280234,
+      "followers": 5280559,
       "text": "Junto con Rollo, el perrito adoptado de Palacio Nacional, les deseo un feliz año nuevo a todas y todos los mexicanos. Estoy segura de que este 2027 nos va a ir muy bien. https://t.co/TpmW13eSRY",
       "original_en": "Junto con Rollo, el perrito adoptado de Palacio Nacional, les deseo un feliz año nuevo a todas y todos los mexicanos. Estoy segura de que este 2027 nos va a ir muy bien. https://t.co/TpmW13eSRY",
-      "views": 428059,
-      "views_label": "428.1k",
-      "likes": 30267,
-      "reposts": 4195,
-      "replies": 1438,
-      "quotes": 352,
-      "bookmarks": 843,
+      "views": 838500,
+      "views_label": "838.5k",
+      "likes": 45017,
+      "reposts": 6534,
+      "replies": 2167,
+      "quotes": 514,
+      "bookmarks": 1271,
       "url": "https://x.com/Claudiashein/status/2138696895807549507",
       "status_url": "https://x.com/Claudiashein/status/2138696895807549507",
       "created_at": "2026-12-31T18:00:49.000Z",
@@ -68,15 +68,15 @@
       "highlight": true,
       "self_quote": false,
       "top10_rank": 1,
-      "draft_en": "Se va un año y llega otra oportunidad. El 2027 no se regala: se trabaja, se ahorra y se construye con libertad. Que cada peso que ganes sea tuyo y cada meta la cumplas tú. ¡Feliz Año Nuevo, México! 🇲🇽 ¿Cuál es tu meta para este año?",
+      "draft_en": "¡Feliz 2027, México! Que este año te encuentre chambeando con ganas, aprendiendo algo nuevo y tomando las riendas de tu vida. La libertad se construye todos los días con trabajo. ¿Qué vas a empezar hoy? 🇲🇽",
       "draft_keywords": [
-        "Año Nuevo",
         "2027",
-        "trabajo",
+        "Año Nuevo",
         "libertad",
+        "trabajo",
         "México"
       ],
-      "video_tip": "Video vertical de 15 s, mensaje cálido a cámara (con familia o mascota de fondo), subtítulos grandes y cierre en pantalla «2027: tu año».",
+      "video_tip": "Video vertical de 15 s con un saludo cálido a cámara, en familia o con una mascota de fondo; subtítulos grandes y cerrar con la pregunta «¿Qué vas a empezar hoy?».",
       "category": "Otros"
     },
     {
@@ -84,16 +84,16 @@
       "handle": "@RicardoBSalinas",
       "display_name": "Don Ricardo Salinas Pliego",
       "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237942,
+      "followers": 2237936,
       "text": "Antes cazábamos mamuts y peleábamos contra tigres!!! https://t.co/FJZCrG9LV8",
       "original_en": "Antes cazábamos mamuts y peleábamos contra tigres!!! https://t.co/FJZCrG9LV8",
-      "views": 160439,
-      "views_label": "160.4k",
-      "likes": 3269,
-      "reposts": 188,
-      "replies": 279,
-      "quotes": 21,
-      "bookmarks": 176,
+      "views": 791520,
+      "views_label": "791.5k",
+      "likes": 11020,
+      "reposts": 829,
+      "replies": 887,
+      "quotes": 91,
+      "bookmarks": 772,
       "url": "https://x.com/RicardoBSalinas/status/2138743671940129264",
       "status_url": "https://x.com/RicardoBSalinas/status/2138743671940129264",
       "created_at": "2026-12-31T21:06:41.000Z",
@@ -107,129 +107,32 @@
       "highlight": true,
       "self_quote": false,
       "top10_rank": 2,
-      "draft_en": "Antes cazábamos mamuts; hoy nos quejamos del wifi. 😂 El ser humano siempre ha salido adelante enfrentando retos. El 2027 trae los suyos: a enfrentarlos con trabajo, ingenio y buen humor. ¿Cuál es tu mamut para este año?",
+      "draft_en": "Antes había que arriesgarse para salir a cazar; hoy hay que arriesgarse para emprender. El miedo no se quita esperando, se quita dando el primer paso. ¿Qué negocio o proyecto te lanzas a construir en 2027?",
       "draft_keywords": [
-        "humor",
-        "retos",
-        "trabajo",
         "emprender",
+        "negocios",
+        "riesgo",
+        "valentía",
         "2027"
       ],
-      "video_tip": "Clip de 10-12 s con humor: dibujo de mamut y corte a alguien frente a la compu; texto en pantalla «¿Cuál es tu mamut?» y remate con risa.",
+      "video_tip": "Video vertical de 15–20 s: abrir de inmediato con la frase «antes había que arriesgarse para salir a cazar», tono humorístico, cortes rápidos y subtítulos; cerrar pidiendo comentarios.",
       "category": "Otros"
-    },
-    {
-      "id": "2138485323969753525",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237942,
-      "text": "Enfermos de Poder y Corruptos hasta el hueso, todos los MorenNARCOS. https://t.co/tDteSQkQ5E",
-      "original_en": "Enfermos de Poder y Corruptos hasta el hueso, todos los MorenNARCOS. https://t.co/tDteSQkQ5E",
-      "views": 63854,
-      "views_label": "63.9k",
-      "likes": 3722,
-      "reposts": 803,
-      "replies": 79,
-      "quotes": 3,
-      "bookmarks": 14,
-      "url": "https://x.com/RicardoBSalinas/status/2138485323969753525",
-      "status_url": "https://x.com/RicardoBSalinas/status/2138485323969753525",
-      "created_at": "2026-12-31T04:00:07.000Z",
-      "posted_at": "2026-12-31T04:00:07.000Z",
-      "created_local": "30 dic 22:00 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "self_quote": false,
-      "category": "Seguridad"
-    },
-    {
-      "id": "2138485585765405090",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237942,
-      "text": "EXPLOTACIÓN DE ESCLAVOS - SÓLO ESO. https://t.co/RPpOrfoMbu",
-      "original_en": "EXPLOTACIÓN DE ESCLAVOS - SÓLO ESO. https://t.co/RPpOrfoMbu",
-      "views": 62671,
-      "views_label": "62.7k",
-      "likes": 2217,
-      "reposts": 586,
-      "replies": 55,
-      "quotes": 3,
-      "bookmarks": 14,
-      "url": "https://x.com/RicardoBSalinas/status/2138485585765405090",
-      "status_url": "https://x.com/RicardoBSalinas/status/2138485585765405090",
-      "created_at": "2026-12-31T04:01:09.000Z",
-      "posted_at": "2026-12-31T04:01:09.000Z",
-      "created_local": "30 dic 22:01 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "self_quote": false,
-      "category": "Otros"
-    },
-    {
-      "id": "2138716293696229660",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237942,
-      "text": "Bueno, ahora a dar la batalla!!! porque este 2027 se va a poner divertido y ahí vamos a estar todos nosotros para plantarle cara a los corruptos #NarcoPoliticos!!! https://t.co/KrChmgusUd",
-      "original_en": "Bueno, ahora a dar la batalla!!! porque este 2027 se va a poner divertido y ahí vamos a estar todos nosotros para plantarle cara a los corruptos #NarcoPoliticos!!! https://t.co/KrChmgusUd",
-      "views": 29499,
-      "views_label": "29.5k",
-      "likes": 1939,
-      "reposts": 480,
-      "replies": 109,
-      "quotes": 6,
-      "bookmarks": 12,
-      "url": "https://x.com/RicardoBSalinas/status/2138716293696229660",
-      "status_url": "https://x.com/RicardoBSalinas/status/2138716293696229660",
-      "created_at": "2026-12-31T19:17:54.000Z",
-      "posted_at": "2026-12-31T19:17:54.000Z",
-      "created_local": "31 dic 13:17 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "self_quote": false,
-      "top10_rank": 3,
-      "draft_en": "Este 2027 se va a poner interesante. Los cambios no llegan solos: llegan cuando la gente libre decide participar, emprender y alzar la voz. Ningún país sale adelante con miedo. Nos vemos en la cancha. 💪🇲🇽 ¿Estás listo?",
-      "draft_keywords": [
-        "2027",
-        "libertad",
-        "democracia",
-        "emprender",
-        "liderazgo"
-      ],
-      "video_tip": "Video a cámara de 20 s con energía, plano medio caminando; subtítulos grandes y cierre con la palabra LIBERTAD en pantalla.",
-      "category": "Seguridad"
     },
     {
       "id": "2138720747786825803",
       "handle": "@alitomorenoc",
       "display_name": "Alejandro Moreno",
       "name": "Alejandro Moreno",
-      "followers": 251599,
-      "text": "México debe formar parte del Escudo de las Américas; es lo inteligente, lo sensato y lo necesario.\n\nEs inconcebible que @Claudiashein descarte la incorporación de nuestro país a una alianza hemisférica impulsada por el Presidente de los Estados Unidos de América 🇺🇸, https://t.co/pNC5Gv8R8H",
-      "original_en": "México debe formar parte del Escudo de las Américas; es lo inteligente, lo sensato y lo necesario.\n\nEs inconcebible que @Claudiashein descarte la incorporación de nuestro país a una alianza hemisférica impulsada por el Presidente de los Estados Unidos de América 🇺🇸, https://t.co/pNC5Gv8R8H",
-      "views": 27595,
-      "views_label": "27.6k",
-      "likes": 369,
-      "reposts": 164,
-      "replies": 592,
-      "quotes": 49,
-      "bookmarks": 25,
+      "followers": 251587,
+      "text": "México debe formar parte del Escudo de las Américas; es lo inteligente, lo sensato y lo necesario.\n\nEs inconcebible que @Claudiashein descarte la incorporación de nuestro país a una alianza hemisférica impulsada por el Presidente de los Estados Unidos de América 🇺🇸, @realDonaldTrump, para combatir a los cárteles del narcotráfico y al crimen organizado transnacional, cuando México enfrenta una de las crisis de seguridad más graves de su historia.\n\nPor nuestra posición geopolítica y nuestra relación económica, comercial y estratégica con Estados Unidos, nuestro vecino, socio, aliado y amigo, es vital que México participe activamente en los esfuerzos de seguridad hemisférica. Debemos fortalecer nuestra alianza estratégica y trabajar juntos, de manera permanente, con plena coordinación y cooperación en materia de seguridad, en el combate al lavado de dinero y en el combate frontal a los cárteles del crimen organizado. Tenemos intereses comunes, amenazas compartidas y la enorme responsabilidad de generar condiciones de paz, seguridad, tranquilidad y una mejor calidad de vida para las familias mexicanas. México debe estar en la mesa donde se toman las grandes decisiones de nuestra región.\n\n¿Qué intereses está defendiendo el gobierno de MORENA al mantener a México fuera de una alianza internacional que busca desmantelar a los cárteles del crimen organizado? Es inadmisible que sus intereses ideológicos y políticos estén por encima de la seguridad de millones de familias mexicanas. México no puede quedar aislado de los esfuerzos hemisféricos contra el crimen organizado. ¡Que el gobierno de MORENA deje de proteger a criminales y se una a la coalición internacional que dará paz y seguridad a millones de familias!",
+      "original_en": "México debe formar parte del Escudo de las Américas; es lo inteligente, lo sensato y lo necesario.\n\nEs inconcebible que @Claudiashein descarte la incorporación de nuestro país a una alianza hemisférica impulsada por el Presidente de los Estados Unidos de América 🇺🇸, @realDonaldTrump, para combatir a los cárteles del narcotráfico y al crimen organizado transnacional, cuando México enfrenta una de las crisis de seguridad más graves de su historia.\n\nPor nuestra posición geopolítica y nuestra relación económica, comercial y estratégica con Estados Unidos, nuestro vecino, socio, aliado y amigo, es vital que México participe activamente en los esfuerzos de seguridad hemisférica. Debemos fortalecer nuestra alianza estratégica y trabajar juntos, de manera permanente, con plena coordinación y cooperación en materia de seguridad, en el combate al lavado de dinero y en el combate frontal a los cárteles del crimen organizado. Tenemos intereses comunes, amenazas compartidas y la enorme responsabilidad de generar condiciones de paz, seguridad, tranquilidad y una mejor calidad de vida para las familias mexicanas. México debe estar en la mesa donde se toman las grandes decisiones de nuestra región.\n\n¿Qué intereses está defendiendo el gobierno de MORENA al mantener a México fuera de una alianza internacional que busca desmantelar a los cárteles del crimen organizado? Es inadmisible que sus intereses ideológicos y políticos estén por encima de la seguridad de millones de familias mexicanas. México no puede quedar aislado de los esfuerzos hemisféricos contra el crimen organizado. ¡Que el gobierno de MORENA deje de proteger a criminales y se una a la coalición internacional que dará paz y seguridad a millones de familias!",
+      "views": 97220,
+      "views_label": "97.2k",
+      "likes": 796,
+      "reposts": 346,
+      "replies": 1362,
+      "quotes": 118,
+      "bookmarks": 47,
       "url": "https://x.com/alitomorenoc/status/2138720747786825803",
       "status_url": "https://x.com/alitomorenoc/status/2138720747786825803",
       "created_at": "2026-12-31T19:35:36.000Z",
@@ -244,7 +147,208 @@
       "star": true,
       "highlight": true,
       "self_quote": false,
-      "category": "Economía y empleo"
+      "category": "Seguridad"
+    },
+    {
+      "id": "2138793294926930142",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2237936,
+      "text": "Mis queridos sobrinos, esta noche brinden con su familia, se lo ganaron chambeando. \n\nYa les conté mis 4 deseos para México en 2027: \n\nSeguridad para los ciudadanos de bien y no para los criminales, nada de abrazos.\n\nProsperidad para el que trabaja y no para los hijos corruptos y delincuentes como Andy López.\n\nSalud y medicinas para tu familia… que se acabe el desabasto de medicamentos que trajo Morena.\n\nEducación de verdad y no la que el desviado del piojo Arriaga quiso inculcarles con los #LibrosComunistas. \n\n¿Cuales son los suyos? ¡Feliz Año Nuevo!",
+      "original_en": "Mis queridos sobrinos, esta noche brinden con su familia, se lo ganaron chambeando. \n\nYa les conté mis 4 deseos para México en 2027: \n\nSeguridad para los ciudadanos de bien y no para los criminales, nada de abrazos.\n\nProsperidad para el que trabaja y no para los hijos corruptos y delincuentes como Andy López.\n\nSalud y medicinas para tu familia… que se acabe el desabasto de medicamentos que trajo Morena.\n\nEducación de verdad y no la que el desviado del piojo Arriaga quiso inculcarles con los #LibrosComunistas. \n\n¿Cuales son los suyos? ¡Feliz Año Nuevo!",
+      "views": 66081,
+      "views_label": "66.1k",
+      "likes": 4924,
+      "reposts": 1069,
+      "replies": 452,
+      "quotes": 21,
+      "bookmarks": 68,
+      "url": "https://x.com/RicardoBSalinas/status/2138793294926930142",
+      "status_url": "https://x.com/RicardoBSalinas/status/2138793294926930142",
+      "created_at": "2027-01-01T00:23:53.000Z",
+      "posted_at": "2027-01-01T00:23:53.000Z",
+      "created_local": "31 dic 18:23 CDMX",
+      "media": [
+        {
+          "type": "video"
+        }
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "self_quote": false,
+      "top10_rank": 3,
+      "draft_en": "Este 2027, lidera con el ejemplo. Define una meta clara para tu negocio, empieza por cumplir tú lo que le pides a tu equipo y reconoce cada esfuerzo. Nadie se hace libre esperando permiso. ¿Cuál es tu primera meta?",
+      "draft_keywords": [
+        "liderazgo",
+        "negocios",
+        "libertad",
+        "metas",
+        "2027"
+      ],
+      "video_tip": "Video vertical de 20–30 s caminando en un área de trabajo, con tres rótulos en pantalla («Define tu meta», «Da el ejemplo», «Reconoce a tu equipo») y cerrar con la pregunta.",
+      "category": "Seguridad"
+    },
+    {
+      "id": "2138716293696229660",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2237936,
+      "text": "Bueno, ahora a dar la batalla!!! porque este 2027 se va a poner divertido y ahí vamos a estar todos nosotros para plantarle cara a los corruptos #NarcoPoliticos!!! https://t.co/KrChmgusUd",
+      "original_en": "Bueno, ahora a dar la batalla!!! porque este 2027 se va a poner divertido y ahí vamos a estar todos nosotros para plantarle cara a los corruptos #NarcoPoliticos!!! https://t.co/KrChmgusUd",
+      "views": 58285,
+      "views_label": "58.3k",
+      "likes": 4799,
+      "reposts": 1270,
+      "replies": 181,
+      "quotes": 9,
+      "bookmarks": 28,
+      "url": "https://x.com/RicardoBSalinas/status/2138716293696229660",
+      "status_url": "https://x.com/RicardoBSalinas/status/2138716293696229660",
+      "created_at": "2026-12-31T19:17:54.000Z",
+      "posted_at": "2026-12-31T19:17:54.000Z",
+      "created_local": "31 dic 13:17 CDMX",
+      "media": [],
+      "ref_types": [
+        "quoted"
+      ],
+      "star": true,
+      "highlight": true,
+      "self_quote": false,
+      "category": "Seguridad"
+    },
+    {
+      "id": "2138757975304995109",
+      "handle": "@LillyTellez",
+      "display_name": "Lilly Téllez",
+      "name": "Lilly Téllez",
+      "followers": 1130862,
+      "text": "https://t.co/2JdIBDbFpN",
+      "original_en": "https://t.co/2JdIBDbFpN",
+      "views": 32578,
+      "views_label": "32.6k",
+      "likes": 3016,
+      "reposts": 508,
+      "replies": 672,
+      "quotes": 23,
+      "bookmarks": 16,
+      "url": "https://x.com/LillyTellez/status/2138757975304995109",
+      "status_url": "https://x.com/LillyTellez/status/2138757975304995109",
+      "created_at": "2026-12-31T22:03:32.000Z",
+      "posted_at": "2026-12-31T22:03:32.000Z",
+      "created_local": "31 dic 16:03 CDMX",
+      "media": [
+        {
+          "type": "photo"
+        }
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "self_quote": false,
+      "category": "Otros"
+    },
+    {
+      "id": "2138765082247249943",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2237936,
+      "text": "🥲 https://t.co/23gCXcjQsJ",
+      "original_en": "🥲 https://t.co/23gCXcjQsJ",
+      "views": 28277,
+      "views_label": "28.3k",
+      "likes": 249,
+      "reposts": 40,
+      "replies": 30,
+      "quotes": 0,
+      "bookmarks": 1,
+      "url": "https://x.com/RicardoBSalinas/status/2138765082247249943",
+      "status_url": "https://x.com/RicardoBSalinas/status/2138765082247249943",
+      "created_at": "2026-12-31T22:31:46.000Z",
+      "posted_at": "2026-12-31T22:31:46.000Z",
+      "created_local": "31 dic 16:31 CDMX",
+      "media": [],
+      "ref_types": [
+        "quoted"
+      ],
+      "star": true,
+      "highlight": true,
+      "self_quote": false,
+      "category": "Otros"
+    },
+    {
+      "id": "2138828052750610870",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2237936,
+      "text": "Mis queridos sobrinos, antes de cerrar el año quiero compartirles una pieza clave de @ColeccionesRSP: Suma de Geographía, escrita por Martín Fernández de Enciso en 1519.\n\nTras explorar el Darién, Enciso reunió por primera vez en español los conocimientos hidrográficos de su época en un manual práctico para navegantes del Nuevo Mundo, con descripciones de costas, ríos, cálculos de latitudes y longitudes, y un resumen del mundo conocido en el siglo XVI. Algunas ediciones suman el diario de viaje de Ludovico de Varthema (1502–1508), con un mapa de La Meca.\n\nEste libro recuerda algo básico: para avanzar en aguas desconocidas se necesita un mapa real, observación y decisión. No se navega dejando el timón en manos de otros.\n\nPara este 2027 les deseo salud, éxito y carácter para actuar. Dejemos de ser simples espectadores de lo que el régimen hace con nosotros y con nuestro destino; el futuro se construye trabajando y defendiendo nuestras libertades todos los días.\n\nLes mando un fuerte abrazo y mis mejores deseos para el año nuevo. A darle con todo.\n\nExplora más en nuestra biblioteca digital: https://t.co/BnOwsroYC3",
+      "original_en": "Mis queridos sobrinos, antes de cerrar el año quiero compartirles una pieza clave de @ColeccionesRSP: Suma de Geographía, escrita por Martín Fernández de Enciso en 1519.\n\nTras explorar el Darién, Enciso reunió por primera vez en español los conocimientos hidrográficos de su época en un manual práctico para navegantes del Nuevo Mundo, con descripciones de costas, ríos, cálculos de latitudes y longitudes, y un resumen del mundo conocido en el siglo XVI. Algunas ediciones suman el diario de viaje de Ludovico de Varthema (1502–1508), con un mapa de La Meca.\n\nEste libro recuerda algo básico: para avanzar en aguas desconocidas se necesita un mapa real, observación y decisión. No se navega dejando el timón en manos de otros.\n\nPara este 2027 les deseo salud, éxito y carácter para actuar. Dejemos de ser simples espectadores de lo que el régimen hace con nosotros y con nuestro destino; el futuro se construye trabajando y defendiendo nuestras libertades todos los días.\n\nLes mando un fuerte abrazo y mis mejores deseos para el año nuevo. A darle con todo.\n\nExplora más en nuestra biblioteca digital: https://t.co/BnOwsroYC3",
+      "views": 21913,
+      "views_label": "21.9k",
+      "likes": 537,
+      "reposts": 81,
+      "replies": 34,
+      "quotes": 3,
+      "bookmarks": 14,
+      "url": "https://x.com/RicardoBSalinas/status/2138828052750610870",
+      "status_url": "https://x.com/RicardoBSalinas/status/2138828052750610870",
+      "created_at": "2027-01-01T02:41:59.000Z",
+      "posted_at": "2027-01-01T02:41:59.000Z",
+      "created_local": "31 dic 20:41 CDMX",
+      "media": [
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        }
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "self_quote": false,
+      "category": "Motivación y liderazgo"
+    },
+    {
+      "id": "2138809847265345994",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 445563,
+      "text": "2026, gracias por muchos buenos momentos 🙏🏼🙏🏼🙏🏼 https://t.co/S6uoRCkZ1T",
+      "original_en": "2026, gracias por muchos buenos momentos 🙏🏼🙏🏼🙏🏼 https://t.co/S6uoRCkZ1T",
+      "views": 21289,
+      "views_label": "21.3k",
+      "likes": 221,
+      "reposts": 13,
+      "replies": 271,
+      "quotes": 9,
+      "bookmarks": 12,
+      "url": "https://x.com/samuel_garcias/status/2138809847265345994",
+      "status_url": "https://x.com/samuel_garcias/status/2138809847265345994",
+      "created_at": "2027-01-01T01:29:39.000Z",
+      "posted_at": "2027-01-01T01:29:39.000Z",
+      "created_local": "31 dic 19:29 CDMX",
+      "media": [
+        {
+          "type": "video"
+        }
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "self_quote": false,
+      "category": "Otros"
     },
     {
       "id": "2138701468177756195",
@@ -252,14 +356,14 @@
       "display_name": "Jorge Romero Herrera",
       "name": "Jorge Romero Herrera",
       "followers": 106144,
-      "text": "Termina un año de grandes retos para México, pero también de convicciones y esperanza.\n\nSigamos defendiendo nuestra democracia, nuestras instituciones, la libertad y el derecho de las familias a vivir en un país mejor.\n\nEl futuro de México se construye con valentía, unidad y https://t.co/8KBvZ5FOoy",
-      "original_en": "Termina un año de grandes retos para México, pero también de convicciones y esperanza.\n\nSigamos defendiendo nuestra democracia, nuestras instituciones, la libertad y el derecho de las familias a vivir en un país mejor.\n\nEl futuro de México se construye con valentía, unidad y https://t.co/8KBvZ5FOoy",
-      "views": 17100,
-      "views_label": "17.1k",
-      "likes": 256,
-      "reposts": 116,
-      "replies": 41,
-      "quotes": 0,
+      "text": "Termina un año de grandes retos para México, pero también de convicciones y esperanza.\n\nSigamos defendiendo nuestra democracia, nuestras instituciones, la libertad y el derecho de las familias a vivir en un país mejor.\n\nEl futuro de México se construye con valentía, unidad y compromiso.\n\n¡Feliz Año Nuevo 2027!",
+      "original_en": "Termina un año de grandes retos para México, pero también de convicciones y esperanza.\n\nSigamos defendiendo nuestra democracia, nuestras instituciones, la libertad y el derecho de las familias a vivir en un país mejor.\n\nEl futuro de México se construye con valentía, unidad y compromiso.\n\n¡Feliz Año Nuevo 2027!",
+      "views": 17841,
+      "views_label": "17.8k",
+      "likes": 300,
+      "reposts": 133,
+      "replies": 52,
+      "quotes": 1,
       "bookmarks": 0,
       "url": "https://x.com/JorgeRoHe/status/2138701468177756195",
       "status_url": "https://x.com/JorgeRoHe/status/2138701468177756195",
@@ -278,47 +382,92 @@
       "category": "Elecciones e INE"
     },
     {
-      "id": "2138765082247249943",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237942,
-      "text": "🥲 https://t.co/23gCXcjQsJ",
-      "original_en": "🥲 https://t.co/23gCXcjQsJ",
-      "views": 9478,
-      "views_label": "9.5k",
-      "likes": 100,
-      "reposts": 11,
-      "replies": 9,
-      "quotes": 0,
-      "bookmarks": 0,
-      "url": "https://x.com/RicardoBSalinas/status/2138765082247249943",
-      "status_url": "https://x.com/RicardoBSalinas/status/2138765082247249943",
-      "created_at": "2026-12-31T22:31:46.000Z",
-      "posted_at": "2026-12-31T22:31:46.000Z",
-      "created_local": "31 dic 16:31 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
+      "id": "2138828501734052315",
+      "handle": "@alitomorenoc",
+      "display_name": "Alejandro Moreno",
+      "name": "Alejandro Moreno",
+      "followers": 251587,
+      "text": "Deseo de todo corazón que este 2027 esté lleno de salud, amor, alegría y muchas bendiciones para todas las familias mexicanas. Que en cada hogar haya paz, que se cumplan sus sueños y que nunca falten los motivos para sonreír y disfrutar junto a sus seres queridos.\n\nRecibamos este nuevo año con mucha fe, esperanza y todas las ganas de salir adelante. Sigamos trabajando juntos por un México mejor, lleno de oportunidades para nuestras familias. En nombre de mi esposa Christelle, de mis hijos y en el mío propio, les mando un fuerte abrazo con todo nuestro cariño y nuestros mejores deseos. ¡Feliz Año Nuevo! 🎉🇲🇽",
+      "original_en": "Deseo de todo corazón que este 2027 esté lleno de salud, amor, alegría y muchas bendiciones para todas las familias mexicanas. Que en cada hogar haya paz, que se cumplan sus sueños y que nunca falten los motivos para sonreír y disfrutar junto a sus seres queridos.\n\nRecibamos este nuevo año con mucha fe, esperanza y todas las ganas de salir adelante. Sigamos trabajando juntos por un México mejor, lleno de oportunidades para nuestras familias. En nombre de mi esposa Christelle, de mis hijos y en el mío propio, les mando un fuerte abrazo con todo nuestro cariño y nuestros mejores deseos. ¡Feliz Año Nuevo! 🎉🇲🇽",
+      "views": 14762,
+      "views_label": "14.8k",
+      "likes": 670,
+      "reposts": 123,
+      "replies": 254,
+      "quotes": 4,
+      "bookmarks": 6,
+      "url": "https://x.com/alitomorenoc/status/2138828501734052315",
+      "status_url": "https://x.com/alitomorenoc/status/2138828501734052315",
+      "created_at": "2027-01-01T02:43:46.000Z",
+      "posted_at": "2027-01-01T02:43:46.000Z",
+      "created_local": "31 dic 20:43 CDMX",
+      "media": [
+        {
+          "type": "photo"
+        }
       ],
-      "star": false,
-      "highlight": false,
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
       "self_quote": false,
       "category": "Otros"
+    },
+    {
+      "id": "2138772213532893486",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 445563,
+      "text": "Último día del mejor año que Nuevo León ha tenido en términos de seguridad en los últimos treinta años. Tasa de homicidios completamente a la baja. La NUEVA Fuerza Civil y todos los niveles de gobierno seguiremos trabajando IMPARABLES para que este 2027 sea todavía mejor.\n\nNO BAJAREMOS LA GUARDIA por un Nuevo León más seguro y en paz.",
+      "original_en": "Último día del mejor año que Nuevo León ha tenido en términos de seguridad en los últimos treinta años. Tasa de homicidios completamente a la baja. La NUEVA Fuerza Civil y todos los niveles de gobierno seguiremos trabajando IMPARABLES para que este 2027 sea todavía mejor.\n\nNO BAJAREMOS LA GUARDIA por un Nuevo León más seguro y en paz.",
+      "views": 11557,
+      "views_label": "11.6k",
+      "likes": 84,
+      "reposts": 8,
+      "replies": 144,
+      "quotes": 4,
+      "bookmarks": 2,
+      "url": "https://x.com/samuel_garcias/status/2138772213532893486",
+      "status_url": "https://x.com/samuel_garcias/status/2138772213532893486",
+      "created_at": "2026-12-31T23:00:06.000Z",
+      "posted_at": "2026-12-31T23:00:06.000Z",
+      "created_local": "31 dic 17:00 CDMX",
+      "media": [
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        }
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "self_quote": false,
+      "category": "Seguridad"
     },
     {
       "id": "2138653605561516368",
       "handle": "@samuel_garcias",
       "display_name": "Samuel García",
       "name": "Samuel García",
-      "followers": 445571,
+      "followers": 445563,
       "text": "Este 2026 CUMPLIMOS trabajando por un nuevo Nuevo León y este 2027 seguiremos IMPARABLES para que sea aún mejor. ¡Ánimo! https://t.co/yQw7FjAWSx",
       "original_en": "Este 2026 CUMPLIMOS trabajando por un nuevo Nuevo León y este 2027 seguiremos IMPARABLES para que sea aún mejor. ¡Ánimo! https://t.co/yQw7FjAWSx",
-      "views": 9049,
-      "views_label": "9.0k",
-      "likes": 48,
-      "reposts": 4,
-      "replies": 94,
+      "views": 11374,
+      "views_label": "11.4k",
+      "likes": 67,
+      "reposts": 5,
+      "replies": 103,
       "quotes": 4,
       "bookmarks": 1,
       "url": "https://x.com/samuel_garcias/status/2138653605561516368",
@@ -332,39 +481,8 @@
         }
       ],
       "ref_types": [],
-      "star": false,
-      "highlight": false,
-      "self_quote": false,
-      "category": "Otros"
-    },
-    {
-      "id": "2138757975304995109",
-      "handle": "@LillyTellez",
-      "display_name": "Lilly Téllez",
-      "name": "Lilly Téllez",
-      "followers": 1130828,
-      "text": "https://t.co/2JdIBDbFpN",
-      "original_en": "https://t.co/2JdIBDbFpN",
-      "views": 5437,
-      "views_label": "5.4k",
-      "likes": 473,
-      "reposts": 55,
-      "replies": 82,
-      "quotes": 3,
-      "bookmarks": 3,
-      "url": "https://x.com/LillyTellez/status/2138757975304995109",
-      "status_url": "https://x.com/LillyTellez/status/2138757975304995109",
-      "created_at": "2026-12-31T22:03:32.000Z",
-      "posted_at": "2026-12-31T22:03:32.000Z",
-      "created_local": "31 dic 16:03 CDMX",
-      "media": [
-        {
-          "type": "photo"
-        }
-      ],
-      "ref_types": [],
-      "star": false,
-      "highlight": false,
+      "star": true,
+      "highlight": true,
       "self_quote": false,
       "category": "Otros"
     },
@@ -373,16 +491,16 @@
       "handle": "@m_ebrard",
       "display_name": "Marcelo Ebrard C.",
       "name": "Marcelo Ebrard C.",
-      "followers": 2708576,
+      "followers": 2708541,
       "text": "Feliz año nuevo !!! https://t.co/OxePoEhKCa",
       "original_en": "Feliz año nuevo !!! https://t.co/OxePoEhKCa",
-      "views": 5393,
-      "views_label": "5.4k",
-      "likes": 86,
-      "reposts": 21,
-      "replies": 18,
-      "quotes": 1,
-      "bookmarks": 0,
+      "views": 8079,
+      "views_label": "8.1k",
+      "likes": 182,
+      "reposts": 51,
+      "replies": 27,
+      "quotes": 4,
+      "bookmarks": 1,
       "url": "https://x.com/m_ebrard/status/2138720640068919797",
       "status_url": "https://x.com/m_ebrard/status/2138720640068919797",
       "created_at": "2026-12-31T19:35:10.000Z",
@@ -398,6 +516,40 @@
       "highlight": false,
       "self_quote": false,
       "category": "Otros"
+    },
+    {
+      "id": "2138833531425915359",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 445563,
+      "text": "Último atardecer del año desde el Puente La Virgen. ¡Feliz año nuevo, Nuevo León! 🎉🦁👊🏻 https://t.co/XVi9CNM3WT",
+      "original_en": "Último atardecer del año desde el Puente La Virgen. ¡Feliz año nuevo, Nuevo León! 🎉🦁👊🏻 https://t.co/XVi9CNM3WT",
+      "views": 7555,
+      "views_label": "7.6k",
+      "likes": 169,
+      "reposts": 7,
+      "replies": 37,
+      "quotes": 0,
+      "bookmarks": 2,
+      "url": "https://x.com/samuel_garcias/status/2138833531425915359",
+      "status_url": "https://x.com/samuel_garcias/status/2138833531425915359",
+      "created_at": "2027-01-01T03:03:46.000Z",
+      "posted_at": "2027-01-01T03:03:46.000Z",
+      "created_local": "31 dic 21:03 CDMX",
+      "media": [
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        }
+      ],
+      "ref_types": [],
+      "star": false,
+      "highlight": false,
+      "self_quote": false,
+      "category": "Otros"
     }
   ],
   "virals": [
@@ -406,16 +558,16 @@
       "handle": "@Claudiashein",
       "display_name": "Claudia Sheinbaum Pardo",
       "name": "Claudia Sheinbaum Pardo",
-      "followers": 5280234,
+      "followers": 5280559,
       "text": "Junto con Rollo, el perrito adoptado de Palacio Nacional, les deseo un feliz año nuevo a todas y todos los mexicanos. Estoy segura de que este 2027 nos va a ir muy bien. https://t.co/TpmW13eSRY",
       "original_en": "Junto con Rollo, el perrito adoptado de Palacio Nacional, les deseo un feliz año nuevo a todas y todos los mexicanos. Estoy segura de que este 2027 nos va a ir muy bien. https://t.co/TpmW13eSRY",
-      "views": 428059,
-      "views_label": "428.1k",
-      "likes": 30267,
-      "reposts": 4195,
-      "replies": 1438,
-      "quotes": 352,
-      "bookmarks": 843,
+      "views": 838500,
+      "views_label": "838.5k",
+      "likes": 45017,
+      "reposts": 6534,
+      "replies": 2167,
+      "quotes": 514,
+      "bookmarks": 1271,
       "url": "https://x.com/Claudiashein/status/2138696895807549507",
       "status_url": "https://x.com/Claudiashein/status/2138696895807549507",
       "created_at": "2026-12-31T18:00:49.000Z",
@@ -431,31 +583,31 @@
       "highlight": true,
       "self_quote": false,
       "top10_rank": 1,
-      "draft_en": "Se va un año y llega otra oportunidad. El 2027 no se regala: se trabaja, se ahorra y se construye con libertad. Que cada peso que ganes sea tuyo y cada meta la cumplas tú. ¡Feliz Año Nuevo, México! 🇲🇽 ¿Cuál es tu meta para este año?",
+      "draft_en": "¡Feliz 2027, México! Que este año te encuentre chambeando con ganas, aprendiendo algo nuevo y tomando las riendas de tu vida. La libertad se construye todos los días con trabajo. ¿Qué vas a empezar hoy? 🇲🇽",
       "draft_keywords": [
-        "Año Nuevo",
         "2027",
-        "trabajo",
+        "Año Nuevo",
         "libertad",
+        "trabajo",
         "México"
       ],
-      "video_tip": "Video vertical de 15 s, mensaje cálido a cámara (con familia o mascota de fondo), subtítulos grandes y cierre en pantalla «2027: tu año»."
+      "video_tip": "Video vertical de 15 s con un saludo cálido a cámara, en familia o con una mascota de fondo; subtítulos grandes y cerrar con la pregunta «¿Qué vas a empezar hoy?»."
     },
     {
       "id": "2138743671940129264",
       "handle": "@RicardoBSalinas",
       "display_name": "Don Ricardo Salinas Pliego",
       "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237942,
+      "followers": 2237936,
       "text": "Antes cazábamos mamuts y peleábamos contra tigres!!! https://t.co/FJZCrG9LV8",
       "original_en": "Antes cazábamos mamuts y peleábamos contra tigres!!! https://t.co/FJZCrG9LV8",
-      "views": 160439,
-      "views_label": "160.4k",
-      "likes": 3269,
-      "reposts": 188,
-      "replies": 279,
-      "quotes": 21,
-      "bookmarks": 176,
+      "views": 791520,
+      "views_label": "791.5k",
+      "likes": 11020,
+      "reposts": 829,
+      "replies": 887,
+      "quotes": 91,
+      "bookmarks": 772,
       "url": "https://x.com/RicardoBSalinas/status/2138743671940129264",
       "status_url": "https://x.com/RicardoBSalinas/status/2138743671940129264",
       "created_at": "2026-12-31T21:06:41.000Z",
@@ -469,125 +621,31 @@
       "highlight": true,
       "self_quote": false,
       "top10_rank": 2,
-      "draft_en": "Antes cazábamos mamuts; hoy nos quejamos del wifi. 😂 El ser humano siempre ha salido adelante enfrentando retos. El 2027 trae los suyos: a enfrentarlos con trabajo, ingenio y buen humor. ¿Cuál es tu mamut para este año?",
+      "draft_en": "Antes había que arriesgarse para salir a cazar; hoy hay que arriesgarse para emprender. El miedo no se quita esperando, se quita dando el primer paso. ¿Qué negocio o proyecto te lanzas a construir en 2027?",
       "draft_keywords": [
-        "humor",
-        "retos",
-        "trabajo",
         "emprender",
+        "negocios",
+        "riesgo",
+        "valentía",
         "2027"
       ],
-      "video_tip": "Clip de 10-12 s con humor: dibujo de mamut y corte a alguien frente a la compu; texto en pantalla «¿Cuál es tu mamut?» y remate con risa."
-    },
-    {
-      "id": "2138485323969753525",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237942,
-      "text": "Enfermos de Poder y Corruptos hasta el hueso, todos los MorenNARCOS. https://t.co/tDteSQkQ5E",
-      "original_en": "Enfermos de Poder y Corruptos hasta el hueso, todos los MorenNARCOS. https://t.co/tDteSQkQ5E",
-      "views": 63854,
-      "views_label": "63.9k",
-      "likes": 3722,
-      "reposts": 803,
-      "replies": 79,
-      "quotes": 3,
-      "bookmarks": 14,
-      "url": "https://x.com/RicardoBSalinas/status/2138485323969753525",
-      "status_url": "https://x.com/RicardoBSalinas/status/2138485323969753525",
-      "created_at": "2026-12-31T04:00:07.000Z",
-      "posted_at": "2026-12-31T04:00:07.000Z",
-      "created_local": "30 dic 22:00 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "id": "2138485585765405090",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237942,
-      "text": "EXPLOTACIÓN DE ESCLAVOS - SÓLO ESO. https://t.co/RPpOrfoMbu",
-      "original_en": "EXPLOTACIÓN DE ESCLAVOS - SÓLO ESO. https://t.co/RPpOrfoMbu",
-      "views": 62671,
-      "views_label": "62.7k",
-      "likes": 2217,
-      "reposts": 586,
-      "replies": 55,
-      "quotes": 3,
-      "bookmarks": 14,
-      "url": "https://x.com/RicardoBSalinas/status/2138485585765405090",
-      "status_url": "https://x.com/RicardoBSalinas/status/2138485585765405090",
-      "created_at": "2026-12-31T04:01:09.000Z",
-      "posted_at": "2026-12-31T04:01:09.000Z",
-      "created_local": "30 dic 22:01 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "id": "2138716293696229660",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237942,
-      "text": "Bueno, ahora a dar la batalla!!! porque este 2027 se va a poner divertido y ahí vamos a estar todos nosotros para plantarle cara a los corruptos #NarcoPoliticos!!! https://t.co/KrChmgusUd",
-      "original_en": "Bueno, ahora a dar la batalla!!! porque este 2027 se va a poner divertido y ahí vamos a estar todos nosotros para plantarle cara a los corruptos #NarcoPoliticos!!! https://t.co/KrChmgusUd",
-      "views": 29499,
-      "views_label": "29.5k",
-      "likes": 1939,
-      "reposts": 480,
-      "replies": 109,
-      "quotes": 6,
-      "bookmarks": 12,
-      "url": "https://x.com/RicardoBSalinas/status/2138716293696229660",
-      "status_url": "https://x.com/RicardoBSalinas/status/2138716293696229660",
-      "created_at": "2026-12-31T19:17:54.000Z",
-      "posted_at": "2026-12-31T19:17:54.000Z",
-      "created_local": "31 dic 13:17 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
-      ],
-      "star": true,
-      "highlight": true,
-      "self_quote": false,
-      "top10_rank": 3,
-      "draft_en": "Este 2027 se va a poner interesante. Los cambios no llegan solos: llegan cuando la gente libre decide participar, emprender y alzar la voz. Ningún país sale adelante con miedo. Nos vemos en la cancha. 💪🇲🇽 ¿Estás listo?",
-      "draft_keywords": [
-        "2027",
-        "libertad",
-        "democracia",
-        "emprender",
-        "liderazgo"
-      ],
-      "video_tip": "Video a cámara de 20 s con energía, plano medio caminando; subtítulos grandes y cierre con la palabra LIBERTAD en pantalla."
+      "video_tip": "Video vertical de 15–20 s: abrir de inmediato con la frase «antes había que arriesgarse para salir a cazar», tono humorístico, cortes rápidos y subtítulos; cerrar pidiendo comentarios."
     },
     {
       "id": "2138720747786825803",
       "handle": "@alitomorenoc",
       "display_name": "Alejandro Moreno",
       "name": "Alejandro Moreno",
-      "followers": 251599,
-      "text": "México debe formar parte del Escudo de las Américas; es lo inteligente, lo sensato y lo necesario.\n\nEs inconcebible que @Claudiashein descarte la incorporación de nuestro país a una alianza hemisférica impulsada por el Presidente de los Estados Unidos de América 🇺🇸, https://t.co/pNC5Gv8R8H",
-      "original_en": "México debe formar parte del Escudo de las Américas; es lo inteligente, lo sensato y lo necesario.\n\nEs inconcebible que @Claudiashein descarte la incorporación de nuestro país a una alianza hemisférica impulsada por el Presidente de los Estados Unidos de América 🇺🇸, https://t.co/pNC5Gv8R8H",
-      "views": 27595,
-      "views_label": "27.6k",
-      "likes": 369,
-      "reposts": 164,
-      "replies": 592,
-      "quotes": 49,
-      "bookmarks": 25,
+      "followers": 251587,
+      "text": "México debe formar parte del Escudo de las Américas; es lo inteligente, lo sensato y lo necesario.\n\nEs inconcebible que @Claudiashein descarte la incorporación de nuestro país a una alianza hemisférica impulsada por el Presidente de los Estados Unidos de América 🇺🇸, @realDonaldTrump, para combatir a los cárteles del narcotráfico y al crimen organizado transnacional, cuando México enfrenta una de las crisis de seguridad más graves de su historia.\n\nPor nuestra posición geopolítica y nuestra relación económica, comercial y estratégica con Estados Unidos, nuestro vecino, socio, aliado y amigo, es vital que México participe activamente en los esfuerzos de seguridad hemisférica. Debemos fortalecer nuestra alianza estratégica y trabajar juntos, de manera permanente, con plena coordinación y cooperación en materia de seguridad, en el combate al lavado de dinero y en el combate frontal a los cárteles del crimen organizado. Tenemos intereses comunes, amenazas compartidas y la enorme responsabilidad de generar condiciones de paz, seguridad, tranquilidad y una mejor calidad de vida para las familias mexicanas. México debe estar en la mesa donde se toman las grandes decisiones de nuestra región.\n\n¿Qué intereses está defendiendo el gobierno de MORENA al mantener a México fuera de una alianza internacional que busca desmantelar a los cárteles del crimen organizado? Es inadmisible que sus intereses ideológicos y políticos estén por encima de la seguridad de millones de familias mexicanas. México no puede quedar aislado de los esfuerzos hemisféricos contra el crimen organizado. ¡Que el gobierno de MORENA deje de proteger a criminales y se una a la coalición internacional que dará paz y seguridad a millones de familias!",
+      "original_en": "México debe formar parte del Escudo de las Américas; es lo inteligente, lo sensato y lo necesario.\n\nEs inconcebible que @Claudiashein descarte la incorporación de nuestro país a una alianza hemisférica impulsada por el Presidente de los Estados Unidos de América 🇺🇸, @realDonaldTrump, para combatir a los cárteles del narcotráfico y al crimen organizado transnacional, cuando México enfrenta una de las crisis de seguridad más graves de su historia.\n\nPor nuestra posición geopolítica y nuestra relación económica, comercial y estratégica con Estados Unidos, nuestro vecino, socio, aliado y amigo, es vital que México participe activamente en los esfuerzos de seguridad hemisférica. Debemos fortalecer nuestra alianza estratégica y trabajar juntos, de manera permanente, con plena coordinación y cooperación en materia de seguridad, en el combate al lavado de dinero y en el combate frontal a los cárteles del crimen organizado. Tenemos intereses comunes, amenazas compartidas y la enorme responsabilidad de generar condiciones de paz, seguridad, tranquilidad y una mejor calidad de vida para las familias mexicanas. México debe estar en la mesa donde se toman las grandes decisiones de nuestra región.\n\n¿Qué intereses está defendiendo el gobierno de MORENA al mantener a México fuera de una alianza internacional que busca desmantelar a los cárteles del crimen organizado? Es inadmisible que sus intereses ideológicos y políticos estén por encima de la seguridad de millones de familias mexicanas. México no puede quedar aislado de los esfuerzos hemisféricos contra el crimen organizado. ¡Que el gobierno de MORENA deje de proteger a criminales y se una a la coalición internacional que dará paz y seguridad a millones de familias!",
+      "views": 97220,
+      "views_label": "97.2k",
+      "likes": 796,
+      "reposts": 346,
+      "replies": 1362,
+      "quotes": 118,
+      "bookmarks": 47,
       "url": "https://x.com/alitomorenoc/status/2138720747786825803",
       "status_url": "https://x.com/alitomorenoc/status/2138720747786825803",
       "created_at": "2026-12-31T19:35:36.000Z",
@@ -604,19 +662,214 @@
       "self_quote": false
     },
     {
+      "id": "2138793294926930142",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2237936,
+      "text": "Mis queridos sobrinos, esta noche brinden con su familia, se lo ganaron chambeando. \n\nYa les conté mis 4 deseos para México en 2027: \n\nSeguridad para los ciudadanos de bien y no para los criminales, nada de abrazos.\n\nProsperidad para el que trabaja y no para los hijos corruptos y delincuentes como Andy López.\n\nSalud y medicinas para tu familia… que se acabe el desabasto de medicamentos que trajo Morena.\n\nEducación de verdad y no la que el desviado del piojo Arriaga quiso inculcarles con los #LibrosComunistas. \n\n¿Cuales son los suyos? ¡Feliz Año Nuevo!",
+      "original_en": "Mis queridos sobrinos, esta noche brinden con su familia, se lo ganaron chambeando. \n\nYa les conté mis 4 deseos para México en 2027: \n\nSeguridad para los ciudadanos de bien y no para los criminales, nada de abrazos.\n\nProsperidad para el que trabaja y no para los hijos corruptos y delincuentes como Andy López.\n\nSalud y medicinas para tu familia… que se acabe el desabasto de medicamentos que trajo Morena.\n\nEducación de verdad y no la que el desviado del piojo Arriaga quiso inculcarles con los #LibrosComunistas. \n\n¿Cuales son los suyos? ¡Feliz Año Nuevo!",
+      "views": 66081,
+      "views_label": "66.1k",
+      "likes": 4924,
+      "reposts": 1069,
+      "replies": 452,
+      "quotes": 21,
+      "bookmarks": 68,
+      "url": "https://x.com/RicardoBSalinas/status/2138793294926930142",
+      "status_url": "https://x.com/RicardoBSalinas/status/2138793294926930142",
+      "created_at": "2027-01-01T00:23:53.000Z",
+      "posted_at": "2027-01-01T00:23:53.000Z",
+      "created_local": "31 dic 18:23 CDMX",
+      "media": [
+        {
+          "type": "video"
+        }
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "self_quote": false,
+      "top10_rank": 3,
+      "draft_en": "Este 2027, lidera con el ejemplo. Define una meta clara para tu negocio, empieza por cumplir tú lo que le pides a tu equipo y reconoce cada esfuerzo. Nadie se hace libre esperando permiso. ¿Cuál es tu primera meta?",
+      "draft_keywords": [
+        "liderazgo",
+        "negocios",
+        "libertad",
+        "metas",
+        "2027"
+      ],
+      "video_tip": "Video vertical de 20–30 s caminando en un área de trabajo, con tres rótulos en pantalla («Define tu meta», «Da el ejemplo», «Reconoce a tu equipo») y cerrar con la pregunta."
+    },
+    {
+      "id": "2138716293696229660",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2237936,
+      "text": "Bueno, ahora a dar la batalla!!! porque este 2027 se va a poner divertido y ahí vamos a estar todos nosotros para plantarle cara a los corruptos #NarcoPoliticos!!! https://t.co/KrChmgusUd",
+      "original_en": "Bueno, ahora a dar la batalla!!! porque este 2027 se va a poner divertido y ahí vamos a estar todos nosotros para plantarle cara a los corruptos #NarcoPoliticos!!! https://t.co/KrChmgusUd",
+      "views": 58285,
+      "views_label": "58.3k",
+      "likes": 4799,
+      "reposts": 1270,
+      "replies": 181,
+      "quotes": 9,
+      "bookmarks": 28,
+      "url": "https://x.com/RicardoBSalinas/status/2138716293696229660",
+      "status_url": "https://x.com/RicardoBSalinas/status/2138716293696229660",
+      "created_at": "2026-12-31T19:17:54.000Z",
+      "posted_at": "2026-12-31T19:17:54.000Z",
+      "created_local": "31 dic 13:17 CDMX",
+      "media": [],
+      "ref_types": [
+        "quoted"
+      ],
+      "star": true,
+      "highlight": true,
+      "self_quote": false
+    },
+    {
+      "id": "2138757975304995109",
+      "handle": "@LillyTellez",
+      "display_name": "Lilly Téllez",
+      "name": "Lilly Téllez",
+      "followers": 1130862,
+      "text": "https://t.co/2JdIBDbFpN",
+      "original_en": "https://t.co/2JdIBDbFpN",
+      "views": 32578,
+      "views_label": "32.6k",
+      "likes": 3016,
+      "reposts": 508,
+      "replies": 672,
+      "quotes": 23,
+      "bookmarks": 16,
+      "url": "https://x.com/LillyTellez/status/2138757975304995109",
+      "status_url": "https://x.com/LillyTellez/status/2138757975304995109",
+      "created_at": "2026-12-31T22:03:32.000Z",
+      "posted_at": "2026-12-31T22:03:32.000Z",
+      "created_local": "31 dic 16:03 CDMX",
+      "media": [
+        {
+          "type": "photo"
+        }
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "self_quote": false
+    },
+    {
+      "id": "2138765082247249943",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2237936,
+      "text": "🥲 https://t.co/23gCXcjQsJ",
+      "original_en": "🥲 https://t.co/23gCXcjQsJ",
+      "views": 28277,
+      "views_label": "28.3k",
+      "likes": 249,
+      "reposts": 40,
+      "replies": 30,
+      "quotes": 0,
+      "bookmarks": 1,
+      "url": "https://x.com/RicardoBSalinas/status/2138765082247249943",
+      "status_url": "https://x.com/RicardoBSalinas/status/2138765082247249943",
+      "created_at": "2026-12-31T22:31:46.000Z",
+      "posted_at": "2026-12-31T22:31:46.000Z",
+      "created_local": "31 dic 16:31 CDMX",
+      "media": [],
+      "ref_types": [
+        "quoted"
+      ],
+      "star": true,
+      "highlight": true,
+      "self_quote": false
+    },
+    {
+      "id": "2138828052750610870",
+      "handle": "@RicardoBSalinas",
+      "display_name": "Don Ricardo Salinas Pliego",
+      "name": "Don Ricardo Salinas Pliego",
+      "followers": 2237936,
+      "text": "Mis queridos sobrinos, antes de cerrar el año quiero compartirles una pieza clave de @ColeccionesRSP: Suma de Geographía, escrita por Martín Fernández de Enciso en 1519.\n\nTras explorar el Darién, Enciso reunió por primera vez en español los conocimientos hidrográficos de su época en un manual práctico para navegantes del Nuevo Mundo, con descripciones de costas, ríos, cálculos de latitudes y longitudes, y un resumen del mundo conocido en el siglo XVI. Algunas ediciones suman el diario de viaje de Ludovico de Varthema (1502–1508), con un mapa de La Meca.\n\nEste libro recuerda algo básico: para avanzar en aguas desconocidas se necesita un mapa real, observación y decisión. No se navega dejando el timón en manos de otros.\n\nPara este 2027 les deseo salud, éxito y carácter para actuar. Dejemos de ser simples espectadores de lo que el régimen hace con nosotros y con nuestro destino; el futuro se construye trabajando y defendiendo nuestras libertades todos los días.\n\nLes mando un fuerte abrazo y mis mejores deseos para el año nuevo. A darle con todo.\n\nExplora más en nuestra biblioteca digital: https://t.co/BnOwsroYC3",
+      "original_en": "Mis queridos sobrinos, antes de cerrar el año quiero compartirles una pieza clave de @ColeccionesRSP: Suma de Geographía, escrita por Martín Fernández de Enciso en 1519.\n\nTras explorar el Darién, Enciso reunió por primera vez en español los conocimientos hidrográficos de su época en un manual práctico para navegantes del Nuevo Mundo, con descripciones de costas, ríos, cálculos de latitudes y longitudes, y un resumen del mundo conocido en el siglo XVI. Algunas ediciones suman el diario de viaje de Ludovico de Varthema (1502–1508), con un mapa de La Meca.\n\nEste libro recuerda algo básico: para avanzar en aguas desconocidas se necesita un mapa real, observación y decisión. No se navega dejando el timón en manos de otros.\n\nPara este 2027 les deseo salud, éxito y carácter para actuar. Dejemos de ser simples espectadores de lo que el régimen hace con nosotros y con nuestro destino; el futuro se construye trabajando y defendiendo nuestras libertades todos los días.\n\nLes mando un fuerte abrazo y mis mejores deseos para el año nuevo. A darle con todo.\n\nExplora más en nuestra biblioteca digital: https://t.co/BnOwsroYC3",
+      "views": 21913,
+      "views_label": "21.9k",
+      "likes": 537,
+      "reposts": 81,
+      "replies": 34,
+      "quotes": 3,
+      "bookmarks": 14,
+      "url": "https://x.com/RicardoBSalinas/status/2138828052750610870",
+      "status_url": "https://x.com/RicardoBSalinas/status/2138828052750610870",
+      "created_at": "2027-01-01T02:41:59.000Z",
+      "posted_at": "2027-01-01T02:41:59.000Z",
+      "created_local": "31 dic 20:41 CDMX",
+      "media": [
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        }
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "self_quote": false
+    },
+    {
+      "id": "2138809847265345994",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 445563,
+      "text": "2026, gracias por muchos buenos momentos 🙏🏼🙏🏼🙏🏼 https://t.co/S6uoRCkZ1T",
+      "original_en": "2026, gracias por muchos buenos momentos 🙏🏼🙏🏼🙏🏼 https://t.co/S6uoRCkZ1T",
+      "views": 21289,
+      "views_label": "21.3k",
+      "likes": 221,
+      "reposts": 13,
+      "replies": 271,
+      "quotes": 9,
+      "bookmarks": 12,
+      "url": "https://x.com/samuel_garcias/status/2138809847265345994",
+      "status_url": "https://x.com/samuel_garcias/status/2138809847265345994",
+      "created_at": "2027-01-01T01:29:39.000Z",
+      "posted_at": "2027-01-01T01:29:39.000Z",
+      "created_local": "31 dic 19:29 CDMX",
+      "media": [
+        {
+          "type": "video"
+        }
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "self_quote": false
+    },
+    {
       "id": "2138701468177756195",
       "handle": "@JorgeRoHe",
       "display_name": "Jorge Romero Herrera",
       "name": "Jorge Romero Herrera",
       "followers": 106144,
-      "text": "Termina un año de grandes retos para México, pero también de convicciones y esperanza.\n\nSigamos defendiendo nuestra democracia, nuestras instituciones, la libertad y el derecho de las familias a vivir en un país mejor.\n\nEl futuro de México se construye con valentía, unidad y https://t.co/8KBvZ5FOoy",
-      "original_en": "Termina un año de grandes retos para México, pero también de convicciones y esperanza.\n\nSigamos defendiendo nuestra democracia, nuestras instituciones, la libertad y el derecho de las familias a vivir en un país mejor.\n\nEl futuro de México se construye con valentía, unidad y https://t.co/8KBvZ5FOoy",
-      "views": 17100,
-      "views_label": "17.1k",
-      "likes": 256,
-      "reposts": 116,
-      "replies": 41,
-      "quotes": 0,
+      "text": "Termina un año de grandes retos para México, pero también de convicciones y esperanza.\n\nSigamos defendiendo nuestra democracia, nuestras instituciones, la libertad y el derecho de las familias a vivir en un país mejor.\n\nEl futuro de México se construye con valentía, unidad y compromiso.\n\n¡Feliz Año Nuevo 2027!",
+      "original_en": "Termina un año de grandes retos para México, pero también de convicciones y esperanza.\n\nSigamos defendiendo nuestra democracia, nuestras instituciones, la libertad y el derecho de las familias a vivir en un país mejor.\n\nEl futuro de México se construye con valentía, unidad y compromiso.\n\n¡Feliz Año Nuevo 2027!",
+      "views": 17841,
+      "views_label": "17.8k",
+      "likes": 300,
+      "reposts": 133,
+      "replies": 52,
+      "quotes": 1,
       "bookmarks": 0,
       "url": "https://x.com/JorgeRoHe/status/2138701468177756195",
       "status_url": "https://x.com/JorgeRoHe/status/2138701468177756195",
@@ -634,31 +887,75 @@
       "self_quote": false
     },
     {
-      "id": "2138765082247249943",
-      "handle": "@RicardoBSalinas",
-      "display_name": "Don Ricardo Salinas Pliego",
-      "name": "Don Ricardo Salinas Pliego",
-      "followers": 2237942,
-      "text": "🥲 https://t.co/23gCXcjQsJ",
-      "original_en": "🥲 https://t.co/23gCXcjQsJ",
-      "views": 9478,
-      "views_label": "9.5k",
-      "likes": 100,
-      "reposts": 11,
-      "replies": 9,
-      "quotes": 0,
-      "bookmarks": 0,
-      "url": "https://x.com/RicardoBSalinas/status/2138765082247249943",
-      "status_url": "https://x.com/RicardoBSalinas/status/2138765082247249943",
-      "created_at": "2026-12-31T22:31:46.000Z",
-      "posted_at": "2026-12-31T22:31:46.000Z",
-      "created_local": "31 dic 16:31 CDMX",
-      "media": [],
-      "ref_types": [
-        "quoted"
+      "id": "2138828501734052315",
+      "handle": "@alitomorenoc",
+      "display_name": "Alejandro Moreno",
+      "name": "Alejandro Moreno",
+      "followers": 251587,
+      "text": "Deseo de todo corazón que este 2027 esté lleno de salud, amor, alegría y muchas bendiciones para todas las familias mexicanas. Que en cada hogar haya paz, que se cumplan sus sueños y que nunca falten los motivos para sonreír y disfrutar junto a sus seres queridos.\n\nRecibamos este nuevo año con mucha fe, esperanza y todas las ganas de salir adelante. Sigamos trabajando juntos por un México mejor, lleno de oportunidades para nuestras familias. En nombre de mi esposa Christelle, de mis hijos y en el mío propio, les mando un fuerte abrazo con todo nuestro cariño y nuestros mejores deseos. ¡Feliz Año Nuevo! 🎉🇲🇽",
+      "original_en": "Deseo de todo corazón que este 2027 esté lleno de salud, amor, alegría y muchas bendiciones para todas las familias mexicanas. Que en cada hogar haya paz, que se cumplan sus sueños y que nunca falten los motivos para sonreír y disfrutar junto a sus seres queridos.\n\nRecibamos este nuevo año con mucha fe, esperanza y todas las ganas de salir adelante. Sigamos trabajando juntos por un México mejor, lleno de oportunidades para nuestras familias. En nombre de mi esposa Christelle, de mis hijos y en el mío propio, les mando un fuerte abrazo con todo nuestro cariño y nuestros mejores deseos. ¡Feliz Año Nuevo! 🎉🇲🇽",
+      "views": 14762,
+      "views_label": "14.8k",
+      "likes": 670,
+      "reposts": 123,
+      "replies": 254,
+      "quotes": 4,
+      "bookmarks": 6,
+      "url": "https://x.com/alitomorenoc/status/2138828501734052315",
+      "status_url": "https://x.com/alitomorenoc/status/2138828501734052315",
+      "created_at": "2027-01-01T02:43:46.000Z",
+      "posted_at": "2027-01-01T02:43:46.000Z",
+      "created_local": "31 dic 20:43 CDMX",
+      "media": [
+        {
+          "type": "photo"
+        }
       ],
-      "star": false,
-      "highlight": false,
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
+      "self_quote": false
+    },
+    {
+      "id": "2138772213532893486",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 445563,
+      "text": "Último día del mejor año que Nuevo León ha tenido en términos de seguridad en los últimos treinta años. Tasa de homicidios completamente a la baja. La NUEVA Fuerza Civil y todos los niveles de gobierno seguiremos trabajando IMPARABLES para que este 2027 sea todavía mejor.\n\nNO BAJAREMOS LA GUARDIA por un Nuevo León más seguro y en paz.",
+      "original_en": "Último día del mejor año que Nuevo León ha tenido en términos de seguridad en los últimos treinta años. Tasa de homicidios completamente a la baja. La NUEVA Fuerza Civil y todos los niveles de gobierno seguiremos trabajando IMPARABLES para que este 2027 sea todavía mejor.\n\nNO BAJAREMOS LA GUARDIA por un Nuevo León más seguro y en paz.",
+      "views": 11557,
+      "views_label": "11.6k",
+      "likes": 84,
+      "reposts": 8,
+      "replies": 144,
+      "quotes": 4,
+      "bookmarks": 2,
+      "url": "https://x.com/samuel_garcias/status/2138772213532893486",
+      "status_url": "https://x.com/samuel_garcias/status/2138772213532893486",
+      "created_at": "2026-12-31T23:00:06.000Z",
+      "posted_at": "2026-12-31T23:00:06.000Z",
+      "created_local": "31 dic 17:00 CDMX",
+      "media": [
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        }
+      ],
+      "ref_types": [],
+      "star": true,
+      "highlight": true,
       "self_quote": false
     },
     {
@@ -666,14 +963,14 @@
       "handle": "@samuel_garcias",
       "display_name": "Samuel García",
       "name": "Samuel García",
-      "followers": 445571,
+      "followers": 445563,
       "text": "Este 2026 CUMPLIMOS trabajando por un nuevo Nuevo León y este 2027 seguiremos IMPARABLES para que sea aún mejor. ¡Ánimo! https://t.co/yQw7FjAWSx",
       "original_en": "Este 2026 CUMPLIMOS trabajando por un nuevo Nuevo León y este 2027 seguiremos IMPARABLES para que sea aún mejor. ¡Ánimo! https://t.co/yQw7FjAWSx",
-      "views": 9049,
-      "views_label": "9.0k",
-      "likes": 48,
-      "reposts": 4,
-      "replies": 94,
+      "views": 11374,
+      "views_label": "11.4k",
+      "likes": 67,
+      "reposts": 5,
+      "replies": 103,
       "quotes": 4,
       "bookmarks": 1,
       "url": "https://x.com/samuel_garcias/status/2138653605561516368",
@@ -687,38 +984,8 @@
         }
       ],
       "ref_types": [],
-      "star": false,
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "id": "2138757975304995109",
-      "handle": "@LillyTellez",
-      "display_name": "Lilly Téllez",
-      "name": "Lilly Téllez",
-      "followers": 1130828,
-      "text": "https://t.co/2JdIBDbFpN",
-      "original_en": "https://t.co/2JdIBDbFpN",
-      "views": 5437,
-      "views_label": "5.4k",
-      "likes": 473,
-      "reposts": 55,
-      "replies": 82,
-      "quotes": 3,
-      "bookmarks": 3,
-      "url": "https://x.com/LillyTellez/status/2138757975304995109",
-      "status_url": "https://x.com/LillyTellez/status/2138757975304995109",
-      "created_at": "2026-12-31T22:03:32.000Z",
-      "posted_at": "2026-12-31T22:03:32.000Z",
-      "created_local": "31 dic 16:03 CDMX",
-      "media": [
-        {
-          "type": "photo"
-        }
-      ],
-      "ref_types": [],
-      "star": false,
-      "highlight": false,
+      "star": true,
+      "highlight": true,
       "self_quote": false
     },
     {
@@ -726,16 +993,16 @@
       "handle": "@m_ebrard",
       "display_name": "Marcelo Ebrard C.",
       "name": "Marcelo Ebrard C.",
-      "followers": 2708576,
+      "followers": 2708541,
       "text": "Feliz año nuevo !!! https://t.co/OxePoEhKCa",
       "original_en": "Feliz año nuevo !!! https://t.co/OxePoEhKCa",
-      "views": 5393,
-      "views_label": "5.4k",
-      "likes": 86,
-      "reposts": 21,
-      "replies": 18,
-      "quotes": 1,
-      "bookmarks": 0,
+      "views": 8079,
+      "views_label": "8.1k",
+      "likes": 182,
+      "reposts": 51,
+      "replies": 27,
+      "quotes": 4,
+      "bookmarks": 1,
       "url": "https://x.com/m_ebrard/status/2138720640068919797",
       "status_url": "https://x.com/m_ebrard/status/2138720640068919797",
       "created_at": "2026-12-31T19:35:10.000Z",
@@ -750,6 +1017,39 @@
       "star": false,
       "highlight": false,
       "self_quote": false
+    },
+    {
+      "id": "2138833531425915359",
+      "handle": "@samuel_garcias",
+      "display_name": "Samuel García",
+      "name": "Samuel García",
+      "followers": 445563,
+      "text": "Último atardecer del año desde el Puente La Virgen. ¡Feliz año nuevo, Nuevo León! 🎉🦁👊🏻 https://t.co/XVi9CNM3WT",
+      "original_en": "Último atardecer del año desde el Puente La Virgen. ¡Feliz año nuevo, Nuevo León! 🎉🦁👊🏻 https://t.co/XVi9CNM3WT",
+      "views": 7555,
+      "views_label": "7.6k",
+      "likes": 169,
+      "reposts": 7,
+      "replies": 37,
+      "quotes": 0,
+      "bookmarks": 2,
+      "url": "https://x.com/samuel_garcias/status/2138833531425915359",
+      "status_url": "https://x.com/samuel_garcias/status/2138833531425915359",
+      "created_at": "2027-01-01T03:03:46.000Z",
+      "posted_at": "2027-01-01T03:03:46.000Z",
+      "created_local": "31 dic 21:03 CDMX",
+      "media": [
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        }
+      ],
+      "ref_types": [],
+      "star": false,
+      "highlight": false,
+      "self_quote": false
     }
   ],
   "outsiders": [],
@@ -757,68 +1057,68 @@
   "day_roster": [
     {
       "rank": 1,
+      "handle": "@RicardoBSalinas",
+      "name": "Don Ricardo Salinas Pliego",
+      "hits": 5,
+      "stars": 5,
+      "total_views": 966076,
+      "best_views": 791520,
+      "best_url": "https://x.com/RicardoBSalinas/status/2138743671940129264",
+      "is_you": true
+    },
+    {
+      "rank": 2,
       "handle": "@Claudiashein",
       "name": "Claudia Sheinbaum Pardo",
       "hits": 1,
       "stars": 1,
-      "total_views": 428059,
-      "best_views": 428059,
+      "total_views": 838500,
+      "best_views": 838500,
       "best_url": "https://x.com/Claudiashein/status/2138696895807549507",
       "is_you": false
-    },
-    {
-      "rank": 2,
-      "handle": "@RicardoBSalinas",
-      "name": "Don Ricardo Salinas Pliego",
-      "hits": 5,
-      "stars": 4,
-      "total_views": 325941,
-      "best_views": 160439,
-      "best_url": "https://x.com/RicardoBSalinas/status/2138743671940129264",
-      "is_you": true
     },
     {
       "rank": 3,
       "handle": "@alitomorenoc",
       "name": "Alejandro Moreno",
-      "hits": 1,
-      "stars": 1,
-      "total_views": 27595,
-      "best_views": 27595,
+      "hits": 2,
+      "stars": 2,
+      "total_views": 111982,
+      "best_views": 97220,
       "best_url": "https://x.com/alitomorenoc/status/2138720747786825803",
       "is_you": false
     },
     {
       "rank": 4,
-      "handle": "@JorgeRoHe",
-      "name": "Jorge Romero Herrera",
-      "hits": 1,
-      "stars": 1,
-      "total_views": 17100,
-      "best_views": 17100,
-      "best_url": "https://x.com/JorgeRoHe/status/2138701468177756195",
+      "handle": "@samuel_garcias",
+      "name": "Samuel García",
+      "hits": 4,
+      "stars": 3,
+      "total_views": 51775,
+      "best_views": 21289,
+      "best_url": "https://x.com/samuel_garcias/status/2138809847265345994",
       "is_you": false
     },
     {
       "rank": 5,
-      "handle": "@samuel_garcias",
-      "name": "Samuel García",
+      "handle": "@LillyTellez",
+      "name": "Lilly Téllez",
       "hits": 1,
-      "stars": 0,
-      "total_views": 9049,
-      "best_views": 9049,
-      "best_url": "https://x.com/samuel_garcias/status/2138653605561516368",
+      "stars": 1,
+      "total_views": 32578,
+      "best_views": 32578,
+      "best_url": "https://x.com/LillyTellez/status/2138757975304995109",
       "is_you": false
     },
     {
       "rank": 6,
-      "handle": "@LillyTellez",
-      "name": "Lilly Téllez",
+      "handle": "@JorgeRoHe",
+      "name": "Jorge Romero Herrera",
       "hits": 1,
-      "stars": 0,
-      "total_views": 5437,
-      "best_views": 5437,
-      "best_url": "https://x.com/LillyTellez/status/2138757975304995109",
+      "stars": 1,
+      "total_views": 17841,
+      "best_views": 17841,
+      "best_url": "https://x.com/JorgeRoHe/status/2138701468177756195",
       "is_you": false
     },
     {
@@ -827,24 +1127,24 @@
       "name": "Marcelo Ebrard C.",
       "hits": 1,
       "stars": 0,
-      "total_views": 5393,
-      "best_views": 5393,
+      "total_views": 8079,
+      "best_views": 8079,
       "best_url": "https://x.com/m_ebrard/status/2138720640068919797",
       "is_you": false
     }
   ],
   "you_rank": {
     "handle": "@RicardoBSalinas",
-    "rank": 2,
+    "rank": 1,
     "of": 7,
-    "rank_among_watchlist": 2,
+    "rank_among_watchlist": 1,
     "total_accounts": 7,
     "hits": 5,
     "posts": 5,
-    "total_views": 325941,
-    "total": 325941,
-    "best_views": 160439,
-    "best": 160439,
+    "total_views": 966076,
+    "total": 966076,
+    "best_views": 791520,
+    "best": 791520,
     "best_url": "https://x.com/RicardoBSalinas/status/2138743671940129264",
     "vs_5k": "done",
     "vs_10k": "done"
@@ -852,12 +1152,12 @@
   "no_hits": false,
   "previous_day": {
     "date": "2026-12-31",
-    "run_label": "31 dic 06:00 CDMX",
+    "run_label": "31 dic 17:00 CDMX",
     "hits_count": 11,
-    "total_views": 519182,
-    "you_total_views": 234111,
-    "you_rank": 1,
-    "you_of": 5
+    "total_views": 818574,
+    "you_total_views": 325941,
+    "you_rank": 2,
+    "you_of": 7
   },
   "trend_input_only_posts": [],
   "trend_input_only": [],
@@ -865,161 +1165,136 @@
     {
       "rank": 1,
       "handle": "@Claudiashein",
-      "views": 428059,
+      "views": 838500,
       "url": "https://x.com/Claudiashein/status/2138696895807549507",
-      "draft_en": "Se va un año y llega otra oportunidad. El 2027 no se regala: se trabaja, se ahorra y se construye con libertad. Que cada peso que ganes sea tuyo y cada meta la cumplas tú. ¡Feliz Año Nuevo, México! 🇲🇽 ¿Cuál es tu meta para este año?",
+      "draft_en": "¡Feliz 2027, México! Que este año te encuentre chambeando con ganas, aprendiendo algo nuevo y tomando las riendas de tu vida. La libertad se construye todos los días con trabajo. ¿Qué vas a empezar hoy? 🇲🇽",
       "draft_keywords": [
-        "Año Nuevo",
         "2027",
-        "trabajo",
+        "Año Nuevo",
         "libertad",
+        "trabajo",
         "México"
       ],
-      "video_tip": "Video vertical de 15 s, mensaje cálido a cámara (con familia o mascota de fondo), subtítulos grandes y cierre en pantalla «2027: tu año»."
+      "video_tip": "Video vertical de 15 s con un saludo cálido a cámara, en familia o con una mascota de fondo; subtítulos grandes y cerrar con la pregunta «¿Qué vas a empezar hoy?»."
     },
     {
       "rank": 2,
       "handle": "@RicardoBSalinas",
-      "views": 160439,
+      "views": 791520,
       "url": "https://x.com/RicardoBSalinas/status/2138743671940129264",
-      "draft_en": "Antes cazábamos mamuts; hoy nos quejamos del wifi. 😂 El ser humano siempre ha salido adelante enfrentando retos. El 2027 trae los suyos: a enfrentarlos con trabajo, ingenio y buen humor. ¿Cuál es tu mamut para este año?",
+      "draft_en": "Antes había que arriesgarse para salir a cazar; hoy hay que arriesgarse para emprender. El miedo no se quita esperando, se quita dando el primer paso. ¿Qué negocio o proyecto te lanzas a construir en 2027?",
       "draft_keywords": [
-        "humor",
-        "retos",
-        "trabajo",
         "emprender",
+        "negocios",
+        "riesgo",
+        "valentía",
         "2027"
       ],
-      "video_tip": "Clip de 10-12 s con humor: dibujo de mamut y corte a alguien frente a la compu; texto en pantalla «¿Cuál es tu mamut?» y remate con risa."
+      "video_tip": "Video vertical de 15–20 s: abrir de inmediato con la frase «antes había que arriesgarse para salir a cazar», tono humorístico, cortes rápidos y subtítulos; cerrar pidiendo comentarios."
     },
     {
       "rank": 3,
       "handle": "@RicardoBSalinas",
-      "views": 29499,
-      "url": "https://x.com/RicardoBSalinas/status/2138716293696229660",
-      "draft_en": "Este 2027 se va a poner interesante. Los cambios no llegan solos: llegan cuando la gente libre decide participar, emprender y alzar la voz. Ningún país sale adelante con miedo. Nos vemos en la cancha. 💪🇲🇽 ¿Estás listo?",
+      "views": 66081,
+      "url": "https://x.com/RicardoBSalinas/status/2138793294926930142",
+      "draft_en": "Este 2027, lidera con el ejemplo. Define una meta clara para tu negocio, empieza por cumplir tú lo que le pides a tu equipo y reconoce cada esfuerzo. Nadie se hace libre esperando permiso. ¿Cuál es tu primera meta?",
       "draft_keywords": [
-        "2027",
+        "liderazgo",
+        "negocios",
         "libertad",
-        "democracia",
-        "emprender",
-        "liderazgo"
+        "metas",
+        "2027"
       ],
-      "video_tip": "Video a cámara de 20 s con energía, plano medio caminando; subtítulos grandes y cierre con la palabra LIBERTAD en pantalla."
+      "video_tip": "Video vertical de 20–30 s caminando en un área de trabajo, con tres rótulos en pantalla («Define tu meta», «Da el ejemplo», «Reconoce a tu equipo») y cerrar con la pregunta."
     }
   ],
   "last24h": {
-    "window": "30 dic 16:54 a 31 dic 16:54 CDMX",
-    "originals": 14,
-    "hits_5k": 11,
-    "stars_10k": 7,
-    "total_views": 818574
+    "window": "31 dic 05:50 a 1 ene 05:50 CDMX",
+    "originals": 20,
+    "hits_5k": 15,
+    "stars_10k": 13,
+    "total_views": 2026831
   },
-  "virals_narrative": "Ventana 30 dic 16:54 a 31 dic 16:54 CDMX: 11 publicaciones ≥5,000 vistas (7★) de 14 originales, 818,574 vistas. Víspera de Año Nuevo con poco volumen; el saludo de @Claudiashein dominó y @RicardoBSalinas fue 2.º con 5 publicaciones (325,941 vistas).",
+  "virals_narrative": "Ventana 31 dic 05:50 a 1 ene 05:50 CDMX: 15 publicaciones ≥5,000 vistas (13★) de 20 originales, 2,026,831 vistas. @RicardoBSalinas fue 1.º con 5 publicaciones (966,076 vistas); su cita «Antes cazábamos mamuts y peleábamos contra tigres!!!» fue lo más visto de su cuenta.",
   "patterns": [
-    "Año Nuevo cálido y cercano (428.1k★): el video de @Claudiashein con el perrito Rollo fue por mucho lo más visto; emoción + mascota + video corto.",
-    "Humor y nostalgia (160.4k★): la cita de Ricardo «Antes cazábamos mamuts y peleábamos contra tigres!!!» fue su mejor publicación del día.",
-    "Frases contundentes contra la corrupción (63.9k★, 62.7k★, 29.5k★): citas cortas en mayúsculas de Ricardo y el llamado «ahora a dar la batalla» rumbo a 2027.",
-    "Felicitaciones con video (17.1k★, 9.0k, 5.4k): @JorgeRoHe (democracia y libertad), @samuel_garcias y @m_ebrard cerraron el año con video.",
-    "Seguridad e internacional (27.6k★): @alitomorenoc sobre el Escudo de las Américas generó muchas respuestas (592)."
+    "Video cálido de Año Nuevo: el saludo de @Claudiashein con el perrito Rollo fue el post más visto (838.5k★); emoción, cercanía y un mensaje positivo y breve.",
+    "Reacción breve con humor o nostalgia: la cita de Ricardo «Antes cazábamos mamuts y peleábamos contra tigres!!!» llegó a 791.5k★, el 81.9% de las vistas de su cuenta.",
+    "Postura contundente en una frase: el «México debe formar parte del Escudo de las Américas» de @alitomorenoc sumó 97.2k★.",
+    "Cercanía con preguntas a la audiencia: el video de Ricardo para sus «sobrinos», que cierra preguntando por sus deseos, obtuvo 66.1k★ y fue difundido por @LillyTellez.",
+    "Las felicitaciones genéricas y los balances rinden menos: los tres balances o despedidas de @MaruCampos_G quedaron bajo 5,000 vistas, y la larga publicación de Ricardo sobre su colección de libros fue la menos vista de su cuenta (21.9k★)."
   ],
-  "narrative_synthesis": "Funcionan el mensaje cálido de Año Nuevo en video, el humor breve y la frase contundente. Para verse presidencial: arrancar 2027 con optimismo sobre trabajo, libertad y participación, sin nombres ni insultos, cerrando con una pregunta.",
+  "narrative_synthesis": "Para arrancar 2027 funcionan el video cálido y cercano, la reacción breve con humor y la frase contundente. Para Ricardo: mensajes positivos sobre trabajo, emprendimiento, libertad y liderazgo, sin nombres, cerrando con una pregunta.",
   "trend_keywords": [
-    "Año Nuevo",
     "2027",
-    "felicitaciones",
-    "humor",
-    "corrupción",
+    "Año Nuevo",
+    "México",
     "libertad",
+    "trabajo",
+    "seguridad",
+    "familia",
     "democracia",
     "Escudo de las Américas",
-    "seguridad",
-    "trabajo"
+    "emprender"
   ],
   "trend_radar": {
-    "date": "2026-12-31",
-    "title": "Radar de tendencias — 31 dic 2026 (17:00 CDMX)",
-    "window": "30 dic 16:54 a 31 dic 16:54 CDMX",
-    "corpus": "14 originales de lista a vigilar",
-    "summary": "Víspera de Año Nuevo: dominaron los saludos en video; Ricardo combinó humor y frases contra la corrupción, y la oposición publicó poco.",
+    "date": "2027-01-01",
+    "title": "Radar de tendencias — 1 ene 2027 (06:00 CDMX)",
+    "window": "31 dic 05:50 a 1 ene 05:50 CDMX",
+    "corpus": "20 originales de lista a vigilar",
+    "summary": "Año Nuevo: Ricardo lideró el alcance acumulado y Sheinbaum tuvo el post individual más visto; Alito abrió la discusión sobre el Escudo de las Américas.",
     "topics": [
       {
-        "topic": "Año Nuevo y felicitaciones",
-        "views": 459601,
-        "note": "@Claudiashein con Rollo (428.1k★), @JorgeRoHe (17.1k★), @samuel_garcias (9.0k), @m_ebrard (5.4k)."
+        "topic": "Saludos y deseos de Año Nuevo",
+        "views": 985481,
+        "note": "@Claudiashein con Rollo (838.5k★); @RicardoBSalinas, sus deseos para 2027 (66.1k★); saludos de @samuel_garcias, @JorgeRoHe, @alitomorenoc y @m_ebrard."
       },
       {
-        "topic": "Humor / reacción breve",
-        "views": 169917,
-        "note": "@RicardoBSalinas: «Antes cazábamos mamuts…» (160.4k★) y «🥲» (9.5k)."
+        "topic": "Humor y reacciones breves",
+        "views": 819797,
+        "note": "@RicardoBSalinas: «Antes cazábamos mamuts…» (791.5k★) y «🥲» (28.3k★)."
+      },
+      {
+        "topic": "Seguridad y Escudo de las Américas",
+        "views": 108777,
+        "note": "@alitomorenoc pide entrar al Escudo de las Américas (97.2k★); @samuel_garcias presume la seguridad en Nuevo León (11.6k★)."
       },
       {
         "topic": "Críticas a la corrupción",
-        "views": 156024,
-        "note": "@RicardoBSalinas: «Enfermos de Poder…» (63.9k★), «EXPLOTACIÓN DE ESCLAVOS» (62.7k★), «ahora a dar la batalla» (29.5k★)."
+        "views": 58285,
+        "note": "@RicardoBSalinas llama a dar la batalla contra los corruptos en 2027 (58.3k★)."
       },
       {
-        "topic": "Seguridad e internacional",
-        "views": 27595,
-        "note": "@alitomorenoc: Escudo de las Américas (27.6k★)."
+        "topic": "Imagen sin texto",
+        "views": 32578,
+        "note": "@LillyTellez publicó una imagen sin texto (32.6k★)."
       },
       {
-        "topic": "Oposición",
-        "views": 5437,
-        "note": "@LillyTellez imagen (5.4k)."
+        "topic": "Cultura y libertad",
+        "views": 21913,
+        "note": "@RicardoBSalinas compartió un libro de 1519 de su colección y habló de libertad y trabajo (21.9k★)."
       }
     ]
   },
   "leaderboards": {
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "tracking_start": "2026-10-26",
     "days_included": [
-      "2026-12-25",
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ],
     "month_days_included": [
-      "2026-12-01",
-      "2026-12-02",
-      "2026-12-03",
-      "2026-12-04",
-      "2026-12-05",
-      "2026-12-06",
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-14",
-      "2026-12-15",
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18",
-      "2026-12-19",
-      "2026-12-20",
-      "2026-12-21",
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-24",
-      "2026-12-25",
-      "2026-12-26",
-      "2026-12-27",
-      "2026-12-28",
-      "2026-12-29",
-      "2026-12-30",
-      "2026-12-31"
+      "2027-01-01"
     ],
     "week": {
       "label": "Semana",
       "range": [
-        "2026-12-25",
-        "2026-12-31"
+        "2026-12-26",
+        "2027-01-01"
       ],
       "entries": [
         {
@@ -1027,7 +1302,7 @@
           "name": "Claudia Sheinbaum Pardo",
           "hits": 11,
           "days": 6,
-          "views": 8522301,
+          "views": 8817210,
           "best": 3164638,
           "best_url": "https://x.com/Claudiashein/status/2137337289952956908"
         },
@@ -1036,403 +1311,469 @@
           "name": "Ricardo B. Salinas",
           "hits": 37,
           "days": 7,
-          "views": 2323779,
-          "best": 204701,
-          "best_url": "https://x.com/RicardoBSalinas/status/2137345287324844402"
+          "views": 3056197,
+          "best": 791520,
+          "best_url": "https://x.com/RicardoBSalinas/status/2138743671940129264"
         },
         {
           "handle": "@alitomorenoc",
           "name": "Alejandro Moreno",
-          "hits": 6,
+          "hits": 7,
           "days": 5,
-          "views": 349660,
+          "views": 445193,
           "best": 180189,
           "best_url": "https://x.com/alitomorenoc/status/2137770297545666733"
+        },
+        {
+          "handle": "@samuel_garcias",
+          "name": "Samuel García",
+          "hits": 9,
+          "days": 6,
+          "views": 332624,
+          "best": 201808,
+          "best_url": "https://x.com/samuel_garcias/status/2136852752219119852"
         },
         {
           "handle": "@JorgeRoHe",
           "name": "Jorge Romero Herrera",
           "hits": 14,
           "days": 7,
-          "views": 293077,
+          "views": 294121,
           "best": 66121,
           "best_url": "https://x.com/JorgeRoHe/status/2137572179252236429"
         },
         {
-          "handle": "@samuel_garcias",
-          "name": "Samuel García",
-          "hits": 5,
-          "days": 5,
-          "views": 280849,
-          "best": 201808,
-          "best_url": "https://x.com/samuel_garcias/status/2136852752219119852"
-        },
-        {
           "handle": "@LillyTellez",
           "name": "Lilly Téllez",
-          "hits": 11,
-          "days": 6,
-          "views": 260731,
+          "hits": 12,
+          "days": 7,
+          "views": 293309,
           "best": 62126,
           "best_url": "https://x.com/LillyTellez/status/2137962621953528172"
+        },
+        {
+          "handle": "@MaruCampos_G",
+          "name": "Maru Campos",
+          "hits": 3,
+          "days": 1,
+          "views": 78714,
+          "best": 41213,
+          "best_url": "https://x.com/MaruCampos_G/status/2137798343740825719"
         },
         {
           "handle": "@m_ebrard",
           "name": "Marcelo Ebrard C.",
           "hits": 5,
           "days": 5,
-          "views": 99681,
+          "views": 73829,
           "best": 37130,
           "best_url": "https://x.com/m_ebrard/status/2137581647063089477"
-        },
-        {
-          "handle": "@MaruCampos_G",
-          "name": "Maru Campos",
-          "hits": 4,
-          "days": 2,
-          "views": 84168,
-          "best": 41213,
-          "best_url": "https://x.com/MaruCampos_G/status/2137798343740825719"
-        },
-        {
-          "handle": "@acostanaranjo",
-          "name": "Guadalupe Acosta Naranjo",
-          "hits": 1,
-          "days": 1,
-          "views": 5810,
-          "best": 5810,
-          "best_url": "https://x.com/acostanaranjo/status/2136259684961071179"
         }
       ]
     },
     "month": {
       "label": "Mes",
       "range": [
-        "2026-12-01",
-        "2026-12-31"
+        "2027-01-01",
+        "2027-01-01"
       ],
       "entries": [
         {
-          "handle": "@Claudiashein",
-          "name": "Claudia Sheinbaum Pardo",
-          "hits": 78,
-          "days": 30,
-          "views": 16047526,
-          "best": 3164638,
-          "best_url": "https://x.com/Claudiashein/status/2137337289952956908"
-        },
-        {
           "handle": "@ricardobsalinas",
           "name": "Ricardo B. Salinas",
-          "hits": 145,
-          "days": 30,
-          "views": 10486623,
-          "best": 401189,
-          "best_url": "https://x.com/RicardoBSalinas/status/2134804401264922968"
+          "hits": 5,
+          "days": 1,
+          "views": 966076,
+          "best": 791520,
+          "best_url": "https://x.com/RicardoBSalinas/status/2138743671940129264"
         },
         {
-          "handle": "@samuel_garcias",
-          "name": "Samuel García",
-          "hits": 63,
-          "days": 27,
-          "views": 5391370,
-          "best": 1440580,
-          "best_url": "https://x.com/samuel_garcias/status/2133369575672881662"
-        },
-        {
-          "handle": "@JorgeRoHe",
-          "name": "Jorge Romero Herrera",
-          "hits": 176,
-          "days": 31,
-          "views": 3336155,
-          "best": 66121,
-          "best_url": "https://x.com/JorgeRoHe/status/2137572179252236429"
+          "handle": "@Claudiashein",
+          "name": "Claudia Sheinbaum Pardo",
+          "hits": 1,
+          "days": 1,
+          "views": 838500,
+          "best": 838500,
+          "best_url": "https://x.com/Claudiashein/status/2138696895807549507"
         },
         {
           "handle": "@alitomorenoc",
           "name": "Alejandro Moreno",
-          "hits": 77,
-          "days": 25,
-          "views": 1571056,
-          "best": 180189,
-          "best_url": "https://x.com/alitomorenoc/status/2137770297545666733"
+          "hits": 2,
+          "days": 1,
+          "views": 111982,
+          "best": 97220,
+          "best_url": "https://x.com/alitomorenoc/status/2138720747786825803"
+        },
+        {
+          "handle": "@samuel_garcias",
+          "name": "Samuel García",
+          "hits": 4,
+          "days": 1,
+          "views": 51775,
+          "best": 21289,
+          "best_url": "https://x.com/samuel_garcias/status/2138809847265345994"
         },
         {
           "handle": "@LillyTellez",
           "name": "Lilly Téllez",
-          "hits": 45,
-          "days": 24,
-          "views": 1345375,
-          "best": 125252,
-          "best_url": "https://x.com/LillyTellez/status/2127562324282155434"
+          "hits": 1,
+          "days": 1,
+          "views": 32578,
+          "best": 32578,
+          "best_url": "https://x.com/LillyTellez/status/2138757975304995109"
+        },
+        {
+          "handle": "@JorgeRoHe",
+          "name": "Jorge Romero Herrera",
+          "hits": 1,
+          "days": 1,
+          "views": 17841,
+          "best": 17841,
+          "best_url": "https://x.com/JorgeRoHe/status/2138701468177756195"
         },
         {
           "handle": "@m_ebrard",
           "name": "Marcelo Ebrard C.",
-          "hits": 46,
-          "days": 23,
-          "views": 602689,
-          "best": 43387,
-          "best_url": "https://x.com/m_ebrard/status/2127774580546892124"
-        },
-        {
-          "handle": "@OHarfuch",
-          "name": "Omar H Garcia Harfuch",
-          "hits": 9,
-          "days": 5,
-          "views": 601016,
-          "best": 212654,
-          "best_url": "https://x.com/OHarfuch/status/2128479340732051472"
-        },
-        {
-          "handle": "@acostanaranjo",
-          "name": "Guadalupe Acosta Naranjo",
-          "hits": 9,
-          "days": 9,
-          "views": 132379,
-          "best": 43537,
-          "best_url": "https://x.com/acostanaranjo/status/2134306741286297938"
-        },
-        {
-          "handle": "@MaruCampos_G",
-          "name": "Maru Campos",
-          "hits": 8,
-          "days": 6,
-          "views": 127208,
-          "best": 41213,
-          "best_url": "https://x.com/MaruCampos_G/status/2137798343740825719"
+          "hits": 1,
+          "days": 1,
+          "views": 8079,
+          "best": 8079,
+          "best_url": "https://x.com/m_ebrard/status/2138720640068919797"
         }
       ]
     }
   },
   "imagen_rsp": {
-    "fecha": "2026-12-31 (17:00)",
+    "fecha": "2027-01-01 (06:00)",
     "parcial": false,
-    "ventana": "2026-12-30T22:54:00.000Z a 2026-12-31T22:54:00.000Z (30 dic 16:54 a 31 dic 16:54 CDMX)",
+    "ventana": "2026-12-31T11:50:00.000Z a 2027-01-01T11:50:00.000Z (31 dic 05:50 a 1 ene 05:50 CDMX)",
     "posts_propios": {
       "originales": 5,
-      "vistas": 325941,
-      "likes": 11247,
-      "reposts": 2068,
-      "respuestas": 531,
-      "citas": 33,
-      "guardados": 216,
+      "vistas": 966076,
+      "likes": 21529,
+      "reposts": 3289,
+      "respuestas": 1584,
+      "citas": 124,
+      "guardados": 883,
       "top": "https://x.com/RicardoBSalinas/status/2138743671940129264",
-      "nota": "5 originales, todas citas (una solo con emoji); sin respuestas ni reposts en el conteo. Lo más visto: «Antes cazábamos mamuts y peleábamos contra tigres!!!» (160.4k).",
-      "delta_vs_manana_06h": {
-        "vistas_prev": 234111,
-        "vistas_pct": 39.2,
-        "likes_prev": 15384,
-        "likes_pct": -26.9,
-        "reposts_prev": 3381,
-        "reposts_pct": -38.8,
-        "respuestas_prev": 419,
-        "respuestas_pct": 26.7
-      },
+      "nota": "5 originales (3 citas, 1 video y 1 publicación con fotos); todos superaron 10,000 vistas. Lo más visto: «Antes cazábamos mamuts y peleábamos contra tigres!!!» (791.5k).",
       "delta_vs_tarde_previa_17h": {
-        "vistas_prev": 234185,
-        "vistas_pct": 39.2,
-        "likes_prev": 16412,
-        "likes_pct": -31.5,
-        "reposts_prev": 3528,
-        "reposts_pct": -41.4,
-        "respuestas_prev": 599,
-        "respuestas_pct": -11.4
+        "vistas_prev": 325941,
+        "vistas_pct": 196.4,
+        "likes_prev": 11247,
+        "likes_pct": 91.4,
+        "reposts_prev": 2068,
+        "reposts_pct": 59,
+        "respuestas_prev": 531,
+        "respuestas_pct": 198.3
+      },
+      "delta_vs_manana_previa_06h": {
+        "vistas_prev": 234111,
+        "vistas_pct": 312.7,
+        "likes_prev": 15384,
+        "likes_pct": 39.9,
+        "reposts_prev": 3381,
+        "reposts_pct": -2.7,
+        "respuestas_prev": 419,
+        "respuestas_pct": 278
       },
       "posts": [
         {
           "id": "2138743671940129264",
           "url": "https://x.com/RicardoBSalinas/status/2138743671940129264",
-          "vistas": 160439,
-          "likes": 3269,
-          "reposts": 188,
-          "respuestas": 279,
+          "vistas": 791520,
+          "likes": 11020,
+          "reposts": 829,
+          "respuestas": 887,
           "creado": "31 dic 15:06 CDMX",
           "texto": "Antes cazábamos mamuts y peleábamos contra tigres!!! https://t.co/FJZCrG9LV8"
         },
         {
-          "id": "2138485323969753525",
-          "url": "https://x.com/RicardoBSalinas/status/2138485323969753525",
-          "vistas": 63854,
-          "likes": 3722,
-          "reposts": 803,
-          "respuestas": 79,
-          "creado": "30 dic 22:00 CDMX",
-          "texto": "Enfermos de Poder y Corruptos hasta el hueso, todos los MorenNARCOS. https://t.co/tDteSQkQ5E"
-        },
-        {
-          "id": "2138485585765405090",
-          "url": "https://x.com/RicardoBSalinas/status/2138485585765405090",
-          "vistas": 62671,
-          "likes": 2217,
-          "reposts": 586,
-          "respuestas": 55,
-          "creado": "30 dic 22:01 CDMX",
-          "texto": "EXPLOTACIÓN DE ESCLAVOS - SÓLO ESO. https://t.co/RPpOrfoMbu"
+          "id": "2138793294926930142",
+          "url": "https://x.com/RicardoBSalinas/status/2138793294926930142",
+          "vistas": 66081,
+          "likes": 4924,
+          "reposts": 1069,
+          "respuestas": 452,
+          "creado": "31 dic 18:23 CDMX",
+          "texto": "Mis queridos sobrinos, esta noche brinden con su familia, se lo ganaron chambeando. \n\nYa les conté mis 4 deseos para México en 2027: \n\nSeguridad para los ciudadanos de bien y no para los criminales, nada de abrazos.\n\nProsperidad para el que trabaja y no para los hijos corruptos y delincuentes como Andy López.\n\nSalud y medicinas para tu familia… que se acabe el desabasto de medicamentos que trajo Morena.\n\nEducación de verdad y no la que el desviado del piojo Arriaga quiso inculcarles con los #LibrosComunistas. \n\n¿Cuales son los suyos? ¡Feliz Año Nuevo!"
         },
         {
           "id": "2138716293696229660",
           "url": "https://x.com/RicardoBSalinas/status/2138716293696229660",
-          "vistas": 29499,
-          "likes": 1939,
-          "reposts": 480,
-          "respuestas": 109,
+          "vistas": 58285,
+          "likes": 4799,
+          "reposts": 1270,
+          "respuestas": 181,
           "creado": "31 dic 13:17 CDMX",
           "texto": "Bueno, ahora a dar la batalla!!! porque este 2027 se va a poner divertido y ahí vamos a estar todos nosotros para plantarle cara a los corruptos #NarcoPoliticos!!! https://t.co/KrChmgusUd"
         },
         {
           "id": "2138765082247249943",
           "url": "https://x.com/RicardoBSalinas/status/2138765082247249943",
-          "vistas": 9478,
-          "likes": 100,
-          "reposts": 11,
-          "respuestas": 9,
+          "vistas": 28277,
+          "likes": 249,
+          "reposts": 40,
+          "respuestas": 30,
           "creado": "31 dic 16:31 CDMX",
           "texto": "🥲 https://t.co/23gCXcjQsJ"
+        },
+        {
+          "id": "2138828052750610870",
+          "url": "https://x.com/RicardoBSalinas/status/2138828052750610870",
+          "vistas": 21913,
+          "likes": 537,
+          "reposts": 81,
+          "respuestas": 34,
+          "creado": "31 dic 20:41 CDMX",
+          "texto": "Mis queridos sobrinos, antes de cerrar el año quiero compartirles una pieza clave de @ColeccionesRSP: Suma de Geographía, escrita por Martín Fernández de Enciso en 1519.\n\nTras explorar el Darién, Enciso reunió por primera vez en español los conocimientos hidrográficos de su época en un manual práctico para navegantes del Nuevo Mundo, con descripciones de costas, ríos, cálculos de latitudes y longitudes, y un resumen del mundo conocido en el siglo XVI. Algunas ediciones suman el diario de viaje de Ludovico de Varthema (1502–1508), con un mapa de La Meca.\n\nEste libro recuerda algo básico: para avanzar en aguas desconocidas se necesita un mapa real, observación y decisión. No se navega dejando el timón en manos de otros.\n\nPara este 2027 les deseo salud, éxito y carácter para actuar. Dejemos de ser simples espectadores de lo que el régimen hace con nosotros y con nuestro destino; el futuro se construye trabajando y defendiendo nuestras libertades todos los días.\n\nLes mando un fuerte abrazo y mis mejores deseos para el año nuevo. A darle con todo.\n\nExplora más en nuestra biblioteca digital: https://t.co/BnOwsroYC3"
         }
       ]
     },
     "conversacion": {
-      "menciones_24h": 3453,
-      "menciones_24h_previas": 2894,
-      "cambio_pct": 19.3,
+      "menciones_24h": 4324,
+      "menciones_24h_previas": 2804,
+      "cambio_pct": 54.2,
+      "menciones_17h_prev": 3453,
+      "cambio_vs_17h_pct": 25.2,
       "menciones_06h_prev": 2811,
-      "cambio_vs_06h_pct": 22.8,
-      "nota_ventana_conteo": "Conteo X ((@RicardoBSalinas OR \"Salinas Pliego\" OR \"Ricardo Salinas\") -is:retweet): 3453 entre 30 dic 16:54 y 31 dic 16:54 CDMX vs 2894 en las 24 h previas.",
-      "muestra_analizada": 50,
+      "cambio_vs_06h_pct": 53.8,
+      "nota_ventana_conteo": "Conteo horario X ((@RicardoBSalinas OR \"Salinas Pliego\" OR \"Ricardo Salinas\") -is:retweet): 4324 entre 31 dic 05:50 a 1 ene 05:50 CDMX vs 2804 en las 24 h previas.",
+      "muestra_analizada": 70,
       "filtros": {
-        "bots_o_copypaste": 27,
-        "pro_morena": 3,
-        "ruido_no_verificadas_insultos": 12,
-        "repetidas": 0,
-        "validas": 8
+        "bots_o_copypaste": 18,
+        "pro_morena": 13,
+        "ruido_no_verificadas_insultos": 25,
+        "repetidas": 5,
+        "validas": 14
       },
       "tono_validas": {
         "favorable": 2,
-        "informativa": 4,
-        "critica": 2
+        "informativa": 5,
+        "critica": 7
       },
       "temas_principales": [
-        "Cuba: su postura sobre los derechos humanos de los cubanos siguió generando conversación a favor y en contra, incluido el choque de TV Azteca con la embajada de Cuba.",
-        "Humor y fin de año: su cita «Antes cazábamos mamuts…» fue lo más visto de su día (160.4k).",
-        "Llamado a 2027: «ahora a dar la batalla» contra la corrupción, con apoyos explícitos de simpatizantes.",
-        "Críticas puntuales: impuestos y uso de TV Azteca para sus intereses; el diputado Fernández Noroña lo cuestionó por los maestros (video en YouTube).",
-        "Descartado: campaña copy-paste sobre una supuesta «red» de La Derecha Diario (8 posts idénticos de una sola cuenta), acusaciones sin sustento e insultos (#PerritaDeTrump)."
+        "Posible candidatura presidencial y Universidad de la Libertad: la mención válida más vista, de @saburguete (122,441 vistas), se burla de quién sería su secretario de Economía si llegara a la Presidencia.",
+        "Mensaje de Año Nuevo: Político MX y Manuel Pedrero cubrieron sus cuatro deseos para 2027 y destacaron que el texto que acompañó el video tuvo un tono político contra Morena.",
+        "Impuestos, TV Azteca y negocios: críticas sobre impuestos y advertencias contra seguir un modelo económico como el de Argentina, Colombia o Chile; EL CEO lo incluyó entre los empresarios más ricos de México.",
+        "Mensajes breves de apoyo de seguidores y felicitaciones, con muy pocas vistas.",
+        "Descartado: acusaciones sin verificar, rumores, insultos y mensajes fuera de tema."
       ],
       "menciones_destacadas": [
         {
-          "handle": "@gustav0cardenas",
-          "url": "https://x.com/gustav0cardenas/status/2138426892537794841",
-          "vistas": 47773,
+          "handle": "@saburguete",
+          "url": "https://x.com/saburguete/status/2138740814205395307",
+          "vistas": 122441,
+          "likes": 811,
+          "tono": "critica",
+          "texto": "Este sería el Secretario de Economía de Ricardo Salinas Pliego en caso de llegar a la Presidencia!\n🤣🤡🤡🤡🤣\nImaginen el nivel de la Universidad de la Libertad!\n🤣🤣 https://t.co/XPBPcXJB6b"
+        },
+        {
+          "handle": "@YosoyPedrero",
+          "url": "https://x.com/YosoyPedrero/status/2138847689445953952",
+          "vistas": 3252,
+          "likes": 103,
+          "tono": "informativa",
+          "texto": "🚨 OJO: SALINAS PLIEGO DESPIDE 2026 CON UN VIDEO EN X EN EL QUE LLAMA “HIJOS CORRUPTOS Y DELINCUENTES” A ANDY LÓPEZ BELTRÁN Y ATRIBUYE A MORENA EL DESABASTO DE MEDICINAS\n\nEl empresario Ricardo Salinas Pliego, dueño de TV Azteca, despidió 2026 con un video de un minuto en la red social X. En el mensaje, difundido en la víspera de Año Nuevo, formuló cuatro deseos para México y en varios de ellos apu"
+        },
+        {
+          "handle": "@politicomx",
+          "url": "https://x.com/politicomx/status/2138799838082806102",
+          "vistas": 2000,
           "likes": 31,
           "tono": "informativa",
-          "texto": "Ricardo Salinas Pliego (México) https://t.co/LxTFfUVa8w"
+          "texto": "💬 🇲🇽 “Nos merecemos un mejor país”: los cuatro deseos de Ricardo Salinas Pliego para 2027\n\nEn su mensaje de Año Nuevo, el presidente de @gruposalinas, @RicardoBSalinas, compartió cuatro deseos para México en 2027: seguridad para salir sin miedo y sin cobro de derecho de piso; prosperidad para que el sueldo alcance y se pueda chambear o emprender sin abusos ni trabas del gobierno; acceso a medic"
         },
         {
-          "handle": "@fernansantillan",
-          "url": "https://x.com/fernansantillan/status/2138417182245626170",
-          "vistas": 22,
-          "likes": 0,
-          "tono": "favorable",
-          "texto": "@MarxArriaga @SEP_mx @cultura_mx @gobqro Déjate de cuentos y tómale la palabra al Señor Ricardo Salinas y ve a Cuba a defender lo indefendible aunque seas uno nada más seguramente a él no le importa q"
+          "handle": "@elceo__",
+          "url": "https://x.com/elceo__/status/2138692486822289548",
+          "vistas": 1200,
+          "likes": 3,
+          "tono": "informativa",
+          "texto": "¿Quiénes son los empresarios más ricos de México en 2026?\n\nLas principales fortunas del país están vinculadas con sectores como telecomunicaciones, minería, comercio, servicios financieros e infraestructura, a través de conglomerados que mantienen presencia en distintos mercados.\n\nCarlos Slim, Germán Larrea, Alejandro Baillères, María Asunción Aramburuzabala, Carlos Hank Rhon y Ricardo Salinas Pli"
         },
         {
-          "handle": "@PACORRO34514137",
-          "url": "https://x.com/PACORRO34514137/status/2138658838752686336",
-          "vistas": 20,
-          "likes": 1,
-          "tono": "favorable",
-          "texto": "YO AHORITA APOYO A RICARDO SALINAS PLIEGO TIENE TODA LA RAZÓN FUERA NARCO MORENA SÍGANME Y LO SIGO https://t.co/u6Oi7hi9g7"
-        },
-        {
-          "handle": "@CarlosVara",
-          "url": "https://x.com/CarlosVara/status/2138499942779916664",
-          "vistas": 34,
+          "handle": "@Michelleabryf",
+          "url": "https://x.com/Michelleabryf/status/2138836579795845240",
+          "vistas": 71,
           "likes": 0,
           "tono": "critica",
-          "texto": "@SergioSarmiento Usted hablando de acomodar, cuando todos ustedes de TV Azteca junto con Ricardo Salinas Pliego, manipulan la información para sus intereses y para no pagar impuesto."
+          "texto": "@AztecaNoticias Tv Azteca noticias  editas por Ricardo salinas pliego"
         },
         {
-          "handle": "@ElissaFloreess",
-          "url": "https://x.com/ElissaFloreess/status/2138409715717783981",
-          "vistas": 36,
-          "likes": 1,
+          "handle": "@Consta375911396",
+          "url": "https://x.com/Consta375911396/status/2138750410932314254",
+          "vistas": 52,
+          "likes": 4,
           "tono": "critica",
-          "texto": "@millieddhh También este es el pueblo cubano al que su simpatía con Trump, Cayetana y Salinas Pliego no les permite oír. Celebran bombas porque no caen en sus casas. En otros tiempos el uso de la fuer"
+          "texto": "@Remi74431179753 Que Ricardo Salinas pliego pague sus impuestos que se deje mms está madam más de holgazán"
         },
         {
-          "handle": "@pedropet06",
-          "url": "https://x.com/pedropet06/status/2138414451535777955",
-          "vistas": 9,
+          "handle": "@vicman_1",
+          "url": "https://x.com/vicman_1/status/2138930688690938318",
+          "vistas": 43,
+          "likes": 2,
+          "tono": "critica",
+          "texto": "@AztecaNoticias No, no quiero que el país se convierta en Argentina, Colombia o Chile. Que miedo que eso pase en México.\n\nRicardo Salinas Pliego, un PELIGRO para México."
+        },
+        {
+          "handle": "@PEREAPLD",
+          "url": "https://x.com/PEREAPLD/status/2138666718167969847",
+          "vistas": 25,
           "likes": 0,
           "tono": "informativa",
-          "texto": "¿Y LOS MAESTROS? NOROÑA CUESTIONA A SALINAS PLIEGO https://t.co/zHqlvs8F87 via @YouTube"
+          "texto": "Nueva propuesta de Ricardo Salinas Pliego. https://t.co/yT6DAlSMGW vía @YouTube"
+        },
+        {
+          "handle": "@avfls",
+          "url": "https://x.com/avfls/status/2138761746542444819",
+          "vistas": 8,
+          "likes": 0,
+          "tono": "critica",
+          "texto": "Disertaciones del gran pensador Don Ricardo Salinas Pliego https://t.co/aUq6FmtU6L"
+        },
+        {
+          "handle": "@GimenezDas76614",
+          "url": "https://x.com/GimenezDas76614/status/2138961400235983325",
+          "vistas": 2,
+          "likes": 0,
+          "tono": "critica",
+          "texto": "@RicardoBSalinas Este güey ya se creyó Tío Gamboín."
+        },
+        {
+          "handle": "@elmer40367",
+          "url": "https://x.com/elmer40367/status/2138964190123426046",
+          "vistas": 1,
+          "likes": 0,
+          "tono": "critica",
+          "texto": "@RicardoBSalinas Antes pagábamos nuestros impuestos sin hacerle al desarrapado."
+        },
+        {
+          "handle": "@sisazaba",
+          "url": "https://x.com/sisazaba/status/2138963415188054250",
+          "vistas": 1,
+          "likes": 0,
+          "tono": "informativa",
+          "texto": "@RicardoBSalinas Doctor salinas, gran parte de la actual sociedad está patas arriba.\n\nLos valores se han trastocados."
+        },
+        {
+          "handle": "@Carmen54407066",
+          "url": "https://x.com/Carmen54407066/status/2138961436508295205",
+          "vistas": 1,
+          "likes": 0,
+          "tono": "favorable",
+          "texto": "@LuisCardenasMx @Azteca @RicardoBSalinas Felicidades 🎈🎉🎊"
+        },
+        {
+          "handle": "@Pedropijone",
+          "url": "https://x.com/Pedropijone/status/2138965499606180102",
+          "vistas": 0,
+          "likes": 0,
+          "tono": "favorable",
+          "texto": "@RicardoBSalinas 🎯👏👏👏👏👏"
         }
       ]
     }
   },
   "rivales": {
-    "fecha": "2026-12-31 (06:00)",
-    "ventana_vs": "vs 30 dic 06:00 CDMX",
+    "fecha": "2027-01-01 (06:00)",
+    "ventana_vs": "vs 31 dic 06:00 CDMX",
     "con_cambios": [
       {
         "nombre": "Claudia Sheinbaum",
         "handle": "@Claudiashein",
-        "cambio": "Subió de 85.4k a 187.2k (2 originales★): alerta por el frente frío 16 con posible nieve en Baja California y lluvias en Sonora (101.9k★) y consultorios del Servicio Universal de Salud (85.3k★). En la última mañanera del año (30 dic) arrancó el SUS, dijo «No necesitamos del Escudo de las Américas» para mantener la relación bilateral directa con EE. UU. y cuestionó el argumento de EE. UU. para atacar Cuba («No había riesgo»). Regresa a la mañanera el 4 de enero.",
+        "cambio": "Se mantuvo de 187.2k a 838.5k (1 original, 1★), todo en un solo video: pasó de las alertas de clima y salud a un mensaje cálido de Año Nuevo junto a Rollo, el perrito adoptado de Palacio Nacional («Estoy segura de que este 2027 nos va a ir muy bien»). También difundió un mensaje de GobiernoMX sobre la reducción de la desigualdad. Díaz-Canel agradeció públicamente su respaldo a Cuba, sin que ella anunciara un cambio de postura.",
         "links": [
-          "https://x.com/Claudiashein/status/2138373755512431102",
-          "https://x.com/Claudiashein/status/2138267451322151409",
-          "https://www.eluniversal.com.mx/nacion/no-necesitamos-del-escudo-de-las-americas-dice-sheinbaum-descarta-impulsar-un-bloque-latinoamericano/",
-          "https://www.informador.mx/mexico/no-habia-riesgo-sheinbaum-reacciona-al-argumento-de-estados-unidos-para-atacar-cuba-20261230-0036.html",
-          "https://www.elimparcial.com/mexico/2026/12/29/claudia-sheinbaum-confirma-que-la-ultima-conferencia-mananera-de-2026-sera-este-miercoles-30-de-diciembre-y-anuncia-que-retomara-sus-encuentros-con-la-prensa-hasta-el-lunes-4-de-enero-despues-de-una-pausa-por-las-celebraciones-de-ano-nuevo/"
+          "https://x.com/Claudiashein/status/2138696895807549507",
+          "https://www.milenio.com/politica/sheinbaum-envia-mensaje-de-ano-nuevo-2027-a-los-mexicanos",
+          "https://x.com/Claudiashein/status/2138676490245910988",
+          "https://www.expreso.com.mx/noticias/mundo/presidente-de-cuba-destaca-apoyo-de-sheinbaum-putin-y-lula/271430"
+        ]
+      },
+      {
+        "nombre": "Omar García Harfuch",
+        "handle": "@OHarfuch",
+        "cambio": "Sigue sin originales (0 vistas; antes 0), pero sí difundió dos detenciones: la de Pedro Arturo «N», presunto jefe operativo regional de «Los Chapos», en el sur de Sinaloa, y el anuncio de Clara Brugada sobre la detención del presunto autor material del asesinato de Ximena Guzmán y Pepe Muñoz.",
+        "links": [
+          "https://x.com/OHarfuch/status/2138620310425309280",
+          "https://x.com/OHarfuch/status/2138745961572913233",
+          "https://elpais.com/mexico/2026-12-31/detenido-un-presunto-autor-material-del-asesinato-de-ximena-guzman-y-pepe-munoz-los-colaboradores-de-brugada.html"
         ]
       },
       {
         "nombre": "Marcelo Ebrard",
         "handle": "@m_ebrard",
-        "cambio": "Bajó de 9.6k a 0 (sin originales), pero presentó a Sheinbaum la propuesta de equipo negociador para la revisión formal del T-MEC (con Julio Berdegué, Altagracia Gómez, Diana Alarcón y Roberto Lazzeri).",
+        "cambio": "Se mantuvo de 0 a 8.1k (1 original): volvió a publicar con un video de felicitación de Año Nuevo que, según Milenio, repasa eventos de la Secretaría de Economía. Sin nuevos anuncios confirmados sobre el T-MEC.",
         "links": [
-          "https://xeva.com.mx/nacional/285640/ebrard-presenta-equipo-negociador-del-tmec-a-sheinbaum"
+          "https://x.com/m_ebrard/status/2138720640068919797",
+          "https://www.milenio.com/politica/ultimas-noticias-politica-mexico-hoy-31-de-diciembre-2026"
         ]
       },
       {
         "nombre": "Lilly Téllez",
         "handle": "@LillyTellez",
-        "cambio": "Bajó de 132.8k a 54.5k en 1 original★ (una imagen sin texto).",
+        "cambio": "Se mantuvo de 54.5k a 32.6k (1 original, 1★): publicó otra imagen sin texto y amplificó, entre otros, el mensaje de Año Nuevo de @RicardoBSalinas, además de publicaciones críticas sobre el apoyo de México a Cuba.",
         "links": [
-          "https://x.com/LillyTellez/status/2138356650058674673"
+          "https://x.com/LillyTellez/status/2138757975304995109",
+          "https://x.com/LillyTellez/status/2138800204790837486",
+          "https://x.com/LillyTellez/status/2138747657631707626"
         ]
       },
       {
         "nombre": "Maru Campos",
         "handle": "@MaruCampos_G",
-        "cambio": "Bajó de 13.0k a 3.8k (bajo el mínimo): visita a la primera paciente tratada con el nuevo acelerador lineal del Centro Estatal de Cancerología.",
+        "cambio": "Se mantuvo de 3.8k a 5.3k (3 originales), todos bajo el mínimo: publicó dos balances en video sobre obras, servicios y empleo en Chihuahua durante 2026 y visitó la Torre Centinela de Ciudad Juárez para revisar sus operaciones de seguridad.",
         "links": [
-          "https://x.com/MaruCampos_G/status/2138406957924917453"
+          "https://x.com/MaruCampos_G/status/2138654897784398105",
+          "https://x.com/MaruCampos_G/status/2138690803744592244",
+          "https://x.com/MaruCampos_G/status/2138773805954990560"
         ]
       },
       {
         "nombre": "Alejandro «Alito» Moreno",
         "handle": "@alitomorenoc",
-        "cambio": "Bajó de 20.6k a 8.2k (bajo el umbral de ★): denunció la violencia en Mazatlán, Sinaloa («tres niñas asesinadas y 24 hechos de violencia» en un día).",
+        "cambio": "Se mantuvo de 8.2k a 112.0k (2 originales, 2★): cambió el tema de la violencia en Sinaloa por una postura de política exterior. Pidió que México entre al Escudo de las Américas y llamó «inconcebible» que Sheinbaum lo descarte (97.2k★). También publicó una felicitación de Año Nuevo (14.8k★).",
         "links": [
-          "https://x.com/alitomorenoc/status/2138388960854552681"
+          "https://x.com/alitomorenoc/status/2138720747786825803",
+          "https://x.com/proceso/status/2138782252062343622",
+          "https://www.milenio.com/politica/ultimas-noticias-politica-mexico-hoy-31-de-diciembre-2026",
+          "https://x.com/alitomorenoc/status/2138828501734052315"
         ]
       },
       {
         "nombre": "Jorge Romero",
         "handle": "@JorgeRoHe",
-        "cambio": "Subió de 16.1k a 35.1k (2 originales★): video sobre democracia y la sobrerrepresentación de Morena y aliados en el Congreso (20.4k★).",
+        "cambio": "Se mantuvo de 35.1k a 17.8k (1 original, 1★): cambió la crítica específica sobre la sobrerrepresentación en el Congreso por un video general de cierre de año, llamando a defender la democracia, las instituciones y la libertad (17.8k★).",
         "links": [
-          "https://x.com/JorgeRoHe/status/2138377060682699087",
-          "https://x.com/JorgeRoHe/status/2138330984042938722"
+          "https://x.com/JorgeRoHe/status/2138701468177756195"
+        ]
+      },
+      {
+        "nombre": "Samuel García",
+        "handle": "@samuel_garcias",
+        "cambio": "Se mantuvo de 0 a 51.8k (4 originales, 3★): retomó la actividad con un balance de su gobierno. Afirmó que 2026 fue el mejor año de seguridad en Nuevo León en treinta años por la baja de homicidios (11.6k★) y subió dos despedidas de 2026, un video y una foto del último atardecer.",
+        "links": [
+          "https://x.com/samuel_garcias/status/2138653605561516368",
+          "https://x.com/samuel_garcias/status/2138772213532893486",
+          "https://x.com/samuel_garcias/status/2138809847265345994",
+          "https://x.com/samuel_garcias/status/2138833531425915359",
+          "https://www.reporteindigo.com/estados/samuel-garcia-se-despide-del-2026-con-este-mensaje-20261231-0074.html"
+        ]
+      },
+      {
+        "nombre": "Guadalupe Acosta Naranjo",
+        "handle": "@acostanaranjo",
+        "cambio": "Se mantuvo de 0 a 8.0k (2 originales), bajo el mínimo: publicó dos felicitaciones de Año Nuevo y difundió varios mensajes del partido Somos, entre ellos su exigencia al Senado de declarar la desaparición de poderes en Sinaloa y la nota sobre el liderazgo de Somos en militancia opositora en tres entidades.",
+        "links": [
+          "https://x.com/acostanaranjo/status/2138742446628716765",
+          "https://x.com/acostanaranjo/status/2138838781406974144",
+          "https://x.com/acostanaranjo/status/2138684602155778055",
+          "https://x.com/acostanaranjo/status/2138748480420233696",
+          "https://www.milenio.com/politica/ultimas-noticias-politica-mexico-hoy-31-de-diciembre-2026"
         ]
       }
     ],
-    "sin_cambios": [
-      "@OHarfuch: Sin cambios: 0 originales y sin noticias nuevas confirmadas (solo columnas de balance anual).",
-      "@samuel_garcias: Sin cambios relevantes: bajó de 46.1k a 0 (sin originales) y sin noticias nuevas confirmadas desde el 29 dic.",
-      "@acostanaranjo: Sin cambios: 0 originales (antes 4.7k) y sin noticias nuevas confirmadas."
-    ]
+    "sin_cambios": []
   }
 }
